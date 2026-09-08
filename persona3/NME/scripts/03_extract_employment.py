@@ -1,11 +1,11 @@
-import pandas as pd
+﻿import pandas as pd
 from pathlib import Path
 
 # -------------------------------------------------------------------
 # Output directory
 # -------------------------------------------------------------------
 
-OUTPUT_DIR = Path("persona3/NME")
+OUTPUT_DIR = Path("persona3/NME/data/employment")
 OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
 

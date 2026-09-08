@@ -1,7 +1,7 @@
-import pandas as pd
+﻿import pandas as pd
 from pathlib import Path
 
-DATA_DIR = Path("persona3/NME")
+DATA_DIR = Path("persona3/NME/data/industry")
 
 print("=" * 80)
 print("NME INDUSTRY FINAL OUTPUT VERIFICATION")

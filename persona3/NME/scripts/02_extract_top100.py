@@ -1,4 +1,4 @@
-import pdfplumber
+﻿import pdfplumber
 import pandas as pd
 
 pdf_path = "persona3/NME/RAW/NME-Report-2026.pdf"
@@ -143,7 +143,7 @@ def extract_page_41(pdf):
         46: "Regional Australia Bank",
         48: "Institute for Urban Indigenous Health",
         49: "Associated Retailers Limited (arl)",
-        50: "KU Children’s Services",
+        50: "KU Childrenâ€™s Services",
         53: "National Aboriginal Community Controlled Health Organisation",
         54: "StateCover Mutual",
         55: "Victorian Aboriginal Child and Community Agency Co-op",
@@ -478,8 +478,8 @@ print(df.tail(10).to_string(index=False))
 # ------------------------------------------------------------
 # Save final datasets
 # ------------------------------------------------------------
-output_csv = "persona3/NME/nme_top100_turnover_2024_25.csv"
-output_excel = "persona3/NME/nme_top100_turnover_2024_25.xlsx"
+output_csv = "persona3/NME/data/top100/nme_top100_turnover_2024_25.csv"
+output_excel = "persona3/NME/data/top100/nme_top100_turnover_2024_25.xlsx"
 
 df.to_csv(
     output_csv,
