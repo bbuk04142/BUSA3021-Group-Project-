@@ -1,0 +1,48 @@
+Industry,Industry_Rank,Organisation,State,Turnover_AUD,Assets_AUD,Members,National_Rank,Source_Page,Period
+Agribusiness and Fisheries,1,CBH Group,WA,5830000000,4310000000,3505,1,25,FY2024-25
+Agribusiness and Fisheries,2,Norco Co-operative,NSW,788000000,289700000,262,15,25,FY2024-25
+Agribusiness and Fisheries,3,WAMMCO International,WA,504300000,225600000,836,26,25,FY2024-25
+Agribusiness and Fisheries,4,Geraldton Fishermen's Co-op,WA,396500000,153000000,313,29,25,FY2024-25
+Agribusiness and Fisheries,5,Almondco Australia,SA,311900000,158800000,150,32,25,FY2024-25
+Agribusiness and Fisheries,6,OZ Group Co-op,NSW,276700000,36000000,126,37,25,FY2024-25
+Agribusiness and Fisheries,7,Australian Dairy Farmers Corporation,VIC,171100000,15700000,138,52,25,FY2024-25
+Agribusiness and Fisheries,8,New South Wales Sugar Milling Co-op,NSW,162800000,53000000,462,56,25,FY2024-25
+Agribusiness and Fisheries,9,Marquis Macadamias,NSW,140900000,79300000,250,63,25,FY2024-25
+Agribusiness and Fisheries,10,Yenda Producers Co-op,NSW,139700000,103700000,2614,65,25,FY2024-25
+Financial Services,1,Australian Unity,VIC,2600000000,10500000000,375000,4,26,FY2024-25
+Financial Services,2,People First Bank,QLD,1390000000,25330000000,751400,8,26,FY2024-25
+Financial Services,3,Newcastle Greater Mutual Group,NSW,1180000000,23120000000,635000,9,26,FY2024-25
+Financial Services,4,Great Southern Bank,QLD,1100000000,21130000000,419900,10,26,FY2024-25
+Financial Services,5,Avant Mutual Group,NSW,863300000,2690000000,95000,14,26,FY2024-25
+Financial Services,6,Bank Australia,VIC,703000000,12320000000,196200,18,26,FY2024-25
+Financial Services,7,Beyond Bank Australia,SA,599000000,11050000000,334800,20,26,FY2024-25
+Financial Services,8,Teachers Mutual Bank Limited,NSW,574100000,11490000000,220000,21,26,FY2024-25
+Financial Services,9,P&N Group,WA,508600000,9390000000,201800,25,26,FY2024-25
+Financial Services,10,IMB Bank,NSW,470400000,8470000000,227000,27,26,FY2024-25
+Health Insurance,1,HCF,NSW,4430000000,3380000000,2100000,2,27,FY2024-25
+Health Insurance,2,HBF Health,WA,2420000000,2030000000,1200000,5,27,FY2024-25
+Health Insurance,3,Teachers Health,NSW,1080000000,861300000,440300,11,27,FY2024-25
+Health Insurance,4,Defence Health,VIC,757800000,728300000,293300,16,27,FY2024-25
+Health Insurance,5,GMHBA,VIC,703700000,705600000,316100,17,27,FY2024-25
+Health Insurance,6,CBHS Health Fund,NSW,648300000,564600000,271100,19,27,FY2024-25
+Health Insurance,7,Peoplecare Health Insurance,NSW,508900000,589600000,74600,24,27,FY2024-25
+Health Insurance,8,Westfund Health,NSW,330100000,300000000,140000,31,27,FY2024-25
+Health Insurance,9,Police Health,SA,284900000,127300000,103100,35,27,FY2024-25
+Health Insurance,10,Latrobe Health Services,VIC,277000000,277300000,110000,36,27,FY2024-25
+Motoring Services,1,RACQ,QLD,2400000000,5950000000,1750000,6,28,FY2024-25
+Motoring Services,2,RAC,WA,1910000000,2990000000,1300000,7,28,FY2024-25
+Motoring Services,3,NRMA,NSW,1050000000,2570000000,3400000,12,28,FY2024-25
+Motoring Services,4,RACV,VIC,1030000000,3320000000,2290000,13,28,FY2024-25
+Motoring Services,5,RAA,SA,263600000,808000000,834000,38,28,FY2024-25
+Motoring Services,6,RACT,TAS,232500000,334200000,221400,42,28,FY2024-25
+Motoring Services,7,AANT,NT,7050000,9340000,21900,,28,FY2024-25
+Wholesaling and Purchasing Services,1,Capricorn Society,WA,3970000000,932300000,31800,3,29,FY2024-25
+Wholesaling and Purchasing Services,2,ILG Distribution Co-operative,NSW,548700000,57200000,1764,22,29,FY2024-25
+Wholesaling and Purchasing Services,3,ILG Suppliers Co-operative,NSW,537100000,89000000,1764,23,29,FY2024-25
+Wholesaling and Purchasing Services,4,Tyrepower Group,VIC,415600000,,260,28,29,FY2024-25
+Wholesaling and Purchasing Services,5,Associated Retailers Limited (arl),VIC,186800000,51500000,278,49,29,FY2024-25
+Wholesaling and Purchasing Services,6,Plumbers Supplies Co-operative,NSW,142200000,73300000,6357,62,29,FY2024-25
+Wholesaling and Purchasing Services,7,Tasmanian Independent Retailers Co-op,TAS,120600000,75400000,70,68,29,FY2024-25
+Wholesaling and Purchasing Services,8,Master Butchers Co-operative,SA,106500000,59100000,422,76,29,FY2024-25
+Wholesaling and Purchasing Services,9,Frontline Stores Australia,VIC,78700000,17900000,,94,29,FY2024-25
+Wholesaling and Purchasing Services,10,Australian United Retailers,VIC,63700000,41000000,,,29,FY2024-25
