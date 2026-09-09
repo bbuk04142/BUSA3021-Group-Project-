@@ -1,0 +1,35 @@
+State,Industry,Top100_Turnover_AUD,Source_Page
+NSW,Motoring Services,1050000000,18
+NSW,Wholesaling,1900000000,18
+NSW,Agribusiness,1610000000,18
+NSW,Health Insurance,7080000000,18
+NSW,Financial Services,5360000000,18
+NSW,Other,672500000,18
+WA,Health Insurance,2620000000,19
+WA,Motoring Services,1910000000,19
+WA,Purchasing Services,3970000000,19
+WA,Medical Services,74600000,19
+WA,Financial Services,807800000,19
+WA,Agribusiness,6730000000,19
+VIC,Motoring Services,1030000000,20
+VIC,Health Insurance,1970000000,20
+VIC,Purchasing Services,494300000,20
+VIC,Other,424600000,20
+VIC,Financial Services,4200000000,20
+VIC,Wholesaling,186800000,20
+QLD,Medical & Health Services,370800000,21
+QLD,Health Insurance,234100000,21
+QLD,Agribusiness,133500000,21
+QLD,Motoring Services,2400000000,21
+QLD,Financial Services,2700000000,21
+QLD,Sport & Recreation,86600000,21
+SA,Health Insurance,522400000,22
+SA,Medical & Health Services,305000000,22
+SA,Agribusiness,311900000,22
+SA,Motoring Services,263600000,22
+SA,Financial Services,917700000,22
+SA,Other,189500000,22
+TAS,Health Insurance,238100000,23
+TAS,Purchasing Services,120600000,23
+TAS,Financial Services,110500000,23
+TAS,Motoring Services,232500000,23

@@ -1,0 +1,67 @@
+State,State_Rank,Organisation,Industry,Turnover_AUD,Assets_AUD,Members,National_Rank,Source_Page
+NSW,1,HCF,Health Insurance,4430000000,3380000000,2060000,2,18
+NSW,2,Newcastle Greater Mutual Group,Financial Services,1180000000,23120000000,635000,9,18
+NSW,3,Teachers Health,Health Insurance,1080000000,861300000,440300,11,18
+NSW,4,NRMA,Motoring Services,1050000000,2570000000,3400000,12,18
+NSW,5,Avant Mutual Group,Financial Services,863300000,2690000000,95000,14,18
+NSW,6,Norco Co-operative,Agribusiness,788000000,289700000,262,15,18
+NSW,7,CBHS Health Fund,Health Insurance,648300000,564600000,271100,19,18
+NSW,8,Teachers Mutual Bank Limited,Financial Services,574100000,11490000000,220000,21,18
+NSW,9,ILG Distribution Co-op,Wholesaling,548700000,57200000,1764,22,18
+NSW,10,ILG Suppliers Co-op,Wholesaling,537100000,88900000,1764,23,18
+WA,1,CBH Group,Agribusiness,5830000000,4310000000,3500,1,19
+WA,2,Capricorn Society,Purchasing,3970000000,932300000,31800,3,19
+WA,3,HBF Health,Health Insurance,2420000000,2030000000,1200000,5,19
+WA,4,RAC,Motoring Services,1910000000,2990000000,1300000,7,19
+WA,5,P&N Group,Financial Services,508600000,9390000000,201900,25,19
+WA,6,WAMMCO International,Agribusiness,504300000,225600000,836,26,19
+WA,7,Geraldton Fishermen's Co-op,Fishing,396500000,153000000,313,29,19
+WA,8,HIF Australia,Health Insurance,196900000,192100000,95900,47,19
+WA,9,Capricorn Mutual,Financial Services,158800000,109100000,13200,57,19
+WA,10,MDA National,Financial Services,140300000,485000000,35000,64,19
+VIC,1,Australian Unity,Financial Services,2600000000,10500000000,375000,4,20
+VIC,2,RACV,Motoring Services,1030000000,3320000000,2300000,13,20
+VIC,3,Defence Health,Health Insurance,757800000,728300000,293300,16,20
+VIC,4,GMHBA,Health Insurance,703700000,705600000,316100,17,20
+VIC,5,Bank Australia,Financial Services,703000000,12320000000,196100,18,20
+VIC,6,Tyrepower Group,Purchasing,415600000,,260,28,20
+VIC,7,Latrobe Health Services,Health Insurance,276900000,277200000,110000,36,20
+VIC,8,Defence Bank,Financial Services,216100000,4350000000,81500,44,20
+VIC,9,Bank First,Financial Services,209800000,3830000000,90000,45,20
+VIC,10,Associated Retailers Limited,Wholesaling,186800000,51500000,278,49,20
+QLD,1,RACQ,Motoring Services,2400000000,5950000000,1750000,6,21
+QLD,2,People First Bank,Financial Services,1390000000,25330000000,751400,8,21
+QLD,3,Great Southern Bank,Financial Services,1100000000,21130000000,420000,10,21
+QLD,4,TUH Health Fund,Health Insurance,234100000,217000000,86300,41,21
+QLD,5,Queensland Country Bank,Financial Services,219600000,3860000000,123100,43,21
+QLD,6,Institute for Urban Indigenous Health,Medical Services,187100000,142400000,4,48,21
+QLD,7,Isis Central Sugar Mill Company,Agribusiness,133500000,55000000,200,67,21
+QLD,8,Bundaberg Friendly Society Medical Institute,Health Services,99500000,80900000,15700,78,21
+QLD,9,Cowboys Leagues Club,Sport & Recreation,86600000,97200000,43500,90,21
+QLD,10,ATSICHS Brisbane,Medical Services,84200000,107700000,,91,21
+SA,1,People First Bank,Financial Services,1390000000,25330000000,751400,8,22
+SA,2,Beyond Bank Australia,Financial Services,599000000,11050000000,334800,20,22
+SA,3,Almondco Australia,Agribusiness,311700000,158800000,150,32,22
+SA,4,National Pharmacies,Health Services,304900000,161000000,150000,33,22
+SA,5,Police Health,Health Insurance,284900000,127300000,103100,35,22
+SA,6,RAA,Motoring Services,263600000,808000000,834000,38,22
+SA,7,Health Partners,Health Insurance,237500000,312400000,95600,40,22
+SA,8,MIGA Insurance,Financial Services,117900000,425200000,40900,71,22
+SA,9,Credit Union SA,Financial Services,116900000,2060000000,54000,72,22
+SA,10,Master Butchers Co-op,Purchasing Services,106500000,59100000,422,76,22
+TAS,1,St.LukesHealth,Health Insurance,238100000,183900000,97100,39,23
+TAS,2,RACT,Motoring Services,232500000,334200000,221400,42,23
+TAS,3,Tasmanian Independent Retailers Co-op,Purchasing Services,120600000,75400000,70,68,23
+TAS,4,Bank of us,Financial Services,110500000,2010000000,36000,74,23
+TAS,5,Yolla Producers Co-operative Society,Retailing,38200000,15300000,1650,,23
+TAS,6,Health Care Insurance,Health Insurance,35600000,38500000,13800,,23
+TAS,7,Tasmanian Aboriginal Corporation,Medical Services,28400000,59500000,1932,,23
+TAS,8,Toosey,Community Services,13900000,30400000,,,23
+TAS,9,Resource Work Co-op Society,Employment Services,1920000,1140000,38,,23
+TAS,10,Neighbourhood Houses Tasmania,Housing,1420000,1770000,,,23
+NT,1,Arnhem Land Progress Aboriginal Corporation,Retailing,158300000,156100000,1280,58,24
+NT,2,Central Australian Aboriginal Congress,Medical Services,119400000,108300000,1005,69,24
+NT,3,Miwatj Health,Medical Services,61200000,48300000,124,,24
+ACT,1,National Aboriginal Community Controlled Health Organisation (NACCHO),Medical Services,167000000,223900000,148,53,24
+ACT,2,Winnunga Nimmityjah Aboriginal Health Service,Medical Services,19500000,45600000,,,24
+ACT,3,Service One Mutual,Financial Services,10000000,23100000,20000,,24

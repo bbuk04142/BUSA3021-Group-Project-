@@ -1,0 +1,11 @@
+State,Source_Page,Issue_Type,Note
+ALL,18-23,Scope,Industry breakdown includes only state-based co-operatives and mutuals ranked among the Top 100.
+ALL,18-23,Scope,Combined turnover and asset data exclude member-owned superannuation funds.
+QLD,21,Timeliness,FY2024-25 data was not obtained from the Queensland Registrar for Co-operatives. The total number of co-operatives and mutuals in Queensland is based on data retrieved for the previous period.
+SA,22,Cross-state allocation,"People First Bank appears in the South Australia leading organisations table because it maintains co-headquarters in Adelaide. To avoid duplication, its figures are assigned to Queensland in totals and aggregated data, and South Australian totals exclude People First Bank."
+SA,22,Corporate change,RAA sold 100% of its shares in RAA Insurance to Allianz Australia Insurance Limited on 1 July 2025. Consolidated financial results for RAA reflect continuing operations.
+VIC,20,Missing value,Tyrepower Group assets are shown as unavailable in the source and are retained as missing rather than zero.
+TAS,23,Rounding,"Displayed Top 100 industry turnover values sum to approximately $701.7 million, while the reported combined Top 100 revenue is $701.6 million. The difference is consistent with rounding of displayed industry values."
+VIC,"17,20",Rounding,"Page 17 reports Victoria Top 100 combined revenue as $8.31 billion, while page 20 displays $8.3 billion. The more precise page 17 value is retained in the Top 100 summary dataset."
+SA,"22,25",Cross-page discrepancy,"The South Australia leading organisations table reports Almondco Australia turnover as $311.7 million, while the agribusiness snapshot reports $311.9 million. Values are retained according to their respective source pages rather than silently reconciled."
+ACT,24,Missing summary value,"The ACT snapshot identifies one Top 100 mutual and its $167.0 million turnover, but does not separately state a Top 100 assets-under-management summary value."
