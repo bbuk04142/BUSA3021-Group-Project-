@@ -1,0 +1,9 @@
+Rank,Name,Issue_Type,Source_Observation,Treatment,Source_Page
+4,Bank Australia,Accounting identity discrepancy,"Gross Assets = 12,316,000,000; Liabilities + Equity = 12,315,000,000; difference = 1,000,000 AUD.",All values preserved exactly as displayed in the NME Report 2026. No correction was made.,45
+17,Unity Bank,Accounting identity discrepancy,"Gross Assets = 3,746,818,000; Liabilities + Equity = 3,746,819,000; difference = -1,000 AUD.",All values preserved exactly as displayed in the NME Report 2026. No correction was made.,45
+36,Common Equity Housing Limited (CEHL),Accounting identity discrepancy,"Gross Assets = 1,175,419,029; Liabilities + Equity = 1,175,473,029; difference = -54,000 AUD.",All values preserved exactly as displayed in the NME Report 2026. No correction was made.,45
+50,Medical Indemnity Protection Society (MIPS),Accounting identity discrepancy,"Gross Assets = 625,521,000; Liabilities + Equity = 625,520,000; difference = 1,000 AUD.",All values preserved exactly as displayed in the NME Report 2026. No correction was made.,46
+57,CBHS Health Fund,Accounting identity discrepancy,"Gross Assets = 564,598,000; Liabilities + Equity = 970,575,000; difference = -405,977,000 AUD.",All values preserved exactly as displayed in the NME Report 2026. No correction was made.,46
+78,Central Irrigation Trust,Accounting identity discrepancy,"Gross Assets = 289,320,000; Liabilities + Equity = 289,321,000; difference = -1,000 AUD.",All values preserved exactly as displayed in the NME Report 2026. No correction was made.,47
+86,Unimutual,Missing source value,"The PDF provides Gross Assets but does not display values for: Liabilities, Equity.",Missing values retained as blank/NA. No value was inferred or imputed.,47
+89,Navy Health,Accounting identity discrepancy,"Gross Assets = 200,938,000; Liabilities + Equity = 200,937,000; difference = 1,000 AUD.",All values preserved exactly as displayed in the NME Report 2026. No correction was made.,47
