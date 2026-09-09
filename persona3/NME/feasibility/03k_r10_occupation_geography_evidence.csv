@@ -1,0 +1,12 @@
+﻿Dataset,Relative_Path,Evidence_Type,Field,Field_Classification,Non_Null_Values,Distinct_Values,Sample_Values,Occupation_Coexists,Occupation_Fields
+nme_industry_leading_organisations_2024_25.csv,data/industry/nme_industry_leading_organisations_2024_25.csv,Geography,State,State / Territory,47,7,NSW | NT | QLD | SA | TAS | VIC | WA,False,
+nme_industry_state_turnover_2024_25.csv,data/industry/nme_industry_state_turnover_2024_25.csv,Geography,State,State / Territory,28,6,NSW | QLD | SA | TAS | VIC | WA,False,
+nme_state_data_quality_notes_2024_25.csv,data/state/nme_state_data_quality_notes_2024_25.csv,Geography,State,State / Territory,10,6,ACT | ALL | QLD | SA | TAS | VIC,False,
+nme_state_leading_organisations_2024_25.csv,data/state/nme_state_leading_organisations_2024_25.csv,Geography,State,State / Territory,66,8,ACT | NSW | NT | QLD | SA | TAS | VIC | WA,False,
+nme_state_overview_2024_25.csv,data/state/nme_state_overview_2024_25.csv,Geography,State,State / Territory,8,8,ACT | NSW | NT | QLD | SA | TAS | VIC | WA,False,
+nme_state_top100_industry_turnover_2024_25.csv,data/state/nme_state_top100_industry_turnover_2024_25.csv,Geography,State,State / Territory,34,6,NSW | QLD | SA | TAS | VIC | WA,False,
+nme_state_top100_summary_2024_25.csv,data/state/nme_state_top100_summary_2024_25.csv,Geography,State,State / Territory,8,8,ACT | NSW | NT | QLD | SA | TAS | VIC | WA,False,
+nme_superannuation_top10_assets_2024_25.csv,data/superannuation/nme_superannuation_top10_assets_2024_25.csv,Geography,State,State / Territory,10,3,NSW | QLD | VIC,False,
+nme_superannuation_top10_turnover_2024_25.csv,data/superannuation/nme_superannuation_top10_turnover_2024_25.csv,Geography,State,State / Territory,10,3,NSW | QLD | VIC,False,
+nme_top100_assets_2024_25.csv,data/top100/nme_top100_assets_2024_25.csv,Geography,State,State / Territory,100,8,ACT | NSW | NT | QLD | SA | TAS | VIC | WA,False,
+nme_top100_turnover_2024_25.csv,data/top100/nme_top100_turnover_2024_25.csv,Geography,State,State / Territory,100,8,ACT | NSW | NT | QLD | SA | TAS | VIC | WA,False,

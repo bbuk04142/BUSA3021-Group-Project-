@@ -1,0 +1,8 @@
+﻿Dataset,Relative_Path,Membership_Field,Granularity,Scope,Rows,Non_Null_Values,Numeric_Values,Min_Value,Max_Value,Sum_Value,Has_Organisation,Has_State,Has_Industry,Has_Period
+nme_employment_impact_2025.csv,data/employment/nme_employment_impact_2025.csv,SME_Members,Period,Not explicit from filename/field; SME/business members,1,1,1,369955.0,369955.0,369955.0,False,False,False,True
+nme_industry_leading_organisations_2024_25.csv,data/industry/nme_industry_leading_organisations_2024_25.csv,Members,Organisation × State × Industry × Period,Not explicit from filename/field,47,45,45,70.0,3400000.0,18373271.0,True,True,True,True
+nme_industry_overview_2024_25.csv,data/industry/nme_industry_overview_2024_25.csv,Membership,Industry × Period,Not explicit from filename/field,5,5,5,45700.0,9820000.0,20850100.0,False,False,True,True
+nme_state_leading_organisations_2024_25.csv,data/state/nme_state_leading_organisations_2024_25.csv,Members,Organisation × State × Industry,Not explicit from filename/field,66,62,62,4.0,3400000.0,19719300.0,True,True,True,False
+nme_state_overview_2024_25.csv,data/state/nme_state_overview_2024_25.csv,Combined_Membership,State,Not explicit from filename/field,8,8,8,20100.0,8980000.0,21728560.0,False,True,False,False
+nme_state_overview_2024_25.csv,data/state/nme_state_overview_2024_25.csv,SME_Sole_Trader_Membership,State,Not explicit from filename/field; SME/business members,8,4,4,43600.0,169300.0,367700.0,False,True,False,False
+nme_superannuation_top10_assets_2024_25.csv,data/superannuation/nme_superannuation_top10_assets_2024_25.csv,Members,Organisation × State,Superannuation Top 10,10,10,10,142900.0,3670000.0,14847300.0,True,True,False,False

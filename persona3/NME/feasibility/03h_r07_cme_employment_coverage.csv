@@ -1,0 +1,3 @@
+﻿Dataset,Dimension,Dimension_Field,Distinct_Values,Values,Granularity
+nme_industry_overview_2024_25.csv,Industry,Industry,5,Agribusiness and Fisheries | Financial Services | Health Insurance | Motoring Services | Wholesaling and Purchasing Services,Industry × Period
+nme_state_overview_2024_25.csv,State,State,8,ACT | NSW | NT | QLD | SA | TAS | VIC | WA,State

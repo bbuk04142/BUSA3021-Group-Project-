@@ -1,0 +1,11 @@
+﻿Dataset,Relative_Path,Candidate_Field,Candidate_Classification,Non_Null_Values,Distinct_Values,Sample_Values,Has_Occupation,Has_Industry,Has_State,Has_Period
+nme_employment_2025.csv,data/employment/nme_employment_2025.csv,Total_Direct_Employment,Workforce context - not suitability gap,1,1,94961,False,False,False,True
+nme_employment_five_year.csv,data/employment/nme_employment_five_year.csv,Sector_Employment,Workforce context - not suitability gap,5,5,73056 | 77191 | 89046 | 94421 | 94961,False,False,False,True
+nme_employment_five_year.csv,data/employment/nme_employment_five_year.csv,Top100_Employment,Workforce context - not suitability gap,5,5,50521 | 52031 | 60465 | 58470 | 62701,False,False,False,True
+nme_employment_impact_2025.csv,data/employment/nme_employment_impact_2025.csv,Direct_Employment,Workforce context - not suitability gap,1,1,94961,False,False,False,True
+nme_employment_impact_2025.csv,data/employment/nme_employment_impact_2025.csv,Additional_Employment_Supported,Workforce context - not suitability gap,1,1,268802,False,False,False,True
+nme_employment_impact_2025.csv,data/employment/nme_employment_impact_2025.csv,Total_Employment_Work_Impact,Workforce context - not suitability gap,1,1,363763,False,False,False,True
+nme_industry_overview_2024_25.csv,data/industry/nme_industry_overview_2024_25.csv,Direct_Employment,Workforce context - not suitability gap,5,5,8000 | 25400 | 6400 | 14100 | 1355,False,True,False,True
+nme_industry_overview_2024_25.csv,data/industry/nme_industry_overview_2024_25.csv,Employment_Change_pct,Workforce context - not suitability gap,5,5,7.3 | 1.7 | 1.0 | 3.3 | 3.5,False,True,False,True
+nme_state_overview_2024_25.csv,data/state/nme_state_overview_2024_25.csv,Direct_Employment,Workforce context - not suitability gap,8,8,28700 | 12200 | 27300 | 15600 | 6000 | 1100 | 3800 | 221,False,False,True,False
+nme_state_overview_2024_25.csv,data/state/nme_state_overview_2024_25.csv,Employment_Change_Pct,Workforce context - not suitability gap,8,7,-3.4 | 4.0 | 4.5 | 4.6 | 2.5 | -3.6 | 18.8,False,False,True,False

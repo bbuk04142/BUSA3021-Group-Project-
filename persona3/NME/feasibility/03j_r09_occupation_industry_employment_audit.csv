@@ -1,0 +1,23 @@
+﻿Dataset,Relative_Path,Rows,Columns,Has_Occupation,Occupation_Fields,Has_Industry,Industry_Fields,Has_Employment,Employment_Fields,Has_Occupation_Industry_Employment
+nme_employment_2025.csv,data/employment/nme_employment_2025.csv,1,4,False,,False,,True,Total_Direct_Employment,False
+nme_employment_five_year.csv,data/employment/nme_employment_five_year.csv,5,3,False,,False,,True,Sector_Employment | Top100_Employment,False
+nme_employment_gender_2025.csv,data/employment/nme_employment_gender_2025.csv,3,4,False,,False,,False,,False
+nme_employment_impact_2025.csv,data/employment/nme_employment_impact_2025.csv,1,5,False,,False,,True,Direct_Employment | Additional_Employment_Supported | Total_Employment_Work_Impact,False
+nme_leadership_gender_2025.csv,data/employment/nme_leadership_gender_2025.csv,3,4,False,,False,,False,,False
+nme_leadership_gender_five_year.csv,data/employment/nme_leadership_gender_five_year.csv,5,5,False,,False,,False,,False
+nme_industry_data_quality_notes_2024_25.csv,data/industry/nme_industry_data_quality_notes_2024_25.csv,8,3,False,,True,Industry,False,,False
+nme_industry_leading_organisations_2024_25.csv,data/industry/nme_industry_leading_organisations_2024_25.csv,47,10,False,,True,Industry,False,,False
+nme_industry_overview_2024_25.csv,data/industry/nme_industry_overview_2024_25.csv,5,17,False,,True,Industry,True,Direct_Employment,False
+nme_industry_state_turnover_2024_25.csv,data/industry/nme_industry_state_turnover_2024_25.csv,28,6,False,,True,Industry,False,,False
+nme_top100_industry_count_2024_25.csv,data/industry/nme_top100_industry_count_2024_25.csv,14,4,False,,True,Industry,False,,False
+nme_top100_industry_revenue_2024_25.csv,data/industry/nme_top100_industry_revenue_2024_25.csv,7,4,False,,True,Industry,False,,False
+nme_state_data_quality_notes_2024_25.csv,data/state/nme_state_data_quality_notes_2024_25.csv,10,4,False,,False,,False,,False
+nme_state_leading_organisations_2024_25.csv,data/state/nme_state_leading_organisations_2024_25.csv,66,9,False,,True,Industry,False,,False
+nme_state_overview_2024_25.csv,data/state/nme_state_overview_2024_25.csv,8,15,False,,False,,True,Direct_Employment,False
+nme_state_top100_industry_turnover_2024_25.csv,data/state/nme_state_top100_industry_turnover_2024_25.csv,34,4,False,,True,Industry,False,,False
+nme_state_top100_summary_2024_25.csv,data/state/nme_state_top100_summary_2024_25.csv,8,6,False,,False,,False,,False
+nme_superannuation_top10_assets_2024_25.csv,data/superannuation/nme_superannuation_top10_assets_2024_25.csv,10,8,False,,False,,False,,False
+nme_superannuation_top10_turnover_2024_25.csv,data/superannuation/nme_superannuation_top10_turnover_2024_25.csv,10,8,False,,False,,False,,False
+nme_top100_assets_2024_25.csv,data/top100/nme_top100_assets_2024_25.csv,100,7,False,,False,,False,,False
+nme_top100_assets_data_quality_notes_2024_25.csv,data/top100/nme_top100_assets_data_quality_notes_2024_25.csv,8,6,False,,False,,False,,False
+nme_top100_turnover_2024_25.csv,data/top100/nme_top100_turnover_2024_25.csv,100,7,False,,False,,False,,False

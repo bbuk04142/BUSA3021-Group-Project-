@@ -1,0 +1,144 @@
+﻿Dataset_File,Relative_Path,Data_Area,Dataset_Rows,Column_Name,Data_Type,Non_Null_Count,Null_Count,Null_Percent,Unique_Count,Sample_Values
+nme_employment_2025.csv,persona3/NME/data/employment/nme_employment_2025.csv,employment,1,Year,int64,1,0,0.0,1,2025
+nme_employment_2025.csv,persona3/NME/data/employment/nme_employment_2025.csv,employment,1,Total_Direct_Employment,int64,1,0,0.0,1,94961
+nme_employment_2025.csv,persona3/NME/data/employment/nme_employment_2025.csv,employment,1,Full_Time_pct,float64,1,0,0.0,1,64.4
+nme_employment_2025.csv,persona3/NME/data/employment/nme_employment_2025.csv,employment,1,Part_Time_Casual_pct,float64,1,0,0.0,1,35.6
+nme_employment_five_year.csv,persona3/NME/data/employment/nme_employment_five_year.csv,employment,5,Year,int64,5,0,0.0,5,2021 | 2022 | 2023 | 2024 | 2025
+nme_employment_five_year.csv,persona3/NME/data/employment/nme_employment_five_year.csv,employment,5,Sector_Employment,int64,5,0,0.0,5,73056 | 77191 | 89046 | 94421 | 94961
+nme_employment_five_year.csv,persona3/NME/data/employment/nme_employment_five_year.csv,employment,5,Top100_Employment,int64,5,0,0.0,5,50521 | 52031 | 60465 | 58470 | 62701
+nme_employment_gender_2025.csv,persona3/NME/data/employment/nme_employment_gender_2025.csv,employment,3,Year,int64,3,0,0.0,1,2025
+nme_employment_gender_2025.csv,persona3/NME/data/employment/nme_employment_gender_2025.csv,employment,3,Category,str,3,0,0.0,3,Total workforce | Full time | Part-time casual
+nme_employment_gender_2025.csv,persona3/NME/data/employment/nme_employment_gender_2025.csv,employment,3,Female_pct,float64,3,0,0.0,3,63.2 | 55.9 | 76.4
+nme_employment_gender_2025.csv,persona3/NME/data/employment/nme_employment_gender_2025.csv,employment,3,Male_pct,float64,3,0,0.0,3,36.8 | 44.1 | 23.5
+nme_employment_impact_2025.csv,persona3/NME/data/employment/nme_employment_impact_2025.csv,employment,1,Year,int64,1,0,0.0,1,2025
+nme_employment_impact_2025.csv,persona3/NME/data/employment/nme_employment_impact_2025.csv,employment,1,Direct_Employment,int64,1,0,0.0,1,94961
+nme_employment_impact_2025.csv,persona3/NME/data/employment/nme_employment_impact_2025.csv,employment,1,SME_Members,int64,1,0,0.0,1,369955
+nme_employment_impact_2025.csv,persona3/NME/data/employment/nme_employment_impact_2025.csv,employment,1,Additional_Employment_Supported,int64,1,0,0.0,1,268802
+nme_employment_impact_2025.csv,persona3/NME/data/employment/nme_employment_impact_2025.csv,employment,1,Total_Employment_Work_Impact,int64,1,0,0.0,1,363763
+nme_leadership_gender_2025.csv,persona3/NME/data/employment/nme_leadership_gender_2025.csv,employment,3,Year,int64,3,0,0.0,1,2025
+nme_leadership_gender_2025.csv,persona3/NME/data/employment/nme_leadership_gender_2025.csv,employment,3,Role,str,3,0,0.0,3,Directors (Average) | Chairs | CEOs
+nme_leadership_gender_2025.csv,persona3/NME/data/employment/nme_leadership_gender_2025.csv,employment,3,Female_pct,float64,3,0,0.0,3,39.5 | 32.0 | 20.0
+nme_leadership_gender_2025.csv,persona3/NME/data/employment/nme_leadership_gender_2025.csv,employment,3,Male_pct,float64,3,0,0.0,3,60.5 | 68.0 | 80.0
+nme_leadership_gender_five_year.csv,persona3/NME/data/employment/nme_leadership_gender_five_year.csv,employment,5,Year,int64,5,0,0.0,5,2021 | 2022 | 2023 | 2024 | 2025
+nme_leadership_gender_five_year.csv,persona3/NME/data/employment/nme_leadership_gender_five_year.csv,employment,5,Top100_Female_Chair_pct,float64,5,0,0.0,5,21.0 | 25.0 | 27.0 | 29.0 | 32.0
+nme_leadership_gender_five_year.csv,persona3/NME/data/employment/nme_leadership_gender_five_year.csv,employment,5,Top100_Female_CEO_pct,float64,5,0,0.0,4,17.0 | 23.0 | 19.0 | 20.0
+nme_leadership_gender_five_year.csv,persona3/NME/data/employment/nme_leadership_gender_five_year.csv,employment,5,ASX200_Female_Chair_pct,float64,5,0,0.0,5,10.5 | 9.5 | 10.0 | 12.6 | 12.5
+nme_leadership_gender_five_year.csv,persona3/NME/data/employment/nme_leadership_gender_five_year.csv,employment,5,ASX200_Female_CEO_pct,float64,5,0,0.0,4,5.0 | 7.0 | 9.5 | 10.0
+nme_industry_data_quality_notes_2024_25.csv,persona3/NME/data/industry/nme_industry_data_quality_notes_2024_25.csv,industry,8,Source_Page,int64,8,0,0.0,5,25 | 26 | 27 | 28 | 29
+nme_industry_data_quality_notes_2024_25.csv,persona3/NME/data/industry/nme_industry_data_quality_notes_2024_25.csv,industry,8,Industry,str,8,0,0.0,5,Agribusiness and Fisheries | Financial Services | Health Insurance | Motoring Services | Wholesaling and Purchasing Services
+nme_industry_data_quality_notes_2024_25.csv,persona3/NME/data/industry/nme_industry_data_quality_notes_2024_25.csv,industry,8,Note,str,8,0,0.0,4,"Agribusiness and Fisheries includes co-operatives and mutuals in agriculture, fisheries, rural supply and irrigation sectors. | State breakdown includes only organisations ranked among the Top 100. | On 1 July 2025, RAA sold 100% of its shares in RAA Insurance to Allianz Australia Insurance Limited. Consolidated financial results for RAA reflect continuing operations. | FY2024-25 annual returns for Plumbers Supplies Co-operative were not obtainable. FY2023-24 data were used as proximate estimates."
+nme_industry_leading_organisations_2024_25.csv,persona3/NME/data/industry/nme_industry_leading_organisations_2024_25.csv,industry,47,Industry,str,47,0,0.0,5,Agribusiness and Fisheries | Financial Services | Health Insurance | Motoring Services | Wholesaling and Purchasing Services
+nme_industry_leading_organisations_2024_25.csv,persona3/NME/data/industry/nme_industry_leading_organisations_2024_25.csv,industry,47,Industry_Rank,int64,47,0,0.0,10,1 | 2 | 3 | 4 | 5
+nme_industry_leading_organisations_2024_25.csv,persona3/NME/data/industry/nme_industry_leading_organisations_2024_25.csv,industry,47,Organisation,str,47,0,0.0,47,CBH Group | Norco Co-operative | WAMMCO International | Geraldton Fishermen's Co-op | Almondco Australia
+nme_industry_leading_organisations_2024_25.csv,persona3/NME/data/industry/nme_industry_leading_organisations_2024_25.csv,industry,47,State,str,47,0,0.0,7,WA | NSW | SA | VIC | QLD
+nme_industry_leading_organisations_2024_25.csv,persona3/NME/data/industry/nme_industry_leading_organisations_2024_25.csv,industry,47,Turnover_AUD,int64,47,0,0.0,47,5830000000 | 788000000 | 504300000 | 396500000 | 311900000
+nme_industry_leading_organisations_2024_25.csv,persona3/NME/data/industry/nme_industry_leading_organisations_2024_25.csv,industry,47,Assets_AUD,float64,46,1,2.13,46,4310000000.0 | 289700000.0 | 225600000.0 | 153000000.0 | 158800000.0
+nme_industry_leading_organisations_2024_25.csv,persona3/NME/data/industry/nme_industry_leading_organisations_2024_25.csv,industry,47,Members,float64,45,2,4.26,44,3505.0 | 262.0 | 836.0 | 313.0 | 150.0
+nme_industry_leading_organisations_2024_25.csv,persona3/NME/data/industry/nme_industry_leading_organisations_2024_25.csv,industry,47,National_Rank,float64,45,2,4.26,45,1.0 | 15.0 | 26.0 | 29.0 | 32.0
+nme_industry_leading_organisations_2024_25.csv,persona3/NME/data/industry/nme_industry_leading_organisations_2024_25.csv,industry,47,Source_Page,int64,47,0,0.0,5,25 | 26 | 27 | 28 | 29
+nme_industry_leading_organisations_2024_25.csv,persona3/NME/data/industry/nme_industry_leading_organisations_2024_25.csv,industry,47,Period,str,47,0,0.0,1,FY2024-25
+nme_industry_overview_2024_25.csv,persona3/NME/data/industry/nme_industry_overview_2024_25.csv,industry,5,Industry,str,5,0,0.0,5,Agribusiness and Fisheries | Financial Services | Health Insurance | Motoring Services | Wholesaling and Purchasing Services
+nme_industry_overview_2024_25.csv,persona3/NME/data/industry/nme_industry_overview_2024_25.csv,industry,5,Source_Page,int64,5,0,0.0,5,25 | 26 | 27 | 28 | 29
+nme_industry_overview_2024_25.csv,persona3/NME/data/industry/nme_industry_overview_2024_25.csv,industry,5,Total_Organisations,int64,5,0,0.0,5,207 | 118 | 21 | 8 | 32
+nme_industry_overview_2024_25.csv,persona3/NME/data/industry/nme_industry_overview_2024_25.csv,industry,5,Organisation_Change,int64,5,0,0.0,4,2 | -4 | 0 | -1
+nme_industry_overview_2024_25.csv,persona3/NME/data/industry/nme_industry_overview_2024_25.csv,industry,5,Combined_Turnover_AUD,int64,5,0,0.0,5,9470000000 | 14900000000 | 12770000000 | 6880000000 | 6360000000
+nme_industry_overview_2024_25.csv,persona3/NME/data/industry/nme_industry_overview_2024_25.csv,industry,5,Turnover_Change_pct,float64,5,0,0.0,5,17.8 | 8.6 | 5.9 | 2.6 | 1.6
+nme_industry_overview_2024_25.csv,persona3/NME/data/industry/nme_industry_overview_2024_25.csv,industry,5,Combined_Assets_AUD,int64,5,0,0.0,5,7550000000 | 204710000000 | 11020000000 | 15980000000 | 1430000000
+nme_industry_overview_2024_25.csv,persona3/NME/data/industry/nme_industry_overview_2024_25.csv,industry,5,Assets_Change_pct,float64,5,0,0.0,5,8.0 | 6.1 | 7.3 | 8.3 | 7.8
+nme_industry_overview_2024_25.csv,persona3/NME/data/industry/nme_industry_overview_2024_25.csv,industry,5,Membership,int64,5,0,0.0,5,54400 | 5410000 | 5520000 | 9820000 | 45700
+nme_industry_overview_2024_25.csv,persona3/NME/data/industry/nme_industry_overview_2024_25.csv,industry,5,Membership_Type,str,5,0,0.0,2,Combined SME membership | Combined membership
+nme_industry_overview_2024_25.csv,persona3/NME/data/industry/nme_industry_overview_2024_25.csv,industry,5,Membership_Change_pct,float64,5,0,0.0,5,2.7 | 1.3 | -0.6 | 1.7 | 8.5
+nme_industry_overview_2024_25.csv,persona3/NME/data/industry/nme_industry_overview_2024_25.csv,industry,5,Direct_Employment,int64,5,0,0.0,5,8000 | 25400 | 6400 | 14100 | 1355
+nme_industry_overview_2024_25.csv,persona3/NME/data/industry/nme_industry_overview_2024_25.csv,industry,5,Employment_Change_pct,float64,5,0,0.0,5,7.3 | 1.7 | 1.0 | 3.3 | 3.5
+nme_industry_overview_2024_25.csv,persona3/NME/data/industry/nme_industry_overview_2024_25.csv,industry,5,Top100_Count,int64,5,0,0.0,5,14 | 39 | 17 | 6 | 9
+nme_industry_overview_2024_25.csv,persona3/NME/data/industry/nme_industry_overview_2024_25.csv,industry,5,Top100_Combined_Revenue_AUD,float64,4,1,20.0,4,9130000000.0 | 14100000000.0 | 12670000000.0 | 6110000000.0
+nme_industry_overview_2024_25.csv,persona3/NME/data/industry/nme_industry_overview_2024_25.csv,industry,5,Top100_Assets_Under_Management_AUD,float64,4,1,20.0,4,6800000000.0 | 191120000000.0 | 10890000000.0 | 1360000000.0
+nme_industry_overview_2024_25.csv,persona3/NME/data/industry/nme_industry_overview_2024_25.csv,industry,5,Period,str,5,0,0.0,1,FY2024-25
+nme_industry_state_turnover_2024_25.csv,persona3/NME/data/industry/nme_industry_state_turnover_2024_25.csv,industry,28,Industry,str,28,0,0.0,5,Agribusiness and Fisheries | Financial Services | Health Insurance | Motoring Services | Wholesaling and Purchasing Services
+nme_industry_state_turnover_2024_25.csv,persona3/NME/data/industry/nme_industry_state_turnover_2024_25.csv,industry,28,State,str,28,0,0.0,6,WA | NSW | SA | VIC | QLD
+nme_industry_state_turnover_2024_25.csv,persona3/NME/data/industry/nme_industry_state_turnover_2024_25.csv,industry,28,Turnover_AUD,int64,28,0,0.0,28,6730000000 | 1790000000 | 311900000 | 171100000 | 133500000
+nme_industry_state_turnover_2024_25.csv,persona3/NME/data/industry/nme_industry_state_turnover_2024_25.csv,industry,28,Source_Page,int64,28,0,0.0,5,25 | 26 | 27 | 28 | 29
+nme_industry_state_turnover_2024_25.csv,persona3/NME/data/industry/nme_industry_state_turnover_2024_25.csv,industry,28,Period,str,28,0,0.0,1,FY2024-25
+nme_industry_state_turnover_2024_25.csv,persona3/NME/data/industry/nme_industry_state_turnover_2024_25.csv,industry,28,Coverage,str,28,0,0.0,1,Top 100 organisations only
+nme_top100_industry_count_2024_25.csv,persona3/NME/data/industry/nme_top100_industry_count_2024_25.csv,industry,14,Industry,str,14,0,0.0,14,Financial Services | Health Insurance | Agribusiness | Motoring Services | Purchasing Services
+nme_top100_industry_count_2024_25.csv,persona3/NME/data/industry/nme_top100_industry_count_2024_25.csv,industry,14,Organisation_Count,int64,14,0,0.0,8,39 | 17 | 11 | 6 | 5
+nme_top100_industry_count_2024_25.csv,persona3/NME/data/industry/nme_top100_industry_count_2024_25.csv,industry,14,Source_Page,int64,14,0,0.0,1,16
+nme_top100_industry_count_2024_25.csv,persona3/NME/data/industry/nme_top100_industry_count_2024_25.csv,industry,14,Period,str,14,0,0.0,1,FY2024-25
+nme_top100_industry_revenue_2024_25.csv,persona3/NME/data/industry/nme_top100_industry_revenue_2024_25.csv,industry,7,Industry,str,7,0,0.0,7,Financial Services | Health Insurance | Agribusiness | Motoring Services | Purchasing Services
+nme_top100_industry_revenue_2024_25.csv,persona3/NME/data/industry/nme_top100_industry_revenue_2024_25.csv,industry,7,Gross_Revenue_AUD,int64,7,0,0.0,7,14100000000 | 12670000000 | 8560000000 | 6870000000 | 4840000000
+nme_top100_industry_revenue_2024_25.csv,persona3/NME/data/industry/nme_top100_industry_revenue_2024_25.csv,industry,7,Source_Page,int64,7,0,0.0,1,16
+nme_top100_industry_revenue_2024_25.csv,persona3/NME/data/industry/nme_top100_industry_revenue_2024_25.csv,industry,7,Period,str,7,0,0.0,1,FY2024-25
+nme_state_data_quality_notes_2024_25.csv,persona3/NME/data/state/nme_state_data_quality_notes_2024_25.csv,state,10,State,str,10,0,0.0,6,ALL | QLD | SA | VIC | TAS
+nme_state_data_quality_notes_2024_25.csv,persona3/NME/data/state/nme_state_data_quality_notes_2024_25.csv,state,10,Source_Page,str,10,0,0.0,8,18-23 | 21 | 22 | 20 | 23
+nme_state_data_quality_notes_2024_25.csv,persona3/NME/data/state/nme_state_data_quality_notes_2024_25.csv,state,10,Issue_Type,str,10,0,0.0,8,Scope | Timeliness | Cross-state allocation | Corporate change | Missing value
+nme_state_data_quality_notes_2024_25.csv,persona3/NME/data/state/nme_state_data_quality_notes_2024_25.csv,state,10,Note,str,10,0,0.0,10,"Industry breakdown includes only state-based co-operatives and mutuals ranked among the Top 100. | Combined turnover and asset data exclude member-owned superannuation funds. | FY2024-25 data was not obtained from the Queensland Registrar for Co-operatives. The total number of co-operatives and mutuals in Queensland is based on data retrieved for the previous period. | People First Bank appears in the South Australia leading organisations table because it maintains co-headquarters in Adelaide. To avoid duplication, its figures are assigned to Queensland in totals and aggregated data, and South Australian totals exclude People First Bank. | RAA sold 100% of its shares in RAA Insurance to Allianz Australia Insurance Limited on 1 July 2025. Consolidated financial results for RAA reflect continuing operations."
+nme_state_leading_organisations_2024_25.csv,persona3/NME/data/state/nme_state_leading_organisations_2024_25.csv,state,66,State,str,66,0,0.0,8,NSW | WA | VIC | QLD | SA
+nme_state_leading_organisations_2024_25.csv,persona3/NME/data/state/nme_state_leading_organisations_2024_25.csv,state,66,State_Rank,int64,66,0,0.0,10,1 | 2 | 3 | 4 | 5
+nme_state_leading_organisations_2024_25.csv,persona3/NME/data/state/nme_state_leading_organisations_2024_25.csv,state,66,Organisation,str,66,0,0.0,65,HCF | Newcastle Greater Mutual Group | Teachers Health | NRMA | Avant Mutual Group
+nme_state_leading_organisations_2024_25.csv,persona3/NME/data/state/nme_state_leading_organisations_2024_25.csv,state,66,Industry,str,66,0,0.0,15,Health Insurance | Financial Services | Motoring Services | Agribusiness | Wholesaling
+nme_state_leading_organisations_2024_25.csv,persona3/NME/data/state/nme_state_leading_organisations_2024_25.csv,state,66,Turnover_AUD,int64,66,0,0.0,65,4430000000 | 1180000000 | 1080000000 | 1050000000 | 863300000
+nme_state_leading_organisations_2024_25.csv,persona3/NME/data/state/nme_state_leading_organisations_2024_25.csv,state,66,Assets_AUD,float64,65,1,1.52,64,3380000000.0 | 23120000000.0 | 861300000.0 | 2570000000.0 | 2690000000.0
+nme_state_leading_organisations_2024_25.csv,persona3/NME/data/state/nme_state_leading_organisations_2024_25.csv,state,66,Members,float64,62,4,6.06,60,2060000.0 | 635000.0 | 440300.0 | 3400000.0 | 95000.0
+nme_state_leading_organisations_2024_25.csv,persona3/NME/data/state/nme_state_leading_organisations_2024_25.csv,state,66,National_Rank,float64,57,9,13.64,56,2.0 | 9.0 | 11.0 | 12.0 | 14.0
+nme_state_leading_organisations_2024_25.csv,persona3/NME/data/state/nme_state_leading_organisations_2024_25.csv,state,66,Source_Page,int64,66,0,0.0,7,18 | 19 | 20 | 21 | 22
+nme_state_overview_2024_25.csv,persona3/NME/data/state/nme_state_overview_2024_25.csv,state,8,State,str,8,0,0.0,8,NSW | WA | VIC | QLD | SA
+nme_state_overview_2024_25.csv,persona3/NME/data/state/nme_state_overview_2024_25.csv,state,8,State_Name,str,8,0,0.0,8,New South Wales | Western Australia | Victoria | Queensland | South Australia
+nme_state_overview_2024_25.csv,persona3/NME/data/state/nme_state_overview_2024_25.csv,state,8,Total_CME_Count,int64,8,0,0.0,7,741 | 105 | 572 | 206 | 30
+nme_state_overview_2024_25.csv,persona3/NME/data/state/nme_state_overview_2024_25.csv,state,8,CME_Count_Change,int64,8,0,0.0,6,-21 | 0 | -9 | 1 | 2
+nme_state_overview_2024_25.csv,persona3/NME/data/state/nme_state_overview_2024_25.csv,state,8,Combined_Turnover_AUD,int64,8,0,0.0,8,18230000000 | 16670000000 | 9360000000 | 6620000000 | 2780000000
+nme_state_overview_2024_25.csv,persona3/NME/data/state/nme_state_overview_2024_25.csv,state,8,Turnover_Change_Pct,float64,8,0,0.0,8,3.0 | 14.1 | 9.2 | 7.3 | -4.2
+nme_state_overview_2024_25.csv,persona3/NME/data/state/nme_state_overview_2024_25.csv,state,8,Combined_Assets_AUD,int64,8,0,0.0,8,95490000000 | 21380000000 | 48570000000 | 60910000000 | 17990000000
+nme_state_overview_2024_25.csv,persona3/NME/data/state/nme_state_overview_2024_25.csv,state,8,Assets_Change_Pct,float64,8,0,0.0,8,5.9 | 8.5 | 5.8 | 5.6 | 9.2
+nme_state_overview_2024_25.csv,persona3/NME/data/state/nme_state_overview_2024_25.csv,state,8,Combined_Membership,int64,8,0,0.0,8,8980000 | 2860000 | 4450000 | 3280000 | 1730000
+nme_state_overview_2024_25.csv,persona3/NME/data/state/nme_state_overview_2024_25.csv,state,8,Membership_Change_Pct,float64,8,0,0.0,8,0.6 | -0.6 | 1.5 | 0.7 | -4.2
+nme_state_overview_2024_25.csv,persona3/NME/data/state/nme_state_overview_2024_25.csv,state,8,SME_Sole_Trader_Membership,float64,4,4,50.0,4,169300.0 | 89300.0 | 65500.0 | 43600.0
+nme_state_overview_2024_25.csv,persona3/NME/data/state/nme_state_overview_2024_25.csv,state,8,SME_Membership_Change_Pct,float64,4,4,50.0,4,4.0 | -8.2 | 10.3 | 6.6
+nme_state_overview_2024_25.csv,persona3/NME/data/state/nme_state_overview_2024_25.csv,state,8,Direct_Employment,int64,8,0,0.0,8,28700 | 12200 | 27300 | 15600 | 6000
+nme_state_overview_2024_25.csv,persona3/NME/data/state/nme_state_overview_2024_25.csv,state,8,Employment_Change_Pct,float64,8,0,0.0,7,-3.4 | 4.0 | 4.5 | 4.6 | 2.5
+nme_state_overview_2024_25.csv,persona3/NME/data/state/nme_state_overview_2024_25.csv,state,8,Source_Page,int64,8,0,0.0,7,18 | 19 | 20 | 21 | 22
+nme_state_top100_industry_turnover_2024_25.csv,persona3/NME/data/state/nme_state_top100_industry_turnover_2024_25.csv,state,34,State,str,34,0,0.0,6,NSW | WA | VIC | QLD | SA
+nme_state_top100_industry_turnover_2024_25.csv,persona3/NME/data/state/nme_state_top100_industry_turnover_2024_25.csv,state,34,Industry,str,34,0,0.0,10,Motoring Services | Wholesaling | Agribusiness | Health Insurance | Financial Services
+nme_state_top100_industry_turnover_2024_25.csv,persona3/NME/data/state/nme_state_top100_industry_turnover_2024_25.csv,state,34,Top100_Turnover_AUD,int64,34,0,0.0,34,1050000000 | 1900000000 | 1610000000 | 7080000000 | 5360000000
+nme_state_top100_industry_turnover_2024_25.csv,persona3/NME/data/state/nme_state_top100_industry_turnover_2024_25.csv,state,34,Source_Page,int64,34,0,0.0,6,18 | 19 | 20 | 21 | 22
+nme_state_top100_summary_2024_25.csv,persona3/NME/data/state/nme_state_top100_summary_2024_25.csv,state,8,State,str,8,0,0.0,8,NSW | VIC | SA | WA | QLD
+nme_state_top100_summary_2024_25.csv,persona3/NME/data/state/nme_state_top100_summary_2024_25.csv,state,8,Top100_Count,int64,8,0,0.0,7,41 | 20 | 11 | 10 | 4
+nme_state_top100_summary_2024_25.csv,persona3/NME/data/state/nme_state_top100_summary_2024_25.csv,state,8,Top100_Combined_Revenue_AUD,int64,8,0,0.0,8,16850000000 | 8310000000 | 2510000000 | 16110000000 | 5920000000
+nme_state_top100_summary_2024_25.csv,persona3/NME/data/state/nme_state_top100_summary_2024_25.csv,state,8,Top100_Assets_Under_Management_AUD,float64,7,1,12.5,7,87870000000.0 | 42400000000.0 | 16710000000.0 | 20890000000.0 | 56970000000.0
+nme_state_top100_summary_2024_25.csv,persona3/NME/data/state/nme_state_top100_summary_2024_25.csv,state,8,Summary_Source_Page,int64,8,0,0.0,1,17
+nme_state_top100_summary_2024_25.csv,persona3/NME/data/state/nme_state_top100_summary_2024_25.csv,state,8,Snapshot_Source_Page,int64,8,0,0.0,7,18 | 20 | 22 | 19 | 21
+nme_superannuation_top10_assets_2024_25.csv,persona3/NME/data/superannuation/nme_superannuation_top10_assets_2024_25.csv,superannuation,10,Rank,int64,10,0,0.0,10,1 | 2 | 3 | 4 | 5
+nme_superannuation_top10_assets_2024_25.csv,persona3/NME/data/superannuation/nme_superannuation_top10_assets_2024_25.csv,superannuation,10,Name,str,10,0,0.0,10,AustralianSuper | Australian Retirement Trust | Aware Super | UniSuper | Hostplus
+nme_superannuation_top10_assets_2024_25.csv,persona3/NME/data/superannuation/nme_superannuation_top10_assets_2024_25.csv,superannuation,10,State,str,10,0,0.0,3,VIC | QLD | NSW
+nme_superannuation_top10_assets_2024_25.csv,persona3/NME/data/superannuation/nme_superannuation_top10_assets_2024_25.csv,superannuation,10,Gross_Assets_AUD,int64,10,0,0.0,10,412301000000 | 363649000000 | 206801000000 | 162298000000 | 136233269000
+nme_superannuation_top10_assets_2024_25.csv,persona3/NME/data/superannuation/nme_superannuation_top10_assets_2024_25.csv,superannuation,10,Liabilities_AUD,int64,10,0,0.0,10,23004000000 | 12955000000 | 6494000000 | 4328000000 | 1685571000
+nme_superannuation_top10_assets_2024_25.csv,persona3/NME/data/superannuation/nme_superannuation_top10_assets_2024_25.csv,superannuation,10,Equity_AUD,int64,10,0,0.0,10,389297000000 | 350694000000 | 200307000000 | 157970000000 | 134547698000
+nme_superannuation_top10_assets_2024_25.csv,persona3/NME/data/superannuation/nme_superannuation_top10_assets_2024_25.csv,superannuation,10,Members,int64,10,0,0.0,10,3670000 | 2450000 | 1240000 | 705800 | 1870000
+nme_superannuation_top10_assets_2024_25.csv,persona3/NME/data/superannuation/nme_superannuation_top10_assets_2024_25.csv,superannuation,10,Source_Page,int64,10,0,0.0,1,44
+nme_superannuation_top10_turnover_2024_25.csv,persona3/NME/data/superannuation/nme_superannuation_top10_turnover_2024_25.csv,superannuation,10,Rank,int64,10,0,0.0,10,1 | 2 | 3 | 4 | 5
+nme_superannuation_top10_turnover_2024_25.csv,persona3/NME/data/superannuation/nme_superannuation_top10_turnover_2024_25.csv,superannuation,10,Name,str,10,0,0.0,10,AustralianSuper | Australian Retirement Trust | Aware Super | UniSuper | Hostplus
+nme_superannuation_top10_turnover_2024_25.csv,persona3/NME/data/superannuation/nme_superannuation_top10_turnover_2024_25.csv,superannuation,10,State,str,10,0,0.0,3,VIC | QLD | NSW
+nme_superannuation_top10_turnover_2024_25.csv,persona3/NME/data/superannuation/nme_superannuation_top10_turnover_2024_25.csv,superannuation,10,Gross_Turnover_AUD,int64,10,0,0.0,10,37179000000 | 34751000000 | 21462000000 | 16922000000 | 13109016000
+nme_superannuation_top10_turnover_2024_25.csv,persona3/NME/data/superannuation/nme_superannuation_top10_turnover_2024_25.csv,superannuation,10,ABBT_AUD,int64,10,0,0.0,10,35500000000 | 33504000000 | 20526000000 | 16246000000 | 12881368000
+nme_superannuation_top10_turnover_2024_25.csv,persona3/NME/data/superannuation/nme_superannuation_top10_turnover_2024_25.csv,superannuation,10,ABAT_AUD,int64,10,0,0.0,10,33385000000 | 31320000000 | 18952000000 | 15336000000 | 12952440000
+nme_superannuation_top10_turnover_2024_25.csv,persona3/NME/data/superannuation/nme_superannuation_top10_turnover_2024_25.csv,superannuation,10,Gross_Assets_AUD,int64,10,0,0.0,10,412301000000 | 363649000000 | 206801000000 | 162298000000 | 136233269000
+nme_superannuation_top10_turnover_2024_25.csv,persona3/NME/data/superannuation/nme_superannuation_top10_turnover_2024_25.csv,superannuation,10,Source_Page,int64,10,0,0.0,1,44
+nme_top100_assets_2024_25.csv,persona3/NME/data/top100/nme_top100_assets_2024_25.csv,top100,100,Rank,int64,100,0,0.0,100,1 | 2 | 3 | 4 | 5
+nme_top100_assets_2024_25.csv,persona3/NME/data/top100/nme_top100_assets_2024_25.csv,top100,100,Name,str,100,0,0.0,100,People First Bank | Newcastle Greater Mutual Group | Great Southern Bank | Bank Australia | Teachers Mutual Bank Limited
+nme_top100_assets_2024_25.csv,persona3/NME/data/top100/nme_top100_assets_2024_25.csv,top100,100,State,str,100,0,0.0,8,QLD | NSW | VIC | SA | WA
+nme_top100_assets_2024_25.csv,persona3/NME/data/top100/nme_top100_assets_2024_25.csv,top100,100,Gross_Assets_AUD,int64,100,0,0.0,100,25330500000 | 23119100000 | 21127200000 | 12316000000 | 11485400000
+nme_top100_assets_2024_25.csv,persona3/NME/data/top100/nme_top100_assets_2024_25.csv,top100,100,Liabilities_AUD,float64,99,1,1.0,99,23842900000.0 | 21134500000.0 | 19732000000.0 | 11537000000.0 | 10714400000.0
+nme_top100_assets_2024_25.csv,persona3/NME/data/top100/nme_top100_assets_2024_25.csv,top100,100,Equity_AUD,float64,99,1,1.0,99,1487600000.0 | 1984600000.0 | 1395200000.0 | 778000000.0 | 771000000.0
+nme_top100_assets_2024_25.csv,persona3/NME/data/top100/nme_top100_assets_2024_25.csv,top100,100,Source_Page,int64,100,0,0.0,3,45 | 46 | 47
+nme_top100_assets_data_quality_notes_2024_25.csv,persona3/NME/data/top100/nme_top100_assets_data_quality_notes_2024_25.csv,top100,8,Rank,int64,8,0,0.0,8,4 | 17 | 36 | 50 | 57
+nme_top100_assets_data_quality_notes_2024_25.csv,persona3/NME/data/top100/nme_top100_assets_data_quality_notes_2024_25.csv,top100,8,Name,str,8,0,0.0,8,Bank Australia | Unity Bank | Common Equity Housing Limited (CEHL) | Medical Indemnity Protection Society (MIPS) | CBHS Health Fund
+nme_top100_assets_data_quality_notes_2024_25.csv,persona3/NME/data/top100/nme_top100_assets_data_quality_notes_2024_25.csv,top100,8,Issue_Type,str,8,0,0.0,2,Accounting identity discrepancy | Missing source value
+nme_top100_assets_data_quality_notes_2024_25.csv,persona3/NME/data/top100/nme_top100_assets_data_quality_notes_2024_25.csv,top100,8,Source_Observation,str,8,0,0.0,8,"Gross Assets = 12,316,000,000; Liabilities + Equity = 12,315,000,000; difference = 1,000,000 AUD. | Gross Assets = 3,746,818,000; Liabilities + Equity = 3,746,819,000; difference = -1,000 AUD. | Gross Assets = 1,175,419,029; Liabilities + Equity = 1,175,473,029; difference = -54,000 AUD. | Gross Assets = 625,521,000; Liabilities + Equity = 625,520,000; difference = 1,000 AUD. | Gross Assets = 564,598,000; Liabilities + Equity = 970,575,000; difference = -405,977,000 AUD."
+nme_top100_assets_data_quality_notes_2024_25.csv,persona3/NME/data/top100/nme_top100_assets_data_quality_notes_2024_25.csv,top100,8,Treatment,str,8,0,0.0,2,All values preserved exactly as displayed in the NME Report 2026. No correction was made. | Missing values retained as blank/NA. No value was inferred or imputed.
+nme_top100_assets_data_quality_notes_2024_25.csv,persona3/NME/data/top100/nme_top100_assets_data_quality_notes_2024_25.csv,top100,8,Source_Page,int64,8,0,0.0,3,45 | 46 | 47
+nme_top100_turnover_2024_25.csv,persona3/NME/data/top100/nme_top100_turnover_2024_25.csv,top100,100,Rank,int64,100,0,0.0,100,1 | 2 | 3 | 4 | 5
+nme_top100_turnover_2024_25.csv,persona3/NME/data/top100/nme_top100_turnover_2024_25.csv,top100,100,Name,str,100,0,0.0,100,CBH Group | HCF | Capricorn Society | Australian Unity | HBF Health
+nme_top100_turnover_2024_25.csv,persona3/NME/data/top100/nme_top100_turnover_2024_25.csv,top100,100,State,str,100,0,0.0,8,WA | NSW | VIC | QLD | SA
+nme_top100_turnover_2024_25.csv,persona3/NME/data/top100/nme_top100_turnover_2024_25.csv,top100,100,Gross turnover,int64,100,0,0.0,100,5829581000 | 4433556000 | 3974094000 | 2602859000 | 2424100000
+nme_top100_turnover_2024_25.csv,persona3/NME/data/top100/nme_top100_turnover_2024_25.csv,top100,100,EBIT,float64,98,2,2.0,98,285525000.0 | 198283000.0 | 63748000.0 | 188604000.0 | 135500000.0
+nme_top100_turnover_2024_25.csv,persona3/NME/data/top100/nme_top100_turnover_2024_25.csv,top100,100,NPAT,float64,99,1,1.0,99,213342000.0 | 195335000.0 | 46195000.0 | 26561000.0 | 131200000.0
+nme_top100_turnover_2024_25.csv,persona3/NME/data/top100/nme_top100_turnover_2024_25.csv,top100,100,Gross assets,float64,99,1,1.0,99,4311362000.0 | 3383854000.0 | 932304000.0 | 10502236000.0 | 2034900000.0

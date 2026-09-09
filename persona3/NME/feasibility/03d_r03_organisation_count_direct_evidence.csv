@@ -1,0 +1,7 @@
+﻿Requirement_ID,Requirement,Dataset_File,Relative_Path,Count_Field,Granularity,Dataset_Rows,Non_Null_Count_Values,Min_Count,Max_Count,Sum_of_Count_Field,State_Field,Industry_Field
+R03,CME Organisation Count,nme_industry_overview_2024_25.csv,persona3/NME/data/industry/nme_industry_overview_2024_25.csv,Total_Organisations,Industry,5,5,8.0,207.0,386.0,,Industry
+R03,CME Organisation Count,nme_industry_overview_2024_25.csv,persona3/NME/data/industry/nme_industry_overview_2024_25.csv,Top100_Count,Industry,5,5,6.0,39.0,85.0,,Industry
+R03,CME Organisation Count,nme_top100_industry_count_2024_25.csv,persona3/NME/data/industry/nme_top100_industry_count_2024_25.csv,Organisation_Count,Industry,14,14,1.0,39.0,100.0,,Industry
+R03,CME Organisation Count,nme_state_overview_2024_25.csv,persona3/NME/data/state/nme_state_overview_2024_25.csv,Total_CME_Count,State,8,8,20.0,741.0,1810.0,State,
+R03,CME Organisation Count,nme_state_overview_2024_25.csv,persona3/NME/data/state/nme_state_overview_2024_25.csv,CME_Count_Change,State,8,8,-21.0,2.0,-29.0,State,
+R03,CME Organisation Count,nme_state_top100_summary_2024_25.csv,persona3/NME/data/state/nme_state_top100_summary_2024_25.csv,Top100_Count,State,8,8,1.0,41.0,100.0,State,

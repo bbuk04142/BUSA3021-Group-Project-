@@ -1,0 +1,8 @@
+﻿Dataset,Dimension,Dimension_Field,Distinct_Values,Values,Granularity
+nme_industry_leading_organisations_2024_25.csv,State,State,7,NSW | NT | QLD | SA | TAS | VIC | WA,Organisation × State × Industry × Period
+nme_industry_leading_organisations_2024_25.csv,Industry,Industry,5,Agribusiness and Fisheries | Financial Services | Health Insurance | Motoring Services | Wholesaling and Purchasing Services,Organisation × State × Industry × Period
+nme_industry_overview_2024_25.csv,Industry,Industry,5,Agribusiness and Fisheries | Financial Services | Health Insurance | Motoring Services | Wholesaling and Purchasing Services,Industry × Period
+nme_state_leading_organisations_2024_25.csv,State,State,8,ACT | NSW | NT | QLD | SA | TAS | VIC | WA,Organisation × State × Industry
+nme_state_leading_organisations_2024_25.csv,Industry,Industry,15,Agribusiness | Community Services | Employment Services | Financial Services | Fishing | Health Insurance | Health Services | Housing | Medical Services | Motoring Services | Purchasing | Purchasing Services | Retailing | Sport & Recreation | Wholesaling,Organisation × State × Industry
+nme_state_overview_2024_25.csv,State,State,8,ACT | NSW | NT | QLD | SA | TAS | VIC | WA,State
+nme_superannuation_top10_assets_2024_25.csv,State,State,3,NSW | QLD | VIC,Organisation × State

@@ -1,0 +1,6 @@
+﻿Dataset,Relative_Path,Candidate_Field,Candidate_Classification,Non_Null_Values,Distinct_Values,Sample_Values,Has_State,Has_Industry,Has_Organisation
+nme_leadership_gender_2025.csv,data/employment/nme_leadership_gender_2025.csv,Role,Broader workforce-role candidate,3,3,Directors (Average) | Chairs | CEOs,False,False,False
+nme_leadership_gender_five_year.csv,data/employment/nme_leadership_gender_five_year.csv,Top100_Female_Chair_pct,Leadership role only - not general occupation data,5,5,21.0 | 25.0 | 27.0 | 29.0 | 32.0,False,False,False
+nme_leadership_gender_five_year.csv,data/employment/nme_leadership_gender_five_year.csv,Top100_Female_CEO_pct,Leadership role only - not general occupation data,5,4,17.0 | 23.0 | 19.0 | 20.0,False,False,False
+nme_leadership_gender_five_year.csv,data/employment/nme_leadership_gender_five_year.csv,ASX200_Female_Chair_pct,Leadership role only - not general occupation data,5,5,10.5 | 9.5 | 10.0 | 12.6 | 12.5,False,False,False
+nme_leadership_gender_five_year.csv,data/employment/nme_leadership_gender_five_year.csv,ASX200_Female_CEO_pct,Leadership role only - not general occupation data,5,4,5.0 | 7.0 | 9.5 | 10.0,False,False,False

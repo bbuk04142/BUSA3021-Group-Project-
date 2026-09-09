@@ -1,0 +1,8 @@
+﻿Requirement_ID,Requirement,Dataset_File,Relative_Path,Organisation_Field,Listing_Granularity,Dataset_Rows,Non_Null_Organisation_Rows,Unique_Organisation_Count,Has_State,Has_Industry
+R03,CME Organisation Count,nme_industry_leading_organisations_2024_25.csv,persona3/NME/data/industry/nme_industry_leading_organisations_2024_25.csv,Organisation,Organisation × State × Industry,47,47,47,Yes,Yes
+R03,CME Organisation Count,nme_state_leading_organisations_2024_25.csv,persona3/NME/data/state/nme_state_leading_organisations_2024_25.csv,Organisation,Organisation × State × Industry,66,66,65,Yes,Yes
+R03,CME Organisation Count,nme_superannuation_top10_assets_2024_25.csv,persona3/NME/data/superannuation/nme_superannuation_top10_assets_2024_25.csv,Name,Organisation × State,10,10,10,Yes,No
+R03,CME Organisation Count,nme_superannuation_top10_turnover_2024_25.csv,persona3/NME/data/superannuation/nme_superannuation_top10_turnover_2024_25.csv,Name,Organisation × State,10,10,10,Yes,No
+R03,CME Organisation Count,nme_top100_assets_2024_25.csv,persona3/NME/data/top100/nme_top100_assets_2024_25.csv,Name,Organisation × State,100,100,100,Yes,No
+R03,CME Organisation Count,nme_top100_assets_data_quality_notes_2024_25.csv,persona3/NME/data/top100/nme_top100_assets_data_quality_notes_2024_25.csv,Name,Organisation,8,8,8,No,No
+R03,CME Organisation Count,nme_top100_turnover_2024_25.csv,persona3/NME/data/top100/nme_top100_turnover_2024_25.csv,Name,Organisation × State,100,100,100,Yes,No
