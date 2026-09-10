@@ -1,0 +1,9 @@
+﻿Overview_State,Overview_State_Name,Overview_Total_CME_Count,Overview_CME_Count_Change,Overview_Combined_Turnover_AUD,Overview_Turnover_Change_Pct,Overview_Combined_Assets_AUD,Overview_Assets_Change_Pct,Overview_Combined_Membership,Overview_Membership_Change_Pct,Overview_SME_Sole_Trader_Membership,Overview_SME_Membership_Change_Pct,Overview_Direct_Employment,Overview_Employment_Change_Pct,Overview_Source_Page,State_Key,Top100_State,Top100_Top100_Count,Top100_Top100_Combined_Revenue_AUD,Top100_Top100_Assets_Under_Management_AUD,Top100_Summary_Source_Page,Top100_Snapshot_Source_Page
+NSW,New South Wales,741,-21,18230000000,3.0,95490000000,5.9,8980000,0.6,169300.0,4.0,28700,-3.4,18,NSW,NSW,41,16850000000,87870000000.0,17,18
+WA,Western Australia,105,0,16670000000,14.1,21380000000,8.5,2860000,-0.6,89300.0,-8.2,12200,4.0,19,WA,WA,11,16110000000,20890000000.0,17,19
+VIC,Victoria,572,-9,9360000000,9.2,48570000000,5.8,4450000,1.5,65500.0,10.3,27300,4.5,20,VIC,VIC,20,8310000000,42400000000.0,17,20
+QLD,Queensland,206,1,6620000000,7.3,60910000000,5.6,3280000,0.7,,,15600,4.6,21,QLD,QLD,10,5920000000,56970000000.0,17,21
+SA,South Australia,105,2,2780000000,-4.2,17990000000,9.2,1730000,-4.2,43600.0,6.6,6000,2.5,22,SA,SA,11,2510000000,16710000000.0,17,22
+TAS,Tasmania,30,0,821100000,11.9,2760000000,13.3,372800,2.6,,,1100,-3.6,23,TAS,TAS,4,701600000,2610000000.0,17,23
+NT,Northern Territory,31,-1,697500000,14.2,764700000,20.2,35660,1.1,,,3800,4.5,24,NT,NT,2,277700000,264400000.0,17,24
+ACT,Australian Capital Territory,20,-1,195500000,11.6,292600000,42.3,20100,0.0,,,221,18.8,24,ACT,ACT,1,167000000,,17,24

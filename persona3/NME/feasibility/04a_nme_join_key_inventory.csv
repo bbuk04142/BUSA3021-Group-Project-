@@ -1,0 +1,43 @@
+﻿Dataset,Relative_Path,Rows,Candidate_Dimension,Column,Non_Null_Count,Unique_Non_Null,Duplicate_Non_Null_Count,Uniqueness_Ratio,Sample_Values
+nme_industry_data_quality_notes_2024_25.csv,data/industry/nme_industry_data_quality_notes_2024_25.csv,8,Industry,Industry,8,5,3,0.625,Agribusiness and Fisheries | Financial Services | Health Insurance | Motoring Services | Wholesaling and Purchasing Services
+nme_industry_leading_organisations_2024_25.csv,data/industry/nme_industry_leading_organisations_2024_25.csv,47,Industry,Industry,47,5,42,0.1064,Agribusiness and Fisheries | Financial Services | Health Insurance | Motoring Services | Wholesaling and Purchasing Services
+nme_industry_overview_2024_25.csv,data/industry/nme_industry_overview_2024_25.csv,5,Industry,Industry,5,5,0,1.0,Agribusiness and Fisheries | Financial Services | Health Insurance | Motoring Services | Wholesaling and Purchasing Services
+nme_industry_state_turnover_2024_25.csv,data/industry/nme_industry_state_turnover_2024_25.csv,28,Industry,Industry,28,5,23,0.1786,Agribusiness and Fisheries | Financial Services | Health Insurance | Motoring Services | Wholesaling and Purchasing Services
+nme_state_leading_organisations_2024_25.csv,data/state/nme_state_leading_organisations_2024_25.csv,66,Industry,Industry,66,15,51,0.2273,Health Insurance | Financial Services | Motoring Services | Agribusiness | Wholesaling | Purchasing | Fishing | Medical Services | Health Services | Sport & Recreation
+nme_state_top100_industry_turnover_2024_25.csv,data/state/nme_state_top100_industry_turnover_2024_25.csv,34,Industry,Industry,34,10,24,0.2941,Motoring Services | Wholesaling | Agribusiness | Health Insurance | Financial Services | Other | Purchasing Services | Medical Services | Medical & Health Services | Sport & Recreation
+nme_top100_industry_count_2024_25.csv,data/industry/nme_top100_industry_count_2024_25.csv,14,Industry,Industry,14,14,0,1.0,Financial Services | Health Insurance | Agribusiness | Motoring Services | Purchasing Services | Medical Services | Health Services | Retailing | Wholesaling | Education and Child Care
+nme_top100_industry_revenue_2024_25.csv,data/industry/nme_top100_industry_revenue_2024_25.csv,7,Industry,Industry,7,7,0,1.0,Financial Services | Health Insurance | Agribusiness | Motoring Services | Purchasing Services | Wholesaling | Other
+nme_industry_leading_organisations_2024_25.csv,data/industry/nme_industry_leading_organisations_2024_25.csv,47,Organisation,Organisation,47,47,0,1.0,CBH Group | Norco Co-operative | WAMMCO International | Geraldton Fishermen's Co-op | Almondco Australia | OZ Group Co-op | Australian Dairy Farmers Corporation | New South Wales Sugar Milling Co-op | Marquis Macadamias | Yenda Producers Co-op
+nme_state_leading_organisations_2024_25.csv,data/state/nme_state_leading_organisations_2024_25.csv,66,Organisation,Organisation,66,65,1,0.9848,HCF | Newcastle Greater Mutual Group | Teachers Health | NRMA | Avant Mutual Group | Norco Co-operative | CBHS Health Fund | Teachers Mutual Bank Limited | ILG Distribution Co-op | ILG Suppliers Co-op
+nme_employment_2025.csv,data/employment/nme_employment_2025.csv,1,Period,Year,1,1,0,1.0,2025
+nme_employment_five_year.csv,data/employment/nme_employment_five_year.csv,5,Period,Year,5,5,0,1.0,2021 | 2022 | 2023 | 2024 | 2025
+nme_employment_gender_2025.csv,data/employment/nme_employment_gender_2025.csv,3,Period,Year,3,1,2,0.3333,2025
+nme_employment_impact_2025.csv,data/employment/nme_employment_impact_2025.csv,1,Period,Year,1,1,0,1.0,2025
+nme_industry_leading_organisations_2024_25.csv,data/industry/nme_industry_leading_organisations_2024_25.csv,47,Period,Period,47,1,46,0.0213,FY2024-25
+nme_industry_overview_2024_25.csv,data/industry/nme_industry_overview_2024_25.csv,5,Period,Period,5,1,4,0.2,FY2024-25
+nme_industry_state_turnover_2024_25.csv,data/industry/nme_industry_state_turnover_2024_25.csv,28,Period,Period,28,1,27,0.0357,FY2024-25
+nme_leadership_gender_2025.csv,data/employment/nme_leadership_gender_2025.csv,3,Period,Year,3,1,2,0.3333,2025
+nme_leadership_gender_five_year.csv,data/employment/nme_leadership_gender_five_year.csv,5,Period,Year,5,5,0,1.0,2021 | 2022 | 2023 | 2024 | 2025
+nme_top100_industry_count_2024_25.csv,data/industry/nme_top100_industry_count_2024_25.csv,14,Period,Period,14,1,13,0.0714,FY2024-25
+nme_top100_industry_revenue_2024_25.csv,data/industry/nme_top100_industry_revenue_2024_25.csv,7,Period,Period,7,1,6,0.1429,FY2024-25
+nme_industry_leading_organisations_2024_25.csv,data/industry/nme_industry_leading_organisations_2024_25.csv,47,Rank,Industry_Rank,47,10,37,0.2128,1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10
+nme_industry_leading_organisations_2024_25.csv,data/industry/nme_industry_leading_organisations_2024_25.csv,47,Rank,National_Rank,45,45,0,1.0,1.0 | 15.0 | 26.0 | 29.0 | 32.0 | 37.0 | 52.0 | 56.0 | 63.0 | 65.0
+nme_state_leading_organisations_2024_25.csv,data/state/nme_state_leading_organisations_2024_25.csv,66,Rank,National_Rank,57,56,1,0.9825,2.0 | 9.0 | 11.0 | 12.0 | 14.0 | 15.0 | 19.0 | 21.0 | 22.0 | 23.0
+nme_state_leading_organisations_2024_25.csv,data/state/nme_state_leading_organisations_2024_25.csv,66,Rank,State_Rank,66,10,56,0.1515,1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10
+nme_superannuation_top10_assets_2024_25.csv,data/superannuation/nme_superannuation_top10_assets_2024_25.csv,10,Rank,Rank,10,10,0,1.0,1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10
+nme_superannuation_top10_turnover_2024_25.csv,data/superannuation/nme_superannuation_top10_turnover_2024_25.csv,10,Rank,Rank,10,10,0,1.0,1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10
+nme_top100_assets_2024_25.csv,data/top100/nme_top100_assets_2024_25.csv,100,Rank,Rank,100,100,0,1.0,1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10
+nme_top100_assets_data_quality_notes_2024_25.csv,data/top100/nme_top100_assets_data_quality_notes_2024_25.csv,8,Rank,Rank,8,8,0,1.0,4 | 17 | 36 | 50 | 57 | 78 | 86 | 89
+nme_top100_turnover_2024_25.csv,data/top100/nme_top100_turnover_2024_25.csv,100,Rank,Rank,100,100,0,1.0,1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10
+nme_industry_leading_organisations_2024_25.csv,data/industry/nme_industry_leading_organisations_2024_25.csv,47,State,State,47,7,40,0.1489,WA | NSW | SA | VIC | QLD | TAS | NT
+nme_industry_state_turnover_2024_25.csv,data/industry/nme_industry_state_turnover_2024_25.csv,28,State,State,28,6,22,0.2143,WA | NSW | SA | VIC | QLD | TAS
+nme_state_data_quality_notes_2024_25.csv,data/state/nme_state_data_quality_notes_2024_25.csv,10,State,State,10,6,4,0.6,ALL | QLD | SA | VIC | TAS | ACT
+nme_state_leading_organisations_2024_25.csv,data/state/nme_state_leading_organisations_2024_25.csv,66,State,State,66,8,58,0.1212,NSW | WA | VIC | QLD | SA | TAS | NT | ACT
+nme_state_overview_2024_25.csv,data/state/nme_state_overview_2024_25.csv,8,State,State,8,8,0,1.0,NSW | WA | VIC | QLD | SA | TAS | NT | ACT
+nme_state_overview_2024_25.csv,data/state/nme_state_overview_2024_25.csv,8,State,State_Name,8,8,0,1.0,New South Wales | Western Australia | Victoria | Queensland | South Australia | Tasmania | Northern Territory | Australian Capital Territory
+nme_state_top100_industry_turnover_2024_25.csv,data/state/nme_state_top100_industry_turnover_2024_25.csv,34,State,State,34,6,28,0.1765,NSW | WA | VIC | QLD | SA | TAS
+nme_state_top100_summary_2024_25.csv,data/state/nme_state_top100_summary_2024_25.csv,8,State,State,8,8,0,1.0,NSW | VIC | SA | WA | QLD | TAS | NT | ACT
+nme_superannuation_top10_assets_2024_25.csv,data/superannuation/nme_superannuation_top10_assets_2024_25.csv,10,State,State,10,3,7,0.3,VIC | QLD | NSW
+nme_superannuation_top10_turnover_2024_25.csv,data/superannuation/nme_superannuation_top10_turnover_2024_25.csv,10,State,State,10,3,7,0.3,VIC | QLD | NSW
+nme_top100_assets_2024_25.csv,data/top100/nme_top100_assets_2024_25.csv,100,State,State,100,8,92,0.08,QLD | NSW | VIC | SA | WA | TAS | ACT | NT
+nme_top100_turnover_2024_25.csv,data/top100/nme_top100_turnover_2024_25.csv,100,State,State,100,8,92,0.08,WA | NSW | VIC | QLD | SA | TAS | ACT | NT

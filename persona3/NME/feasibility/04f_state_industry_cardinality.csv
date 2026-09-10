@@ -1,0 +1,9 @@
+﻿State_Key,Overview_Row_Count,State_Industry_Row_Count,Distinct_Industry_Count,Relationship,Expected_Joined_Rows,State_Level_Value_Repetition_Risk
+ACT,1,0,0,UNMATCHED,0,NO
+NSW,1,5,5,1:M,5,YES
+NT,1,0,0,UNMATCHED,0,NO
+QLD,1,4,4,1:M,4,YES
+SA,1,5,5,1:M,5,YES
+TAS,1,4,4,1:M,4,YES
+VIC,1,5,5,1:M,5,YES
+WA,1,5,5,1:M,5,YES

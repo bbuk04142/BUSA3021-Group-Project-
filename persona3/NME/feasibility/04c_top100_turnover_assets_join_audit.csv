@@ -1,0 +1,19 @@
+﻿Audit_Item,Result
+Turnover rows,100
+Assets rows,100
+Turnover non-null organisation names,100
+Assets non-null organisation names,100
+Turnover unique original names,100
+Assets unique original names,100
+Exact original-name overlap,68
+Turnover-only exact names,32
+Assets-only exact names,32
+Turnover unique normalised names,100
+Assets unique normalised names,100
+Normalised-name overlap,68
+Turnover-only normalised names,32
+Assets-only normalised names,32
+Turnover duplicate normalised-key rows,0
+Assets duplicate normalised-key rows,0
+Matched-key cardinality,1:1
+Row multiplication risk,LOW

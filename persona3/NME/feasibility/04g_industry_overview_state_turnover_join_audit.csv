@@ -1,0 +1,16 @@
+﻿Audit_Item,Result
+Industry Overview rows,5
+Industry×State Turnover rows,28
+Industry Overview unique original labels,5
+Industry×State unique original labels,5
+Industry×State unique States,6
+Exact original-label overlap,5
+Normalised-label overlap,5
+Industry Overview only after normalisation,0
+Industry×State only after normalisation,0
+Overall cardinality,1:M
+Expected matched inner-join rows,28
+Industries with repetition risk,5
+Row multiplication risk,PRESENT
+Preliminary join judgement,CONDITIONAL
+Scope note,"Industry Overview contains industry-level CME context, while Industry×State Turnover contains Top100 turnover observations by Industry and State. A join on Industry can repeat one Industry Overview row across multiple State rows. Industry-level measures must not be summed after the join without preserving original granularity."

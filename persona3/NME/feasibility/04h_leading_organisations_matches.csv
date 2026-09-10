@@ -1,0 +1,33 @@
+﻿IndustrySource_Organisation,IndustrySource_State,IndustrySource_Industry,IndustrySource_National_Rank,Organisation_Key,StateSource_Organisation,StateSource_State,StateSource_Industry,StateSource_National_Rank,StateSource_State_Rank,State_Attribute_Match,Industry_Attribute_Match
+CBH Group,WA,Agribusiness and Fisheries,1.0,cbh group,CBH Group,WA,Agribusiness,1.0,1,True,False
+Norco Co-operative,NSW,Agribusiness and Fisheries,15.0,norco co operative,Norco Co-operative,NSW,Agribusiness,15.0,6,True,False
+WAMMCO International,WA,Agribusiness and Fisheries,26.0,wammco international,WAMMCO International,WA,Agribusiness,26.0,6,True,False
+Geraldton Fishermen's Co-op,WA,Agribusiness and Fisheries,29.0,geraldton fishermen s co op,Geraldton Fishermen's Co-op,WA,Fishing,29.0,7,True,False
+Almondco Australia,SA,Agribusiness and Fisheries,32.0,almondco australia,Almondco Australia,SA,Agribusiness,32.0,3,True,False
+Australian Unity,VIC,Financial Services,4.0,australian unity,Australian Unity,VIC,Financial Services,4.0,1,True,True
+People First Bank,QLD,Financial Services,8.0,people first bank,People First Bank,QLD,Financial Services,8.0,2,True,True
+People First Bank,QLD,Financial Services,8.0,people first bank,People First Bank,SA,Financial Services,8.0,1,False,True
+Newcastle Greater Mutual Group,NSW,Financial Services,9.0,newcastle greater mutual group,Newcastle Greater Mutual Group,NSW,Financial Services,9.0,2,True,True
+Great Southern Bank,QLD,Financial Services,10.0,great southern bank,Great Southern Bank,QLD,Financial Services,10.0,3,True,True
+Avant Mutual Group,NSW,Financial Services,14.0,avant mutual group,Avant Mutual Group,NSW,Financial Services,14.0,5,True,True
+Bank Australia,VIC,Financial Services,18.0,bank australia,Bank Australia,VIC,Financial Services,18.0,5,True,True
+Beyond Bank Australia,SA,Financial Services,20.0,beyond bank australia,Beyond Bank Australia,SA,Financial Services,20.0,2,True,True
+Teachers Mutual Bank Limited,NSW,Financial Services,21.0,teachers mutual bank limited,Teachers Mutual Bank Limited,NSW,Financial Services,21.0,8,True,True
+P&N Group,WA,Financial Services,25.0,p and n group,P&N Group,WA,Financial Services,25.0,5,True,True
+HCF,NSW,Health Insurance,2.0,hcf,HCF,NSW,Health Insurance,2.0,1,True,True
+HBF Health,WA,Health Insurance,5.0,hbf health,HBF Health,WA,Health Insurance,5.0,3,True,True
+Teachers Health,NSW,Health Insurance,11.0,teachers health,Teachers Health,NSW,Health Insurance,11.0,3,True,True
+Defence Health,VIC,Health Insurance,16.0,defence health,Defence Health,VIC,Health Insurance,16.0,3,True,True
+GMHBA,VIC,Health Insurance,17.0,gmhba,GMHBA,VIC,Health Insurance,17.0,4,True,True
+CBHS Health Fund,NSW,Health Insurance,19.0,cbhs health fund,CBHS Health Fund,NSW,Health Insurance,19.0,7,True,True
+Police Health,SA,Health Insurance,35.0,police health,Police Health,SA,Health Insurance,35.0,5,True,True
+Latrobe Health Services,VIC,Health Insurance,36.0,latrobe health services,Latrobe Health Services,VIC,Health Insurance,36.0,7,True,True
+RACQ,QLD,Motoring Services,6.0,racq,RACQ,QLD,Motoring Services,6.0,1,True,True
+RAC,WA,Motoring Services,7.0,rac,RAC,WA,Motoring Services,7.0,4,True,True
+NRMA,NSW,Motoring Services,12.0,nrma,NRMA,NSW,Motoring Services,12.0,4,True,True
+RACV,VIC,Motoring Services,13.0,racv,RACV,VIC,Motoring Services,13.0,2,True,True
+RAA,SA,Motoring Services,38.0,raa,RAA,SA,Motoring Services,38.0,6,True,True
+RACT,TAS,Motoring Services,42.0,ract,RACT,TAS,Motoring Services,42.0,2,True,True
+Capricorn Society,WA,Wholesaling and Purchasing Services,3.0,capricorn society,Capricorn Society,WA,Purchasing,3.0,2,True,False
+Tyrepower Group,VIC,Wholesaling and Purchasing Services,28.0,tyrepower group,Tyrepower Group,VIC,Purchasing,28.0,6,True,False
+Tasmanian Independent Retailers Co-op,TAS,Wholesaling and Purchasing Services,68.0,tasmanian independent retailers co op,Tasmanian Independent Retailers Co-op,TAS,Purchasing Services,68.0,3,True,False

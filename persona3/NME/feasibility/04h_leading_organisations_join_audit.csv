@@ -1,0 +1,27 @@
+﻿Audit_Item,Result
+Industry Leading rows,47
+State Leading rows,66
+Industry unique original organisations,47
+State unique original organisations,65
+Industry unique normalised organisations,47
+State unique normalised organisations,65
+Exact organisation overlap,31
+Normalised organisation overlap,31
+Industry-only after normalisation,16
+State-only after normalisation,34
+Industry duplicate organisation keys,0
+State duplicate organisation keys,1
+Matched 1:1 organisation keys,30
+Matched 1:M organisation keys,1
+Matched M:1 organisation keys,0
+Matched M:M organisation keys,0
+Expected matched merge rows,32
+Actual matched merge rows,32
+Comparable State attributes,32
+Matching State attributes,31
+Comparable Industry attributes,32
+Matching Industry attributes,24
+Overall cardinality,MIXED / NON-1:1 PRESENT
+Row multiplication risk,PRESENT
+Preliminary join judgement,CONDITIONAL
+Judgement note,"Organisation can link overlapping records, but the two leading-organisation tables are not assumed to contain identical organisation populations. Any duplicate organisation key or inconsistent State/Industry attribute must be reviewed before analytical merging."

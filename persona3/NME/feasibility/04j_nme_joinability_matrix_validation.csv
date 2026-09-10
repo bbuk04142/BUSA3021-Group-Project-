@@ -1,0 +1,31 @@
+﻿Join_ID,Check,Result
+J01,Final status matches Step 4D,PASS
+J01,Cardinality matches Step 4C,PASS
+J01,Time compatibility matches Step 4D,PASS
+J01,Evidence files recorded,PASS
+J01,Analytical condition recorded,PASS
+J02,Final status matches Step 4D,PASS
+J02,Cardinality matches Step 4C,PASS
+J02,Time compatibility matches Step 4D,PASS
+J02,Evidence files recorded,PASS
+J02,Analytical condition recorded,PASS
+J03,Final status matches Step 4D,PASS
+J03,Cardinality matches Step 4C,PASS
+J03,Time compatibility matches Step 4D,PASS
+J03,Evidence files recorded,PASS
+J03,Analytical condition recorded,PASS
+J04,Final status matches Step 4D,PASS
+J04,Cardinality matches Step 4C,PASS
+J04,Time compatibility matches Step 4D,PASS
+J04,Evidence files recorded,PASS
+J04,Analytical condition recorded,PASS
+J05,Final status matches Step 4D,PASS
+J05,Cardinality matches Step 4C,PASS
+J05,Time compatibility matches Step 4D,PASS
+J05,Evidence files recorded,PASS
+J05,Analytical condition recorded,PASS
+J06,Final status matches Step 4D,PASS
+J06,Cardinality matches Step 4C,PASS
+J06,Time compatibility matches Step 4D,PASS
+J06,Evidence files recorded,PASS
+J06,Analytical condition recorded,PASS

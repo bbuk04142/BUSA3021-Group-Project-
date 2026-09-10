@@ -1,0 +1,15 @@
+﻿Audit_Item,Result
+State Overview rows,8
+State×Industry turnover rows,28
+State Overview unique States,8
+State×Industry unique States,6
+State×Industry unique Industries,5
+Matched States,6
+State Overview unmatched States,2
+State×Industry unmatched States,0
+Overall cardinality,1:M
+Expected inner-join rows,28
+States with State-level repetition risk,6
+Row multiplication risk,PRESENT
+Preliminary join judgement,CONDITIONAL
+Scope note,"State Overview contains broader CME state-level measures, while the State×Industry turnover dataset contains Top100 organisation turnover by State and Industry. State-level measures will repeat across multiple industry rows after a State-only join."

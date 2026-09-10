@@ -1,0 +1,11 @@
+﻿Dataset,Relative_Path,Time_Field,Unique_Time_Values,Normalised_Time_Tokens
+nme_top100_turnover_2024_25.csv,persona3/NME/data/top100/nme_top100_turnover_2024_25.csv,NONE,NONE EXPLICIT,NONE EXPLICIT
+nme_top100_assets_2024_25.csv,persona3/NME/data/top100/nme_top100_assets_2024_25.csv,NONE,NONE EXPLICIT,NONE EXPLICIT
+nme_superannuation_top10_turnover_2024_25.csv,persona3/NME/data/superannuation/nme_superannuation_top10_turnover_2024_25.csv,NONE,NONE EXPLICIT,NONE EXPLICIT
+nme_superannuation_top10_assets_2024_25.csv,persona3/NME/data/superannuation/nme_superannuation_top10_assets_2024_25.csv,NONE,NONE EXPLICIT,NONE EXPLICIT
+nme_state_overview_2024_25.csv,persona3/NME/data/state/nme_state_overview_2024_25.csv,NONE,NONE EXPLICIT,NONE EXPLICIT
+nme_state_top100_summary_2024_25.csv,persona3/NME/data/state/nme_state_top100_summary_2024_25.csv,NONE,NONE EXPLICIT,NONE EXPLICIT
+nme_industry_state_turnover_2024_25.csv,persona3/NME/data/industry/nme_industry_state_turnover_2024_25.csv,Period,FY2024-25,FY2024-25
+nme_industry_overview_2024_25.csv,persona3/NME/data/industry/nme_industry_overview_2024_25.csv,Period,FY2024-25,FY2024-25
+nme_industry_leading_organisations_2024_25.csv,persona3/NME/data/industry/nme_industry_leading_organisations_2024_25.csv,Period,FY2024-25,FY2024-25
+nme_state_leading_organisations_2024_25.csv,persona3/NME/data/state/nme_state_leading_organisations_2024_25.csv,NONE,NONE EXPLICIT,NONE EXPLICIT

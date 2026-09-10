@@ -1,0 +1,11 @@
+﻿Turnover_Rank,Turnover_Name,Normalised_Name,Assets_Rank,Assets_Name,Rank_Same,Rank_Difference
+1,AustralianSuper,australiansuper,1,AustralianSuper,True,0
+2,Australian Retirement Trust,australian retirement trust,2,Australian Retirement Trust,True,0
+3,Aware Super,aware super,3,Aware Super,True,0
+4,UniSuper,unisuper,4,UniSuper,True,0
+5,Hostplus,hostplus,5,Hostplus,True,0
+6,Construction & Building Superannuation (CBUS),construction and building superannuation cbus,6,Construction & Building Superannuation (CBUS),True,0
+7,Health Employee's Superannuation Trust Australia (HESTA),health employee s superannuation trust australia hesta,8,Health Employee's Superannuation Trust Australia (HESTA),False,1
+8,Retail Employee's Superannuation Trust (REST),retail employee s superannuation trust rest,7,Retail Employee's Superannuation Trust (REST),False,-1
+9,CareSuper,caresuper,9,CareSuper,True,0
+10,Togethr (Equipsuper & Catholic Super),togethr equipsuper and catholic super,10,Togethr (Equipsuper & Catholic Super),True,0

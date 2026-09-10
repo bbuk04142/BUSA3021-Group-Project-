@@ -1,0 +1,14 @@
+﻿Audit_Item,Result
+State Overview rows,8
+State Top100 Summary rows,8
+State Overview unique State keys,8
+State Top100 Summary unique State keys,8
+State overlap,8
+State Overview unmatched,0
+State Top100 Summary unmatched,0
+State Overview duplicate-key rows,0
+State Top100 Summary duplicate-key rows,0
+Matched-key cardinality,1:1
+Row multiplication risk,LOW
+Preliminary join judgement,CONDITIONAL
+Scope note,State Overview represents broader CME state-level context; State Top100 Summary represents Top100 organisation scope. Matching State keys do not make the measures directly interchangeable.

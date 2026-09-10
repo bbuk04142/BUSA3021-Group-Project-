@@ -1,0 +1,13 @@
+﻿Audit_Item,Result
+Turnover rows,10
+Assets rows,10
+Turnover unique organisation keys,10
+Assets unique organisation keys,10
+Exact name overlap,10
+Normalised name overlap,10
+Turnover unmatched,0
+Assets unmatched,0
+Matched cardinality,1:1
+Row multiplication risk,LOW
+Same rank organisations,8
+Different rank organisations,2

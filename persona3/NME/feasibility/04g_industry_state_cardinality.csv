@@ -1,0 +1,6 @@
+﻿Industry_Key,Overview_Row_Count,State_Turnover_Row_Count,Distinct_State_Count,Overview_Original_Label,State_Turnover_Original_Label,Relationship,Industry_Level_Value_Repetition_Risk
+agribusiness and fisheries,1,5,5,Agribusiness and Fisheries,Agribusiness and Fisheries,1:M,YES
+financial services,1,6,6,Financial Services,Financial Services,1:M,YES
+health insurance,1,6,6,Health Insurance,Health Insurance,1:M,YES
+motoring services,1,6,6,Motoring Services,Motoring Services,1:M,YES
+wholesaling and purchasing services,1,5,5,Wholesaling and Purchasing Services,Wholesaling and Purchasing Services,1:M,YES
