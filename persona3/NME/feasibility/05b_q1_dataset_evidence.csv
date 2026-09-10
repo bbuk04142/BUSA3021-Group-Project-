@@ -1,0 +1,13 @@
+﻿Dataset,Relative_Path,Rows,Columns,Q1_Analytical_Role,Q1_Requirement_IDs,Q1_Analytical_Use
+nme_industry_overview_2024_25.csv,data/industry/nme_industry_overview_2024_25.csv,5,17,PRIMARY,R01; R03; R04; R07,Industry-level CME scale and employment exposure.
+nme_industry_state_turnover_2024_25.csv,data/industry/nme_industry_state_turnover_2024_25.csv,28,6,PRIMARY,R01; R02; R04,State × Industry Top100 turnover exposure.
+nme_state_overview_2024_25.csv,data/state/nme_state_overview_2024_25.csv,8,15,PRIMARY,R02; R04; R07,State-level CME economic and employment exposure.
+nme_state_top100_industry_turnover_2024_25.csv,data/state/nme_state_top100_industry_turnover_2024_25.csv,34,4,PRIMARY,R01; R02; R04,State × Industry Top100 turnover exposure from state tables.
+nme_state_top100_summary_2024_25.csv,data/state/nme_state_top100_summary_2024_25.csv,8,6,PRIMARY,R02; R03; R04,State-level Top100 CME scale.
+nme_top100_industry_count_2024_25.csv,data/industry/nme_top100_industry_count_2024_25.csv,14,4,PRIMARY,R01; R03,Top100 organisation count by industry.
+nme_top100_industry_revenue_2024_25.csv,data/industry/nme_top100_industry_revenue_2024_25.csv,7,4,PRIMARY,R01; R04,Top100 economic scale by industry.
+nme_industry_leading_organisations_2024_25.csv,data/industry/nme_industry_leading_organisations_2024_25.csv,47,10,SUPPORTING,R01; R02; R04,Organisation-level industry evidence for drill-down.
+nme_state_leading_organisations_2024_25.csv,data/state/nme_state_leading_organisations_2024_25.csv,66,9,SUPPORTING,R01; R02; R04,Organisation-level state evidence for drill-down.
+nme_employment_2025.csv,data/employment/nme_employment_2025.csv,1,4,CONTEXT,R07,National CME employment context.
+nme_employment_five_year.csv,data/employment/nme_employment_five_year.csv,5,3,CONTEXT,R07,National five-year CME employment trend context.
+nme_employment_impact_2025.csv,data/employment/nme_employment_impact_2025.csv,1,5,CONTEXT,R07,National employment impact context.

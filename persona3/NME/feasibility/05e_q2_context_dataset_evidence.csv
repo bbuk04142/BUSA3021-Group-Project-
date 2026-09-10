@@ -1,0 +1,8 @@
+﻿Dataset,Relative_Path,Rows,Columns,Q2_Analytical_Role,Direct_Q2_Core_Support,Q2_Analytical_Use
+nme_industry_leading_organisations_2024_25.csv,data/industry/nme_industry_leading_organisations_2024_25.csv,47,10,SUPPORTING,NO,Provides organisation-level examples within industries for possible drill-down after external occupation risk is identified. Does not provide occupation or shortage-driver evidence.
+nme_industry_overview_2024_25.csv,data/industry/nme_industry_overview_2024_25.csv,5,17,SUPPORTING,NO,"Sector-level CME scale and direct-employment context. Does not contain occupation, shortage or shortage-driver data."
+nme_top100_industry_count_2024_25.csv,data/industry/nme_top100_industry_count_2024_25.csv,14,4,SUPPORTING,NO,"Shows Top100 organisation distribution by industry. Can contextualise how widely a future occupation risk may matter across CME sectors, but does not identify occupations."
+nme_top100_industry_revenue_2024_25.csv,data/industry/nme_top100_industry_revenue_2024_25.csv,7,4,SUPPORTING,NO,"Shows economic significance by industry. Useful for later impact interpretation, but does not identify workforce risk."
+nme_employment_2025.csv,data/employment/nme_employment_2025.csv,1,4,CONTEXT,NO,Provides national CME employment context only.
+nme_employment_five_year.csv,data/employment/nme_employment_five_year.csv,5,3,CONTEXT,NO,Provides national CME employment trend context only. It must not be interpreted as occupation-level demand.
+nme_employment_impact_2025.csv,data/employment/nme_employment_impact_2025.csv,1,5,CONTEXT,NO,Provides national employment-impact context only.

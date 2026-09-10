@@ -1,0 +1,13 @@
+﻿Dataset,Relative_Path,Rows,Columns,Q3_Analytical_Role,Supported_Q3_Requirements,Direct_Workforce_Pressure_Evidence,Q3_Analytical_Use
+nme_industry_state_turnover_2024_25.csv,data/industry/nme_industry_state_turnover_2024_25.csv,28,6,PRIMARY,R02,NO,Provides industry × state Top100 turnover context for later geographic and sector prioritisation. Scope is Top100 only.
+nme_state_overview_2024_25.csv,data/state/nme_state_overview_2024_25.csv,8,15,PRIMARY,R02; R03,NO,Provides State / Territory coverage and CME organisation-count scale for geographic prioritisation.
+nme_state_top100_industry_turnover_2024_25.csv,data/state/nme_state_top100_industry_turnover_2024_25.csv,34,4,PRIMARY,R02,NO,Provides state × industry Top100 economic context that can help locate economically significant CME concentrations.
+nme_state_top100_summary_2024_25.csv,data/state/nme_state_top100_summary_2024_25.csv,8,6,PRIMARY,R02; R03,NO,Provides state-level Top100 organisation-count context. Scope is Top100 and must not be treated as the full CME population.
+nme_industry_leading_organisations_2024_25.csv,data/industry/nme_industry_leading_organisations_2024_25.csv,47,10,SUPPORTING,,NO,Provides organisation-level industry context for later interpretation after external workforce risk is identified.
+nme_industry_overview_2024_25.csv,data/industry/nme_industry_overview_2024_25.csv,5,17,SUPPORTING,R03,NO,Provides CME industry scale and employment context useful for interpreting cross-CME reach.
+nme_state_leading_organisations_2024_25.csv,data/state/nme_state_leading_organisations_2024_25.csv,66,9,SUPPORTING,R02,NO,"Provides organisation-level state context for later drill-down, but does not identify which organisations are affected by workforce shortages."
+nme_top100_industry_count_2024_25.csv,data/industry/nme_top100_industry_count_2024_25.csv,14,4,SUPPORTING,R03,NO,Provides Top100 organisation counts by industry as a sector-scale indicator.
+nme_top100_industry_revenue_2024_25.csv,data/industry/nme_top100_industry_revenue_2024_25.csv,7,4,SUPPORTING,,NO,Provides economic-significance context by industry but does not measure workforce pressure.
+nme_employment_2025.csv,data/employment/nme_employment_2025.csv,1,4,CONTEXT,,NO,Provides national CME employment context only.
+nme_employment_five_year.csv,data/employment/nme_employment_five_year.csv,5,3,CONTEXT,,NO,Provides historical CME employment context only. Historical change must not be treated as projected workforce demand.
+nme_employment_impact_2025.csv,data/employment/nme_employment_impact_2025.csv,1,5,CONTEXT,,NO,Provides broad CME employment-impact context only.
