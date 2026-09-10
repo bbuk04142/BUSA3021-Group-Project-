@@ -1,0 +1,14 @@
+﻿Gap_ID,Requirement_ID,Requirement,Related_Questions,Question_Roles,NME_Status,Gap_Type,Question_Count,Consolidation_Note
+G01,R08,Occupation,Q2,CORE,MISSING,EXTERNAL DATA REQUIRED,1,Requirement appears in one Persona 3 question only.
+G02,R09,Occupation x Industry Employment,Q2; Q3,CORE; SUPPORTING,MISSING,EXTERNAL DATA REQUIRED,2,Repeated requirement-level gaps across Persona 3 questions were consolidated into one external-data gap.
+G03,R10,Occupation x Geography,Q3,CORE,MISSING,EXTERNAL DATA REQUIRED,1,Requirement appears in one Persona 3 question only.
+G04,R11,Shortage Status,Q1; Q2; Q3,CORE; SUPPORTING,MISSING,EXTERNAL DATA REQUIRED,3,Repeated requirement-level gaps across Persona 3 questions were consolidated into one external-data gap.
+G05,R12,Shortage Severity,Q1; Q2; Q3,CORE; SUPPORTING,MISSING,EXTERNAL DATA REQUIRED,3,Repeated requirement-level gaps across Persona 3 questions were consolidated into one external-data gap.
+G06,R13,Projected Workforce Demand,Q1; Q3,CORE,MISSING,EXTERNAL DATA REQUIRED,2,Repeated requirement-level gaps across Persona 3 questions were consolidated into one external-data gap.
+G07,R15,Training / Qualification Gap,Q2,DRIVER,MISSING,EXTERNAL DATA REQUIRED,1,Requirement appears in one Persona 3 question only.
+G08,R16,Suitability Gap,Q2,DRIVER,MISSING,EXTERNAL DATA REQUIRED,1,Requirement appears in one Persona 3 question only.
+G09,R17,Retention / Staff Turnover,Q2,DRIVER,MISSING,EXTERNAL DATA REQUIRED,1,Requirement appears in one Persona 3 question only.
+G10,R18,Cross-sector Occupation Coverage,Q2; Q3,CORE,MISSING,EXTERNAL DATA REQUIRED,2,Repeated requirement-level gaps across Persona 3 questions were consolidated into one external-data gap.
+G11,R19,Geographic Workforce Pressure,Q1; Q3,CORE,MISSING,EXTERNAL DATA REQUIRED,2,Repeated requirement-level gaps across Persona 3 questions were consolidated into one external-data gap.
+G12,R20,Partnership / Intervention Feasibility,Q3,DECISION,PARTIAL,EXTERNAL DATA / SUPPLEMENTARY EVIDENCE REQUIRED,1,Requirement appears in one Persona 3 question only.
+G13,R21,Industry Classification Crosswalk,Q1; Q2; Q3,INTEGRATION,MISSING,EXTERNAL DATA REQUIRED,3,Repeated requirement-level gaps across Persona 3 questions were consolidated into one external-data gap.
