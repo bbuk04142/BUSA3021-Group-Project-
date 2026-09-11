@@ -1,0 +1,9 @@
+State,State_Name,Total_CME_Count,CME_Count_Change,Combined_Turnover_AUD,Turnover_Change_Pct,Combined_Assets_AUD,Assets_Change_Pct,Combined_Membership,Membership_Change_Pct,SME_Sole_Trader_Membership,SME_Membership_Change_Pct,Direct_Employment,Employment_Change_Pct,Source_Page
+NSW,New South Wales,741,-21,18230000000,3.0,95490000000,5.9,8980000,0.6,169300,4.0,28700,-3.4,18
+WA,Western Australia,105,0,16670000000,14.1,21380000000,8.5,2860000,-0.6,89300,-8.2,12200,4.0,19
+VIC,Victoria,572,-9,9360000000,9.2,48570000000,5.8,4450000,1.5,65500,10.3,27300,4.5,20
+QLD,Queensland,206,1,6620000000,7.3,60910000000,5.6,3280000,0.7,,,15600,4.6,21
+SA,South Australia,105,2,2780000000,-4.2,17990000000,9.2,1730000,-4.2,43600,6.6,6000,2.5,22
+TAS,Tasmania,30,0,821100000,11.9,2760000000,13.3,372800,2.6,,,1100,-3.6,23
+NT,Northern Territory,31,-1,697500000,14.2,764700000,20.2,35660,1.1,,,3800,4.5,24
+ACT,Australian Capital Territory,20,-1,195500000,11.6,292600000,42.3,20100,0.0,,,221,18.8,24
