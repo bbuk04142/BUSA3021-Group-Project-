@@ -1,0 +1,301 @@
+﻿rank_2023,rank_2021,organisation,region,country,turnover_2023_usd_bn,economic_data_source,economic_activity,type,employees_2023,employee_reference_date,employee_measure_type,employee_data_source,source_pdf_page
+1,1,Groupe Crédit Agricole,Europe,France,107.42,Desk Research,Financial service,Consumer/User,"145,000",31/12/23,Headcount,Desk Research,74
+2,12,State Farm,Americas,USA,93.79,ICMIF,Insurance,Mutual,"65,000",31/12/23,Headcount,Desk Research,74
+3,2,REWE Group,Europe,Germany,90.81,Desk Research,Wholesale and retail trade,Producer,"255,349",31/12/23,Headcount,Desk Research,74
+4,3,Groupe BPCE,Europe,France,82.83,Desk Research,Financial service,Consumer/User,"97,835",31/12/23,FTE,Desk Research,74
+5,9,Groupe Crédit Mutuel,Europe,France,69.15,Desk Research,Financial service,Consumer/User,"84,584",31/12/23,FTE,Desk Research,74
+6,5,ACDLEC Leclerc,Europe,France,66.82,Desk Research,Wholesale and retail trade,Producer,"140,000",31/12/23,Headcount,Desk Research,74
+7,6,Cooperative Financial Network Germany - BVR,Europe,Germany,58.08,Desk Research,Financial service,Consumer/User,"171,689",31/12/23,Headcount,Desk Research,74
+8,8,Edeka Zentrale,Europe,Germany,54.47,Desk Research,Wholesale and retail trade,Producer,"85,496",31/12/23,Headcount,Desk Research,74
+9,4,Nonghyup (National Agricultural Cooperative Federation - NACF),Asia and Pacific,Republic of Korea,51.23,Submitted,Agriculture and food industries,Producer,"28,097",31/12/23,Headcount,Submitted,74
+10,,Nationwide,Americas,United States of America,49.68,ICMIF,Insurance,Mutual,"25,000",31/12/23,Headcount,Desk Research,74
+11,7,Talanx Group,Europe,Germany,46.75,Desk Research,Insurance,Mutual,"28,000",31/12/23,Headcount,Desk Research,74
+12,13,Liberty Mutual,Americas,USA,45.88,Desk Research,Insurance,Mutual,"40,000",31/12/23,Headcount,Desk Research,74
+13,15,CHS Inc.,Americas,USA,45.59,NCB,Agriculture and food industries,Producer,"10,609",31/08/23,Headcount,Desk Research,74
+14,26,MassMutual Financial,Americas,USA,43.54,ICMIF,Insurance,Mutual,"11,000",31/12/23,Headcount,Desk Research,74
+15,10,Nippon Life,Asia and Pacific,Japan,38.64,Desk Research,Insurance,Mutual,"70,714",31/12/23,Headcount,Desk Research,76
+16,16,Coop Swiss,Europe,Switzerland,38.58,Desk Research,Wholesale and retail trade,Consumer/User,"95,826",31/12/23,Headcount,Desk Research,76
+17,17,Migros,Europe,Switzerland,35.56,Desk Research,Wholesale and retail trade,Consumer/User,"99,175",31/12/23,Headcount,Desk Research,76
+18,14,National Federation Of Agricultural Cooperative Associations - ZEN-NOH,Asia and Pacific,Japan,35.13,Desk Research,Agriculture and food industries,Producer,"27,462",31/03/24,Headcount,Desk Research,76
+19,22,Rabobank,Europe,Netherlands,34.05,Desk Research,Financial service,Consumer/User,"49,132",31/12/23,FTE,Desk Research,76
+20,11,Zenkyoren (National Mutual Insurance Federation of Agricultural Cooperatives),Asia and Pacific,Japan,29.13,Desk Research,Insurance,Producer,"6,555",31/03/24,Headcount,Desk Research,76
+21,31,Mouvement Desjardins,Americas,Canada,28.38,Desk Research,Financial service,Consumer/User,"56,165",31/12/23,Headcount,Desk Research,76
+22,18,Système U,Europe,France,27.99,Desk Research,Wholesale and retail trade,Producer,"73,000",31/12/23,Headcount,Desk Research,76
+23,21,Bay Wa,Europe,Germany,25.89,Desk Research,Agriculture and food industries,Non Coop,"23,050",31/12/23,Headcount,Desk Research,76
+24,20,Achmea,Europe,Netherlands,24.79,Desk Research,Insurance,Consumer/User,"16,690",31/12/23,FTE,Desk Research,76
+25,19,Meiji Yasuda Life,Asia and Pacific,Japan,23.72,Desk Research,Insurance,Mutual,53,31/03/24,Headcount,Desk Research,76
+26,23,Northwestern Mutual,Americas,USA,22.00,Desk Research,Insurance,Mutual,"8,200",31/12/23,Headcount,Desk Research,76
+27,29,Dairy Farmers of America,Americas,USA,21.72,NCB,Agriculture and food industries,Producer,"19,000",31/12/23,Headcount,Desk Research,76
+28,27,Conad,Europe,Italy,21.63,Desk Research,Wholesale and retail trade,Producer,"77,820",31/12/23,Headcount,Desk Research,76
+29,53,The Norinchukin bank,Asia and Pacific,Japan,21.48,Desk Research,Financial service,Non Coop,"3,314",31/03/24,Headcount,Desk Research,78
+30,34,Sistema Unimed,Americas,Brazil,19.54,Submitted,"Education, health and social work",Worker,"146,761",31/12/23,Headcount,Submitted,78
+31,25,Sumitomo Life,Asia and Pacific,Japan,18.82,Desk Research,Insurance,Mutual,"42,511",31/03/24,Headcount,Desk Research,78
+32,30,Groupama,Europe,France,18.42,Desk Research,Insurance,Mutual,"31,000",31/12/23,Headcount,Desk Research,78
+33,24,COVEA,Europe,France,18.27,Desk Research,Insurance,Mutual,"24,000",31/12/23,Headcount,Desk Research,78
+34,64,Andel Group,Europe,Denmark,18.04,Desk Research,Utilities,Consumer/User,"2,650",31/12/23,FTE,Desk Research,78
+35,32,Coop Italia,Europe,Italy,17.73,Desk Research,Wholesale and retail trade,Consumer/User,"59,000",31/12/23,Headcount,Desk Research,78
+36,42,Pacific Life,Americas,USA,17.44,ICMIF,Insurance,Mutual,,,,,78
+37,51,American Family,Americas,USA,17.30,Desk Research,Insurance,Mutual,,,,,78
+38,48,Aéma Groupe,Europe,France,16.87,Desk Research,Insurance,Mutual,"20,000",31/12/23,Headcount,Desk Research,78
+39,33,Land O’Lakes,Americas,USA,16.79,NCB,Agriculture and food industries,Producer,"9,000",31/12/23,Headcount,Desk Research,78
+40,58,RBI (Raiffeisen Bank International),Europe,Austria,16.61,Desk Research,Financial service,Consumer/User,"44,887",31/12/23,FTE,Desk Research,78
+41,,Unipol,Europe,Italy,16.28,ICMIF,Insurance,Mutual,,,,,78
+42,57,"Growmark, Inc.",Americas,USA,15.81,NCB,Agriculture and food industries,Producer,,,,,78
+43,40,SOK (S- Group),Europe,Finland,15.36,Desk Research,Wholesale and retail trade,Consumer/User,"41,413",31/12/23,Headcount,Desk Research,78
+44,28,New York Life,Americas,USA,15.15,Desk Research,Insurance,Mutual,"15,050",31/12/23,Headcount,Desk Research,80
+45,37,Fonterra Cooperative Group,Asia and Pacific,New Zealand,15.09,Desk Research,Agriculture and food industries,Producer,"17,993",31/05/23,Headcount,Desk Research,80
+46,36,Coöperatie VGZ,Europe,Netherlands,14.92,Desk Research,Insurance,Consumer/User,"1,847",31/12/23,FTE,Desk Research,80
+47,47,Arla foods amba,Europe,Denmark,14.79,Desk Research,Agriculture and food industries,Producer,"21,307",31/12/23,FTE,Desk Research,80
+48,265,Royal London,Europe,UK,14.47,ICMIF,Insurance,Mutual,"4,226",31/12/23,Headcount,existing list,80
+49,44,FrieslandCampina,Europe,Netherlands,14.13,Desk Research,Agriculture and food industries,Producer,"20,928",31/12/23,FTE,Desk Research,80
+50,35,Co-operative Group Limited,Europe,UK,14.05,Desk Research,Wholesale and retail trade,Consumer/User,"57,104",31/12/23,Headcount,Desk Research,80
+51,39,Debeka Versichern,Europe,Germany,13.79,Desk Research,Insurance,Mutual,"15,269",31/12/23,Headcount,Desk Research,80
+52,50,CZ Groep,Europe,Netherlands,13.52,Desk Research,Insurance,Mutual,,,,,80
+53,105,In Vivo,Europe,France,13.41,Desk Research,Agriculture and food industries,Producer,"14,500",30/06/23,Headcount,Existing list,80
+54,38,John Lewis Partnership PLC,Europe,UK,13.40,Desk Research,Wholesale and retail trade,Non Coop,"74,300",31/12/23,Headcount,Desk Research,80
+55,52,Wakefern Food Corp./ Shoprite,Americas,USA,12.67,NCB,Wholesale and retail trade,Producer,,,,,80
+56,113,OP Group - Pohjola Pankki Oyj,Europe,Finland,12.56,Desk Research,Financial service,Consumer/User,"13,806",31/12/23,Headcount,Desk Research,80
+57,68,Navy Federal Credit Union,Americas,USA,12.51,Desk Research,Financial service,Consumer/User,"24,284",31/12/23,Headcount,Desk Research,80
+58,54,"Associated Wholesale Grocers, Inc",Americas,USA,12.39,NCB,Wholesale and retail trade,Producer,,,,,82
+59,45,Corporación Mondragón,Europe,Spain,11.95,Desk Research,Industry,Worker,"70,500",31/12/23,Headcount,Desk Research,82
+60,59,Auto-Owners Insurance,Americas,USA,11.92,Desk Research,Insurance,Mutual,,,,,82
+61,49,Vienna Insurance Group,Europe,Austria,11.79,Desk Research,Insurance,Mutual,"23,000",31/12/23,Headcount,Desk Research,82
+62,135,Mutual of Omaha,Americas,USA,11.72,ICMIF,Insurance,Mutual,,,,,82
+63,62,Südzucker,Europe,Germany,11.13,Desk Research,Agriculture and food industries,Non Coop,"19,204",29/02/24,Headcount,Desk Research,82
+64,83,Astera,Europe,France,11.01,Desk Research,Wholesale and retail trade,Producer,"5,500",31/12/23,Headcount,Desk Research,82
+65,187,Western & Southern Financial,Americas,USA,10.93,ICMIF,Insurance,Mutual,,,,,82
+66,41,Hokuren,Asia and Pacific,Japan,10.88,Desk Research,Agriculture and food industries,Producer,"1,932",31/12/23,FTE,Submitted,82
+67,43,Copersucar SA,Americas,Brazil,10.83,Desk Research,Agriculture and food industries,Non Coop,949,31/03/24,Headcount,Desk Research,82
+68,129,Noweda,Europe,Germany,10.75,Desk Research,Wholesale and retail trade,Producer,,,,,82
+69,132,Sicredi,Americas,Brazil,10.38,Desk Research,Financial service,Consumer/User,"44,000",31/12/23,Headcount,Desk Research,82
+70,56,Guardian Life,Americas,USA,10.12,Desk Research,Insurance,Mutual,,,,,82
+71,60,Danish Crown Amba,Europe,Denmark,9.81,Desk Research,Agriculture and food industries,Producer,"25,796",31/9/2023,FTE,Desk Research,82
+72,65,DLG,Europe,Denmark,9.78,Desk Research,Agriculture and food industries,Producer,"6,981",31/12/23,Headcount,Desk Research,84
+73,55,HUK-Coburg,Europe,Germany,9.77,Desk Research,Insurance,Mutual,"10,218",31/12/23,Headcount,Desk Research,84
+74,66,Agravis,Europe,Germany,9.52,Desk Research,Agriculture and food industries,Producer,"6,853",31/12/23,Headcount,Desk Research,84
+75,164,"CoBank, ACB",Americas,USA,9.39,Desk Research,Financial service,Consumer/User,"1,199",31/12/23,Headcount,Desk Research,84
+76,89,Alecta,Europe,Sweden,9.38,Desk Research,Insurance,Mutual,356,31/12/23,Headcount,Desk Research,84
+77,76,Federated Co-operatives Limited FCL,Americas,Canada,9.23,Desk Research,Wholesale and retail trade,Consumer/User,,,,,84
+78,67,ACE Hardware Corp.,Americas,USA,9.13,NCB,Wholesale and retail trade,Producer,"2,800",30/12/23,Headcount,Desk Research,84
+79,71,FM Global,Americas,USA,8.97,Desk Research,Insurance,Mutual,"5,500",31/12/23,Headcount,Desk Research,84
+80,214,Banco Credicoop Cooperativo Limitado,Americas,Argentina,8.82,Desk Research,Financial service,Consumer/User,"4,570",31/12/23,Headcount,Desk Research,84
+81,70,HealthPartners Inc.,Americas,USA,8.82,NCB,"Education, health and social work",Consumer/User,"26,000",31/12/23,Headcount,Existing list,84
+82,96,Gruppo BCC Iccrea,Europe,Italy,8.51,Desk Research,Financial service,Consumer/User,"22,424",31/12/23,Headcount,Desk Research,84
+83,61,UMG Groupe VYV,Europe,France,8.41,Desk Research,Insurance,Mutual,"43,680",31/12/23,Headcount,Desk Research,84
+84,69,Fenaco,Europe,Switzerland,8.39,Desk Research,Agriculture and food industries,Producer,"11,316",30/12/23,Headcount,Desk Research,84
+85,86,Sollio Cooperative Group (ex La Coop fédérée),Americas,Canada,8.26,Desk Research,Agriculture and food industries,Producer,"15,960",31/12/23,Headcount,Desk Research,84
+86,102,Agropur Coopérative,Americas,Canada,8.21,Desk Research,Agriculture and food industries,Producer,"7,000",30/10/23,Headcount,Desk Research,86
+87,46,AG2R La Mondiale,Europe,France,8.01,Desk Research,Insurance,Mutual,"15,000",31/12/23,Headcount,Desk Research,86
+88,74,Agrial,Europe,France,8.00,Desk Research,Agriculture and food industries,Producer,"22,000",30/12/23,Headcount,Desk Research,86
+89,97,Tereos,Europe,France,7.72,Desk Research,Agriculture and food industries,Producer,"14,887",31/03/24,Headcount,Existing list,86
+90,101,Ag Processing Inc.,Americas,USA,7.70,NCB,Agriculture and food industries,Producer,,,,,86
+91,77,Mutua Madrileña,Europe,Spain,7.63,Desk Research,Insurance,Mutual,"11,900",31/12/23,Headcount,Desk Research,86
+92,81,Danish Agro,Europe,Denmark,7.43,Desk Research,Agriculture and food industries,Producer,"5,500",31/12/23,Headcount,Desk Research,86
+93,80,Ilmarinen Mutual Pension,Europe,Finland,7.38,Desk Research,Insurance,Mutual,588,31/12/23,Headcount,Desk Research,86
+94,91,Gujarat Cooperative Milk Marketing Federation Ltd (AMUL),Asia and Pacific,India,7.21,Desk Research,Agriculture and food industries,Producer,"1,600",29/02/24,Headcount,Desk Research,86
+95,84,Varma Mutual Pension,Europe,Finland,6.99,Desk Research,Insurance,Mutual,,,,,86
+96,78,Folksam,Europe,Sweden,6.78,Desk Research,Insurance,Mutual,,,,,86
+97,93,Sanacorp Eg Pharmazeutische,Europe,Germany,6.77,Desk Research,Wholesale and retail trade,Producer,"3,147",31/12/23,Headcount,Desk Research,86
+98,95,KLP,Europe,Norway,6.66,Desk Research,Insurance,Mutual,,,,,86
+99,128,Raiffeisen group,Europe,Switzerland,6.62,Desk Research,Financial service,Consumer/User,"12,328",31/12/23,Headcount,Desk Research,86
+100,79,Metsä Group (Metsäliitto),Europe,Finland,6.61,Desk Research,Agriculture and food industries,Non Coop,"9,500",30/12/23,Headcount,Desk Research,88
+101,,Sport 2000,Europe,France,6.53,Desk Research,Wholesale and retail trade,Producer,"35,000",31/12/23,Headcount,Desk Research,88
+102,73,IFFCO,Asia and Pacific,India,6.36,Desk Research,Agriculture and food industries,Producer,"4,454",29/02/24,Headcount,Desk Research,88
+103,108,Sodiaal Union,Europe,France,6.27,Desk Research,Agriculture and food industries,Producer,"9,018",31/12/23,Headcount,Existing list,88
+104,216,"Agribank, FCB",Americas,USA,6.24,Desk Research,Financial service,Consumer/User,135,31/12/23,FTE,Desk Research,88
+105,94,Reale Mutua,Europe,Italy,6.22,Desk Research,Insurance,Mutual,"4,076",31/12/23,Headcount,Desk Research,88
+106,104,Lantmännen,Europe,Sweden,6.15,Desk Research,Agriculture and food industries,Producer,"10,339",31/12/23,Headcount,Desk Research,88
+107,72,Menzis,Europe,Netherlands,6.14,Desk Research,Insurance,Consumer/User,"1,206",31/12/23,FTE,Desk Research,88
+108,118,Asociación de CooperativasArgentinas ACA,Americas,Argentina,6.09,Desk Research,Agriculture and food industries,Producer,,,,,88
+109,87,Länsförsäkringar,Europe,Sweden,6.06,Desk Research,Insurance,Mutual,"8,700",31/12/23,Headcount,Desk Research,88
+110,120,KFCC - KOREAN FEDERATION OF COMMUNITY CREDIT COOPERATIVES,Asia and Pacific,Republic of Korea,5.98,Submitted,Financial service,Consumer/User,,,,,88
+111,90,Deutsches Milchkontor Eg (DMK),Europe,Germany,5.95,Desk Research,Agriculture and food industries,Producer,,,,,88
+112,100,Terrena,Europe,France,5.94,Desk Research,Agriculture and food industries,Producer,"11,300",31/12/23,Headcount,Existing list,88
+113,82,Coop Norge SA,Europe,Norway,5.77,Desk Research,Wholesale and retail trade,Consumer/User,"4,271",31/12/23,FTE,Desk Research,90
+114,123,Coamo,Americas,Brazil,5.75,Desk Research,Agriculture and food industries,Producer,"9,613",31/12/23,Headcount,Desk Research,90
+115,,Thrivent,Americas,USA,5.75,Desk Research,Insurance,Mutual,,,,,90
+116,92,Coop Amba,Europe,Denmark,5.73,Desk Research,Wholesale and retail trade,Consumer/User,"25,000",30/12/23,Headcount,Desk Research,90
+117,85,FloraHolland,Europe,Netherlands,5.53,Desk Research,Agriculture and food industries,Producer,"3,560",31/12/23,Headcount,Desk Research,90
+118,138,Axéréal,Europe,France,5.46,Desk Research,Agriculture and food industries,Producer,,,,,90
+119,103,Fukoku Life,Asia and Pacific,Japan,5.40,Desk Research,Insurance,Mutual,,,,,90
+120,75,SIGNAL IDUNA,Europe,Germany,5.37,Desk Research,Insurance,Mutual,,,,,90
+121,107,Alte Leipziger,Europe,Germany,5.36,Desk Research,Insurance,Consumer/User,"1,987",31/12/23,Headcount,Desk Research,90
+122,117,Swiss Mobiliar (La Mobilière),Europe,Switzerland,5.31,Desk Research,Insurance,Consumer/User,,,,,90
+123,106,Gothaer Versicherungen,Europe,Germany,5.30,Desk Research,Insurance,Mutual,,,,,90
+124,,Grupo Sancor Seguros,Americas,Argentina,5.20,Desk Research,Insurance,Consumer/User,"2,706",31/12/23,Headcount,Desk Research,90
+125,176,Foodstuffs North Island Limited,Asia and Pacific,New Zealand,5.20,Desk Research,Wholesale and retail trade,Consumer/User,,,,,90
+126,127,Securian Financial Group,Americas,USA,5.04,Desk Research,Insurance,Mutual,,,,,90
+127,119,MAIF,Europe,France,5.03,Desk Research,Insurance,Mutual,,,,,90
+128,112,Die Continentale,Europe,Germany,4.95,Desk Research,Insurance,Mutual,"3,968",31/12/23,Headcount,Desk Research,92
+129,184,Tawuniya,Asia and Pacific,Saudi Arabia,4.93,Desk Research,Insurance,Consumer/User,"1,735",31/12/23,Headcount,Desk Research,92
+130,114,Actura,Europe,France,4.87,Desk Research,Agriculture and food industries,Producer,"3,600",31/12/23,Headcount,Desk Research,92
+131,115,LVM Versicherung,Europe,Germany,4.85,Desk Research,Insurance,Mutual,"11,740",31/12/23,Headcount,Desk Research,92
+132,120,DEVK Versicherungen,Europe,Germany,4.83,Desk Research,Insurance,Mutual,"3,150",31/12/23,Headcount,Desk Research,92
+133,121,Kooperativa Förbundet,Europe,Sweden,4.81,Desk Research,Wholesale and retail trade,Consumer/User,,,,,92
+134,111,Do-it-Best Corp.,Americas,USA,4.77,NCB,Wholesale and retail trade,Producer,,,,,92
+135,151,C. Vale,Americas,Brazil,4.76,Desk Research,Agriculture and food industries,Producer,"15,018",31/12/23,Headcount,Desk Research,92
+136,116,Elo,Europe,Finland,4.76,Desk Research,Insurance,Mutual,,,,,92
+137,130,Consum,Europe,Spain,4.75,Desk Research,Wholesale and retail trade,Consumer/User,"21,216",31/12/23,Headcount,Desk Research,92
+138,99,FJCC,Asia and Pacific,Japan,4.72,Desk Research,Insurance,Consumer/User,,,,,92
+139,148,Prairie Farms Dairy Inc.,Americas,USA,4.70,NCB,Agriculture and food industries,Producer,,,,,92
+140,126,Sicoob,Americas,Brazil,4.69,Desk Research,Financial service,Consumer/User,"550,611",30/06/23,Headcount,Desk Research,92
+141,142,Vivescia,Europe,France,4.43,Desk Research,Agriculture and food industries,Producer,"7,100",31/12/23,Headcount,Existing list,92
+142,125,Cofares,Europe,Spain,4.39,Desk Research,Wholesale and retail trade,Producer,,,,,94
+143,157,Coop Agroindustrial LAR,Americas,Brazil,4.36,Desk Research,Agriculture and food industries,Producer,"23,543",31/12/23,Headcount,Desk Research,94
+144,145,Cooperativa Central Aurora Alimentos,Americas,Brazil,4.34,Desk Research,Agriculture and food industries,Producer,"44,336",31/12/23,Headcount,Desk Research,94
+145,144,Groupe SMA,Europe,France,4.31,Desk Research,Insurance,Mutual,"4,400",31/12/23,Headcount,Desk Research,94
+146,149,Sentry Insurance,Americas,USA,4.30,Desk Research,Insurance,Mutual,,,,,94
+147,139,"California Dairies, Inc.",Americas,USA,4.30,NCB,Agriculture and food industries,Producer,,,,,94
+148,124,VHV Versicherungen,Europe,Germany,4.26,Desk Research,Insurance,Mutual,"4,320",31/12/23,Headcount,Desk Research,94
+149,143,Eureden (ex Triskalia),Europe,France,4.19,CoopFR,Agriculture and food industries,Producer,"8,000",30/06/23,Headcount,Existing list,94
+150,165,Gruppo Cassa Centrale,Europe,Italy,4.18,Desk Research,Financial service,Consumer/User,"12,016",31/12/23,Headcount,Desk Research,94
+151,140,The Co-operators Group Limited,Americas,Canada,4.17,Desk Research,Insurance,Multistakeholder,,,,,94
+152,152,Agrana,Europe,Austria,4.09,Desk Research,Agriculture and food industries,Producer+Consumer/ User,,,,,94
+153,185,Royal Cosun,Europe,Netherlands,4.01,Desk Research,Agriculture and food industries,Producer,"4,613",31/12/23,Headcount,Desk Research,94
+154,167,Co-operative Bulk Handling (CBH Group),Asia and Pacific,Australia,4.00,Desk Research,Agriculture and food industries,Producer,"1,200",30/09/23,Headcount,Desk Research,94
+155,156,Intersport,Europe,France,3.95,Desk Research,Wholesale and retail trade,Producer,,,,,94
+156,110,Kokumin Kyosai Co-op - Zenrosai,Asia and Pacific,Japan,3.90,Desk Research,Insurance,Consumer/User,"3,593",31/05/23,Headcount,Desk Research,96
+157,147,Skandia Mutual,Europe,Sweden,3.89,Desk Research,Insurance,Mutual,,,,,96
+158,,PLUS U.A.,Europe,Netherlands,3.88,Desk Research,Wholesale and retail trade,Consumer/User,"37,000",31/12/23,Headcount,Desk Research,96
+159,192,Raiffeisen Waren-Zentrale Rhein-Main,Europe,Germany,3.85,Desk Research,Agriculture and food industries,Producer,,,,,96
+160,150,RWA,Europe,Austria,3.85,Desk Research,Agriculture and food industries,Producer,,,,,96
+161,136,Recreational Equipment Inc.,Americas,USA,3.76,NCB,Wholesale and retail trade,Consumer/User,,,,,96
+162,171,Ornua (ex Irish Dairy Board Co-operative Ltd),Europe,Ireland,3.68,Desk Research,Agriculture and food industries,Producer,"3,023",31/12/23,Headcount,Desk Research,96
+163,154,Ethias,Europe,Belgium,3.65,ICMIF,Insurance,Mutual,,,,,96
+164,168,Cuna Mutual,Americas,USA,3.63,Desk Research,Insurance,Mutual,,,,,96
+165,166,Westfleisch,Europe,Germany,3.62,Desk Research,Agriculture and food industries,Producer,"7,100",31/12/23,FTE,Desk Research,96
+166,193,Sperwer,Europe,Netherlands,3.60,Desk Research,Wholesale and retail trade,Producer,,,,,96
+167,178,MATMUT,Europe,France,3.44,Desk Research,Insurance,Mutual,,,,,96
+168,137,LBM Advantage,Americas,USA,3.40,NCB,Wholesale and retail trade,Producer,,,,,96
+169,189,MACSF,Europe,France,3.39,Desk Research,Insurance,Mutual,,,,,96
+170,109,Beneva,Americas,Canada,3.34,Desk Research,Insurance,Mutual,,,,,98
+171,169,Fuer Sie Handelsgenossenschaft Eg Food - Non Food,Europe,Germany,3.34,Desk Research,Wholesale and retail trade,Producer,,,,,98
+172,159,NTUC Fairprice Co- Operative Ltd,Asia and Pacific,Singapore,3.29,Desk Research,Wholesale and retail trade,Consumer/User,,,,,98
+173,,Selectour,Europe,France,3.24,Desk Research,Wholesale and retail trade,Producer,"4,000",31/12/23,Headcount,Desk Research,98
+174,160,ForFarmers,Europe,Netherlands,3.22,Desk Research,Agriculture and food industries,Non Coop,,,,,98
+175,172,Cooperl Arc Atlantique,Europe,France,3.16,CoopFR,Agriculture and food industries,Producer,"7,400",31/12/23,Headcount,Existing list,98
+176,179,Agricola Tre Valli,Europe,Italy,3.15,Private Database,Agriculture and food industries,Producer,,,,,98
+177,134,Japanese Consumers' Co- operative Union (JCCU),Asia and Pacific,Japan,3.14,Desk Research,Wholesale and retail trade,Consumer/User,"1,441",20/04/24,FTE,Desk Research,98
+178,146,Asahi Life,Asia and Pacific,Japan,3.08,Desk Research,Insurance,Mutual,"18,724",31/03/24,Headcount,Desk Research,98
+179,131,Co-op Mirai,Asia and Pacific,Japan,3.06,JCCU,Wholesale and retail trade,Consumer/User,,,,,98
+180,211,Shinkin Central Bank,Asia and Pacific,Japan,3.04,Desk Research,Financial service,Consumer/User,"1,772",31/03/24,Headcount,Desk Research,98
+181,,Grupo Bidafarma,Europe,Spain,3.04,Desk Research,Wholesale and retail trade,Producer,,,,,98
+182,223,"Select Milk Producers, Inc.",Americas,USA,3.00,NCB,Agriculture and food industries,Producer,,,,,98
+183,219,Cristal Union,Europe,France,2.98,CoopFR,Agriculture and food industries,Producer,,,,,100
+184,204,AGTEGRA Cooperative/ South Dakota Wheat Growers Association,Americas,USA,2.94,NCB,Agriculture and food industries,Producer,,,,,100
+185,186,Groupe Even,Europe,France,2.92,Desk Research,Agriculture and food industries,Producer,"6,230",31/12/23,Headcount,Existing list,100
+186,163,Nortura SA,Europe,Norway,2.91,Desk Research,Agriculture and food industries,Producer,"4,500",31/12/23,Headcount,Desk Research,100
+187,133,HanseMerkur Versicherungsgruppe,Europe,Germany,2.90,Desk Research,Insurance,Mutual,,,,,100
+188,182,Barmenia Versicherungen,Europe,Germany,2.90,Desk Research,Insurance,Mutual,"1,073",31/12/23,Headcount,Desk Research,100
+189,276,New Cooperative,Americas,USA,2.88,NCB,Agriculture and food industries,Producer,,,,,100
+190,215,Penn Mutual,Americas,USA,2.84,Desk Research,Insurance,Mutual,,,,,100
+191,196,AEGIS,Americas,USA,2.84,Desk Research,Insurance,Mutual,,,,,100
+192,170,National Merchant Buying Society Limited,Europe,UK,2.80,Desk Research,Wholesale and retail trade,Producer,,,,,100
+193,,EBM - Primeo Energie,Europe,Switzerland,2.80,Desk Research,Utilities,Consumer/User,,,,,100
+194,153,NTUC Income,Asia and Pacific,Singapore,2.77,Desk Research,Insurance,Consumer/User,,,,,100
+195,,Tirlán,Europe,Ireland,2.75,Desk Research,Agriculture and food industries,Producer,"2,300",31/12/23,Headcount,Desk Research,100
+196,161,Södra,Europe,Sweden,2.72,Desk Research,Agriculture and food industries,Consumer/User,,,,,100
+197,173,Gedex,Europe,France,2.70,CoopFR,Wholesale and retail trade,Producer,"7,000",31/12/23,Headcount,Desk Research,102
+198,191,Giphar Groupe,Europe,France,2.70,CoopFR,Wholesale and retail trade,Producer,"7,000",31/12/23,Headcount,Desk Research,102
+199,198,Associated Food Stores,Americas,USA,2.68,NCB,Wholesale and retail trade,Producer,,,,,102
+200,199,Limagrain,Europe,France,2.65,Desk Research,Agriculture and food industries,Producer,,,,,102
+201,181,AGRIFIRM,Europe,Netherlands,2.64,Desk Research,Agriculture and food industries,Producer,"3,183",31/12/23,Headcount,Desk Research,102
+202,158,Cooperativa Agroindustrial Dos Produtores Rurais Do Sudoeste Goiano - COMIGO,Americas,Brazil,2.62,Desk Research,Agriculture and food industries,Producer,"3,352",31/12/23,Headcount,Desk Research,102
+203,155,Wawanesa Mutual Insurance Co,Americas,Canada,2.61,Desk Research,Insurance,Mutual,"3,600",31/12/23,Headcount,Desk Research,102
+204,251,Cocamar Cooperativa Agroindustrial,Americas,Brazil,2.61,Desk Research,Agriculture and food industries,Producer,,,,,102
+205,203,Darigold,Americas,USA,2.56,NCB,Agriculture and food industries,Producer,,,,,102
+206,271,FCS of America (Farm Credit Services of America),Americas,USA,2.55,Desk Research,Financial service,Consumer/User,,,,,102
+207,202,Les Maîtres Laitiers,Europe,France,2.55,CoopFR,Agriculture and food industries,Producer,"5,500",2022-2023,Headcount,Existing list,102
+208,175,TINE,Europe,Norway,2.55,Desk Research,Agriculture and food industries,Producer,"5,135",31/12/23,Headcount,Desk Research,102
+209,174,Zespri,Asia and Pacific,New Zealand,2.54,Desk Research,Agriculture and food industries,Producer,912,31/03/24,FTE,Desk Research,102
+210,,Groupe Welcoop,Europe,France,2.50,Desk Research,Wholesale and retail trade,Producer,,,,,104
+211,201,Amica Mutual,Americas,USA,2.49,Desk Research,Insurance,Mutual,,,,,104
+212,240,Acuity,Americas,USA,2.48,Desk Research,Insurance,Mutual,,,,,104
+213,195,Hospital Contribution Fund (HCF),Asia and Pacific,Australia,2.48,Desk Research,Insurance,Mutual,,,,,104
+214,233,Grupo Cooperativo Cajamar,Europe,Spain,2.47,Desk Research,Financial service,Consumer/User,"6,230",31/12/23,Headcount,Desk Research,104
+215,206,Valio Oy,Europe,Finland,2.46,Desk Research,Agriculture and food industries,Producer,"4,360",31/12/23,Headcount,Desk Research,104
+216,212,Federated Mutual,Americas,USA,2.45,Desk Research,Insurance,Mutual,,,,,104
+217,230,OK A.M.B.A.,Europe,Denmark,2.43,Desk Research,Wholesale and retail trade,Multistakeholder,,,,,104
+218,279,Landus Cooperative,Americas,USA,2.43,NCB,Agriculture and food industries,Producer,,,,,104
+219,221,Gesco,Europe,Italy,2.43,Private Database,Agriculture and food industries,Producer,,,,,104
+220,207,Central Valley Ag Cooperative,Americas,USA,2.41,NCB,Agriculture and food industries,Producer,,,,,104
+221,194,NFU Mutual,Europe,UK,2.29,Desk Research,Insurance,Mutual,,,,,104
+222,205,AP Pension,Europe,Denmark,2.29,Desk Research,Insurance,Consumer/User,,,,,104
+223,227,DSW Zorgverzekeraar,Europe,Netherlands,2.28,Desk Research,Insurance,Mutual,,,,,104
+224,188,Basin Electric Power Coop.,Americas,USA,2.27,NCB,Utilities,Consumer/User,,,,,104
+225,180,Co-op Sapporo,Asia and Pacific,Japan,2.26,JCCU,Wholesale and retail trade,Consumer/User,,,,,106
+226,231,Capricorn Society,Asia and Pacific,Australia,2.26,BCCM,Wholesale and retail trade,Producer,,,,,106
+227,228,Shelter Insurance,Americas,USA,2.25,Desk Research,Insurance,Mutual,"3,494",31/12/23,Headcount,Desk Research,106
+228,278,OneAmerica,Americas,USA,2.24,Desk Research,Insurance,Mutual,,,,,106
+229,200,Foodstuffs South Island,Asia and Pacific,New Zealand,2.23,Desk Research,Wholesale and retail trade,Consumer/User,,,,,106
+230,253,"State Employees Credit Union, Inc.",Americas,USA,2.22,Desk Research,Financial service,Consumer/User,,,,,106
+231,239,SACMI,Europe,Italy,2.20,Desk Research,Industry,Worker,"5,200",31/12/23,Headcount,Desk Research,106
+232,259,Spółdzielnia Mleczarska Mlekovita,Europe,Poland,2.16,Desk Research,Agriculture and food industries,Producer,"5,509",2023/2024,Headcount,Desk Research,106
+233,225,EMC Insurance Companies,Americas,USA,2.14,Desk Research,Insurance,Mutual,,,,,106
+234,209,Fundación Espriu,Europe,Spain,2.13,CEPES,"Education, health and social work",Worker,"7,500",31/12/23,Headcount,Submitted,106
+235,235,Hochwald Milch EG,Europe,Germany,2.13,Desk Research,Agriculture and food industries,Producer,,,,,106
+236,255,West Bend Mutual,Americas,USA,2.12,Desk Research,Insurance,Mutual,,,,,106
+237,197,Mutual of America Life,Americas,USA,2.11,Desk Research,Insurance,Mutual,,,,,106
+238,290,Pentagon Federal Credit Union,Americas,USA,2.09,Desk Research,Financial service,Consumer/User,"3,136",31/12/23,Headcount,Desk Research,106
+239,254,Advitam (Unéal),Europe,France,2.09,CoopFR,Agriculture and food industries,Producer,,,,,108
+240,263,MFA Incorporated,Americas,USA,2.09,NCB,Agriculture and food industries,Producer,,,,,108
+241,183,Landgard EG,Europe,Germany,2.09,Desk Research,Agriculture and food industries,Producer,"2,644",31/12/23,Headcount,Desk Research,108
+242,252,Intergamma Cooperatief U.A.,Europe,Netherlands,2.05,Desk Research,Wholesale and retail trade,Producer,,,,,108
+243,224,Febelco,Europe,Belgium,2.04,Desk Research,Wholesale and retail trade,Producer,,,,,108
+244,286,American Crystal Sugar Co.,Americas,USA,2.04,NCB,Agriculture and food industries,Producer,,,,,108
+245,241,Kribhco,Asia and Pacific,India,2.01,Desk Research,Agriculture and food industries,Producer,,,,,108
+246,210,Felleskjøpet o FK,Europe,Norway,2.01,Desk Research,Agriculture and food industries,Producer,,,,,108
+247,250,Ocean Spray,Americas,USA,2.00,NCB,Agriculture and food industries,Producer,,,,,108
+248,280,American Agricultural,Americas,USA,1.98,Desk Research,Insurance,Mutual,,,,,108
+249,,Farm Credit Mid-America,Americas,USA,1.95,Desk Research,Financial service,Consumer/User,,,,,108
+250,236,Mosadex,Europe,Netherlands,1.95,Desk Research,Wholesale and retail trade,Producer,,,,,108
+251,292,Scael,Europe,France,1.94,CoopFR,Agriculture and food industries,Producer,588,2022/2023,Headcount,Existing list,108
+252,,Heartland Co-op,Americas,USA,1.93,NCB,Agriculture and food industries,Producer,,,,,110
+253,242,Norlys Amba (ex Eniig Amba),Europe,Denmark,1.91,Desk Research,Utilities,Consumer/User,,,,,110
+254,,Co-Alliance,Americas,USA,1.90,NCB,Agriculture and food industries,Producer,,,,,110
+255,238,Atria Oyj,Europe,Finland,1.90,Desk Research,Agriculture and food industries,Non Coop,"3,898",31/12/23,Headcount,Desk Research,110
+256,294,Copacol,Americas,Brazil,1.89,Desk Research,Agriculture and food industries,Producer,"8,404",31/12/23,Headcount,Desk Research,110
+257,246,Hefame Group,Europe,Spain,1.86,Desk Research,Wholesale and retail trade,Producer,"1,199",31/12/23,Headcount,Desk Research,110
+258,282,Producers Livestock Marketing,Americas,USA,1.85,NCB,Agriculture and food industries,Producer,,,,,110
+259,208,Co-op Kobe,Asia and Pacific,Japan,1.83,JCCU,Wholesale and retail trade,Consumer/User,,,,,110
+260,226,Volkswohl Bund,Europe,Germany,1.83,Desk Research,Insurance,Mutual,783,31/12/23,Headcount,Desk Research,110
+261,,AgFirst Farm Credit Bank,Americas,USA,1.81,Desk Research,Financial service,Consumer/User,502,31/12/23,Headcount,Desk Research,110
+262,,GreenPoint Ag,Americas,USA,1.80,NCB,Agriculture and food industries,Producer,,,,,110
+263,269,Ameritas Life,Americas,USA,1.77,Desk Research,Insurance,Mutual,,,,,110
+264,249,Foremost Farms USA,Americas,USA,1.77,NCB,Agriculture and food industries,Producer,,,,,110
+265,244,NACUFOK - National Credit Union Federation of Korea,Asia and Pacific,Republic of Korea,1.76,Desk Research,Financial service,Consumer/User,,,,,110
+266,,Cobb Electric Membership Corp.,Americas,USA,1.75,NCB,Utilities,Consumer/User,,,,,112
+267,,Cooperativa Agroindustrial Alfa,Americas,Brazil,1.75,Desk Research,Agriculture and food industries,Producer,"4,000",31/12/23,Headcount,Desk Research,112
+268,,Natup,Europe,France,1.74,Desk Research,Agriculture and food industries,Producer,,,,,112
+269,237,New York State Insurance Fund (NYSF),Americas,USA,1.73,Desk Research,Insurance,Mutual,,,,,112
+270,,Molkerei Ammerland EG,Europe,Germany,1.72,Desk Research,Agriculture and food industries,Producer,,,,,112
+271,232,Silver Fern Farms,Asia and Pacific,New Zealand,1.71,Desk Research,Agriculture and food industries,Non Coop,"6,000",31/12/23,Headcount,Desk Research,112
+272,248,Euralis Groupe,Europe,France,1.70,Desk Research,Agriculture and food industries,Producer,,,,,112
+273,273,"Affiliated Foods, Inc.",Americas,USA,1.69,NCB,Wholesale and retail trade,Producer,,,,,112
+274,268,Norges Raafisklag,Europe,Norway,1.69,Desk Research,Fishing,Producer,,,,,112
+275,,Countrymark Coop,Americas,USA,1.69,NCB,Agriculture and food industries,Producer,,,,,112
+276,,Integrada Cooperativa Agroindustrial,Americas,Brazil,1.68,Desk Research,Agriculture and food industries,Producer,,,,,112
+277,260,Oglethorpe Power Corporation,Americas,USA,1.68,NCB,Utilities,Consumer/User,,,,,112
+278,291,URM Stores,Americas,USA,1.68,NCB,Wholesale and retail trade,Producer,,,,,112
+279,217,LocalTapiola,Europe,Finland,1.67,Desk Research,Insurance,Mutual,,,,,112
+280,,Grupo AN (A. N. S. C.),Europe,Spain,1.67,Desk Research,Agriculture and food industries,Producer,,,,,114
+281,247,Zorg en Zekerheid,Europe,Netherlands,1.63,Desk Research,Insurance,Mutual,,,,,114
+282,258,Cooperativa Esercenti Farmacia Soc. Coop. A R.L. (CEF),Europe,Italy,1.63,Private Database,Wholesale and retail trade,Producer,,,,,114
+283,229,Miyazaki-ken Keizai Nogyo KR,Asia and Pacific,Japan,1.61,Desk Research,Agriculture and food industries,Producer,,,,,114
+284,,Utica National Insurance,Americas,USA,1.60,Desk Research,Insurance,Mutual,,,,,114
+285,277,Maïsadour,Europe,France,1.59,Desk Research,Agriculture and food industries,Producer,,,,,114
+286,234,Japan CO-OP Insurance Consumers' Co-operative Federation (JCIF),Asia and Pacific,Japan,1.59,Desk Research,Insurance,Consumer/User,,,,,114
+287,285,Bank Kerjasama Rakyat Malaysia Berhad,Asia and Pacific,Malaysia,1.59,Desk Research,Financial service,Consumer/User,"6,114",31/12/23,Headcount,Desk Research,114
+288,262,"Associated Milk Producers, Inc",Americas,USA,1.58,NCB,Agriculture and food industries,Producer,,,,,114
+289,298,OBOS BBL,Europe,Norway,1.58,Desk Research,Housing,Consumer/User,,,,,114
+290,,Boeing Federal Credit Union (BECU),Americas,USA,1.57,Desk Research,Financial service,Consumer/User,,,,,114
+291,,Spółdzielnia Mleczarska Mlekpol W Grajewie,Europe,Poland,1.56,Desk Research,Agriculture and food industries,Producer,,,,,114
+292,287,DATEV,Europe,Germany,1.56,Desk Research,Other services,Producer,,,,,114
+293,,United Farmers of Alberta Cooperative LTD,Americas,Canada,1.56,Desk Research,Agriculture and food industries,Producer,,,,,116
+294,220,P&V,Europe,Belgium,1.54,Desk Research,Insurance,Consumer/User,,,,,116
+295,,Dcoop,Europe,Spain,1.52,Desk Research,Agriculture and food industries,Producer,,,,,116
+296,,MFA Oil Company,Americas,USA,1.52,NCB,Agriculture and food industries,Producer,,,,,116
+297,,Orcab,Europe,France,1.51,Desk Research,Industry,Producer,,,,,116
+298,,Mutuelle Vaudoise,Europe,Switzerland,1.50,Desk Research,Insurance,Consumer/User,"1,905",31/12/23,FTE,Desk Research,116
+299,,Central Electric Power Coop.,Americas,USA,1.49,NCB,Utilities,Consumer/User,,,,,116
+300,289,Grange Mutual Casualty Pool,Americas,USA,1.49,Desk Research,Insurance,Mutual,,,,,116
