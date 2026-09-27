@@ -1,0 +1,6 @@
+﻿Industry,Total_CME_Organisations,Combined_Turnover_AUD,Combined_Assets_AUD,Direct_Employment_Persons,Period,Scope,Source_Dataset,Source_Row,Source_Page,Master_Record_IDs
+Agribusiness and Fisheries,207,9470000000,7550000000,8000,FY2024-25,NME industry overview,nme_industry_overview_2024_25.csv,1,25,NME-0002;NME-0003;NME-0004;NME-0005
+Financial Services,118,14900000000,204710000000,25400,FY2024-25,NME industry overview,nme_industry_overview_2024_25.csv,2,26,NME-0009;NME-0010;NME-0011;NME-0012
+Health Insurance,21,12770000000,11020000000,6400,FY2024-25,NME industry overview,nme_industry_overview_2024_25.csv,3,27,NME-0016;NME-0017;NME-0018;NME-0019
+Motoring Services,8,6880000000,15980000000,14100,FY2024-25,NME industry overview,nme_industry_overview_2024_25.csv,4,28,NME-0023;NME-0024;NME-0025;NME-0026
+Wholesaling and Purchasing Services,32,6360000000,1430000000,1355,FY2024-25,NME industry overview,nme_industry_overview_2024_25.csv,5,29,NME-0028;NME-0029;NME-0030;NME-0031

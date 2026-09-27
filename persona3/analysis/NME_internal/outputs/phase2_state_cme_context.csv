@@ -1,0 +1,9 @@
+﻿State,State_Name,Total_CME_Organisations,Combined_Turnover_AUD,Combined_Assets_AUD,Direct_Employment_Persons,Period,Scope,Source_Dataset,Source_Row,Source_Page,Master_Record_IDs
+ACT,Australian Capital Territory,20,195500000,292600000,221,FY2024-25,NME state overview,nme_state_overview_2024_25.csv,8,24,NME-0112;NME-0113;NME-0114;NME-0115
+NSW,New South Wales,741,18230000000,95490000000,28700,FY2024-25,NME state overview,nme_state_overview_2024_25.csv,1,18,NME-0084;NME-0085;NME-0086;NME-0087
+NT,Northern Territory,31,697500000,764700000,3800,FY2024-25,NME state overview,nme_state_overview_2024_25.csv,7,24,NME-0108;NME-0109;NME-0110;NME-0111
+QLD,Queensland,206,6620000000,60910000000,15600,FY2024-25,NME state overview,nme_state_overview_2024_25.csv,4,21,NME-0096;NME-0097;NME-0098;NME-0099
+SA,South Australia,105,2780000000,17990000000,6000,FY2024-25,NME state overview,nme_state_overview_2024_25.csv,5,22,NME-0100;NME-0101;NME-0102;NME-0103
+TAS,Tasmania,30,821100000,2760000000,1100,FY2024-25,NME state overview,nme_state_overview_2024_25.csv,6,23,NME-0104;NME-0105;NME-0106;NME-0107
+VIC,Victoria,572,9360000000,48570000000,27300,FY2024-25,NME state overview,nme_state_overview_2024_25.csv,3,20,NME-0092;NME-0093;NME-0094;NME-0095
+WA,Western Australia,105,16670000000,21380000000,12200,FY2024-25,NME state overview,nme_state_overview_2024_25.csv,2,19,NME-0088;NME-0089;NME-0090;NME-0091
