@@ -1,0 +1,28 @@
+﻿Dimension,NME_Label,NME_Source_Output,NME_Scope,NME_Grain,Target_Workforce_Classification,Proposed_External_Label_or_Code,Mapping_Status,Evidence_or_Rule,Review_Note
+Industry,Agribusiness and Fisheries,phase2_industry_cme_context.csv,NME industry overview,Industry,,,UNMAPPED,,Five-category NME industry overview; verify definition and match before joining external occupation data.
+Industry,Financial Services,phase2_industry_cme_context.csv,NME industry overview,Industry,,,UNMAPPED,,Five-category NME industry overview; verify definition and match before joining external occupation data.
+Industry,Health Insurance,phase2_industry_cme_context.csv,NME industry overview,Industry,,,UNMAPPED,,Five-category NME industry overview; verify definition and match before joining external occupation data.
+Industry,Motoring Services,phase2_industry_cme_context.csv,NME industry overview,Industry,,,UNMAPPED,,Five-category NME industry overview; verify definition and match before joining external occupation data.
+Industry,Wholesaling and Purchasing Services,phase2_industry_cme_context.csv,NME industry overview,Industry,,,UNMAPPED,,Five-category NME industry overview; verify definition and match before joining external occupation data.
+Industry,Financial Services,phase3_top100_industry_counts.csv,Top 100,Industry,,,UNMAPPED,,Detailed Top 100 industry classification; do not assume it matches the five-category overview or workforce industries.
+Industry,Health Insurance,phase3_top100_industry_counts.csv,Top 100,Industry,,,UNMAPPED,,Detailed Top 100 industry classification; do not assume it matches the five-category overview or workforce industries.
+Industry,Agribusiness,phase3_top100_industry_counts.csv,Top 100,Industry,,,UNMAPPED,,Detailed Top 100 industry classification; do not assume it matches the five-category overview or workforce industries.
+Industry,Motoring Services,phase3_top100_industry_counts.csv,Top 100,Industry,,,UNMAPPED,,Detailed Top 100 industry classification; do not assume it matches the five-category overview or workforce industries.
+Industry,Purchasing Services,phase3_top100_industry_counts.csv,Top 100,Industry,,,UNMAPPED,,Detailed Top 100 industry classification; do not assume it matches the five-category overview or workforce industries.
+Industry,Medical Services,phase3_top100_industry_counts.csv,Top 100,Industry,,,UNMAPPED,,Detailed Top 100 industry classification; do not assume it matches the five-category overview or workforce industries.
+Industry,Health Services,phase3_top100_industry_counts.csv,Top 100,Industry,,,UNMAPPED,,Detailed Top 100 industry classification; do not assume it matches the five-category overview or workforce industries.
+Industry,Retailing,phase3_top100_industry_counts.csv,Top 100,Industry,,,UNMAPPED,,Detailed Top 100 industry classification; do not assume it matches the five-category overview or workforce industries.
+Industry,Wholesaling,phase3_top100_industry_counts.csv,Top 100,Industry,,,UNMAPPED,,Detailed Top 100 industry classification; do not assume it matches the five-category overview or workforce industries.
+Industry,Education and Child Care,phase3_top100_industry_counts.csv,Top 100,Industry,,,UNMAPPED,,Detailed Top 100 industry classification; do not assume it matches the five-category overview or workforce industries.
+Industry,Utilities,phase3_top100_industry_counts.csv,Top 100,Industry,,,UNMAPPED,,Detailed Top 100 industry classification; do not assume it matches the five-category overview or workforce industries.
+Industry,Community Services,phase3_top100_industry_counts.csv,Top 100,Industry,,,UNMAPPED,,Detailed Top 100 industry classification; do not assume it matches the five-category overview or workforce industries.
+Industry,Fishing,phase3_top100_industry_counts.csv,Top 100,Industry,,,UNMAPPED,,Detailed Top 100 industry classification; do not assume it matches the five-category overview or workforce industries.
+Industry,Sport and Recreation,phase3_top100_industry_counts.csv,Top 100,Industry,,,UNMAPPED,,Detailed Top 100 industry classification; do not assume it matches the five-category overview or workforce industries.
+Geography,ACT,phase2_state_cme_context.csv,NME state overview,State,,,PENDING_EXTERNAL_CHECK,,Verify state/territory definitions and reference period in each external workforce dataset.
+Geography,NSW,phase2_state_cme_context.csv,NME state overview,State,,,PENDING_EXTERNAL_CHECK,,Verify state/territory definitions and reference period in each external workforce dataset.
+Geography,NT,phase2_state_cme_context.csv,NME state overview,State,,,PENDING_EXTERNAL_CHECK,,Verify state/territory definitions and reference period in each external workforce dataset.
+Geography,QLD,phase2_state_cme_context.csv,NME state overview,State,,,PENDING_EXTERNAL_CHECK,,Verify state/territory definitions and reference period in each external workforce dataset.
+Geography,SA,phase2_state_cme_context.csv,NME state overview,State,,,PENDING_EXTERNAL_CHECK,,Verify state/territory definitions and reference period in each external workforce dataset.
+Geography,TAS,phase2_state_cme_context.csv,NME state overview,State,,,PENDING_EXTERNAL_CHECK,,Verify state/territory definitions and reference period in each external workforce dataset.
+Geography,VIC,phase2_state_cme_context.csv,NME state overview,State,,,PENDING_EXTERNAL_CHECK,,Verify state/territory definitions and reference period in each external workforce dataset.
+Geography,WA,phase2_state_cme_context.csv,NME state overview,State,,,PENDING_EXTERNAL_CHECK,,Verify state/territory definitions and reference period in each external workforce dataset.
