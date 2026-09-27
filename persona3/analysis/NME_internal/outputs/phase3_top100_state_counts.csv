@@ -1,0 +1,9 @@
+﻿State,Top100_Organisation_Count,Period,Scope,Source_Dataset,Source_Row,Source_Page,Secondary_Source_Page,Master_Record_ID
+NSW,41,FY2024-25,Top 100,nme_state_top100_summary_2024_25.csv,1,17,18,NME-0116
+VIC,20,FY2024-25,Top 100,nme_state_top100_summary_2024_25.csv,2,17,20,NME-0119
+SA,11,FY2024-25,Top 100,nme_state_top100_summary_2024_25.csv,3,17,22,NME-0122
+WA,11,FY2024-25,Top 100,nme_state_top100_summary_2024_25.csv,4,17,19,NME-0125
+QLD,10,FY2024-25,Top 100,nme_state_top100_summary_2024_25.csv,5,17,21,NME-0128
+TAS,4,FY2024-25,Top 100,nme_state_top100_summary_2024_25.csv,6,17,23,NME-0131
+NT,2,FY2024-25,Top 100,nme_state_top100_summary_2024_25.csv,7,17,24,NME-0134
+ACT,1,FY2024-25,Top 100,nme_state_top100_summary_2024_25.csv,8,17,24,NME-0137

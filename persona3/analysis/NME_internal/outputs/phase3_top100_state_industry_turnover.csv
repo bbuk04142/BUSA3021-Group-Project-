@@ -1,0 +1,29 @@
+﻿State,Industry,Top100_Turnover_AUD,Period,Scope,Coverage,Source_Dataset,Source_Row,Source_Page,Master_Record_ID
+NSW,Agribusiness and Fisheries,1790000000,FY2024-25,Top 100,Top 100 organisations only,nme_industry_state_turnover_2024_25.csv,2,25,NME-0036
+NSW,Financial Services,5360000000,FY2024-25,Top 100,Top 100 organisations only,nme_industry_state_turnover_2024_25.csv,6,26,NME-0040
+NSW,Health Insurance,7080000000,FY2024-25,Top 100,Top 100 organisations only,nme_industry_state_turnover_2024_25.csv,12,27,NME-0046
+NSW,Motoring Services,1050000000,FY2024-25,Top 100,Top 100 organisations only,nme_industry_state_turnover_2024_25.csv,20,28,NME-0054
+NSW,Wholesaling and Purchasing Services,1230000000,FY2024-25,Top 100,Top 100 organisations only,nme_industry_state_turnover_2024_25.csv,25,29,NME-0059
+QLD,Agribusiness and Fisheries,133500000,FY2024-25,Top 100,Top 100 organisations only,nme_industry_state_turnover_2024_25.csv,5,25,NME-0039
+QLD,Financial Services,2700000000,FY2024-25,Top 100,Top 100 organisations only,nme_industry_state_turnover_2024_25.csv,8,26,NME-0042
+QLD,Health Insurance,234100000,FY2024-25,Top 100,Top 100 organisations only,nme_industry_state_turnover_2024_25.csv,17,27,NME-0051
+QLD,Motoring Services,2400000000,FY2024-25,Top 100,Top 100 organisations only,nme_industry_state_turnover_2024_25.csv,18,28,NME-0052
+SA,Agribusiness and Fisheries,311900000,FY2024-25,Top 100,Top 100 organisations only,nme_industry_state_turnover_2024_25.csv,3,25,NME-0037
+SA,Financial Services,917700000,FY2024-25,Top 100,Top 100 organisations only,nme_industry_state_turnover_2024_25.csv,9,26,NME-0043
+SA,Health Insurance,522400000,FY2024-25,Top 100,Top 100 organisations only,nme_industry_state_turnover_2024_25.csv,15,27,NME-0049
+SA,Motoring Services,263600000,FY2024-25,Top 100,Top 100 organisations only,nme_industry_state_turnover_2024_25.csv,22,28,NME-0056
+SA,Wholesaling and Purchasing Services,106500000,FY2024-25,Top 100,Top 100 organisations only,nme_industry_state_turnover_2024_25.csv,28,29,NME-0062
+TAS,Financial Services,110500000,FY2024-25,Top 100,Top 100 organisations only,nme_industry_state_turnover_2024_25.csv,11,26,NME-0045
+TAS,Health Insurance,238100000,FY2024-25,Top 100,Top 100 organisations only,nme_industry_state_turnover_2024_25.csv,16,27,NME-0050
+TAS,Motoring Services,232500000,FY2024-25,Top 100,Top 100 organisations only,nme_industry_state_turnover_2024_25.csv,23,28,NME-0057
+TAS,Wholesaling and Purchasing Services,120600000,FY2024-25,Top 100,Top 100 organisations only,nme_industry_state_turnover_2024_25.csv,27,29,NME-0061
+VIC,Agribusiness and Fisheries,171100000,FY2024-25,Top 100,Top 100 organisations only,nme_industry_state_turnover_2024_25.csv,4,25,NME-0038
+VIC,Financial Services,4200000000,FY2024-25,Top 100,Top 100 organisations only,nme_industry_state_turnover_2024_25.csv,7,26,NME-0041
+VIC,Health Insurance,1970000000,FY2024-25,Top 100,Top 100 organisations only,nme_industry_state_turnover_2024_25.csv,14,27,NME-0048
+VIC,Motoring Services,1030000000,FY2024-25,Top 100,Top 100 organisations only,nme_industry_state_turnover_2024_25.csv,21,28,NME-0055
+VIC,Wholesaling and Purchasing Services,681100000,FY2024-25,Top 100,Top 100 organisations only,nme_industry_state_turnover_2024_25.csv,26,29,NME-0060
+WA,Agribusiness and Fisheries,6730000000,FY2024-25,Top 100,Top 100 organisations only,nme_industry_state_turnover_2024_25.csv,1,25,NME-0035
+WA,Financial Services,807800000,FY2024-25,Top 100,Top 100 organisations only,nme_industry_state_turnover_2024_25.csv,10,26,NME-0044
+WA,Health Insurance,2620000000,FY2024-25,Top 100,Top 100 organisations only,nme_industry_state_turnover_2024_25.csv,13,27,NME-0047
+WA,Motoring Services,1910000000,FY2024-25,Top 100,Top 100 organisations only,nme_industry_state_turnover_2024_25.csv,19,28,NME-0053
+WA,Wholesaling and Purchasing Services,3970000000,FY2024-25,Top 100,Top 100 organisations only,nme_industry_state_turnover_2024_25.csv,24,29,NME-0058
