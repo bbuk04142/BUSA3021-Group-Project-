@@ -65,3 +65,31 @@ If analysis reveals a narrowly defined claim that depends on an obtainable offic
 4. Trace each final statement to a prepared row and, for critical claims, to its official source or previously validated NME record. Use WCM as supplementary case or international context only where relevant to the claim.
 
 No final Persona 3 recommendation or geographic priority ranking was produced in this phase.
+
+## Addendum: WCM internal evidence review
+
+The initial Phase 5-1 inventory covered the prepared external and NME-linked workforce inputs but omitted a direct inspection of the WCM internal analysis master and brief. The separate WCM review was completed after the initial Phase 5-1 commit and is recorded here as a follow-up. It does not alter the decision against a broad new external-data search.
+
+### WCM files and coverage
+
+- Reviewed `persona3/analysis/WCM_internal/final_delivery/WCM_Persona3_Analysis_Master.csv` and `WCM_Persona3_Team_Brief.md`.
+- The Persona 3 WCM analysis master contains 83 observations: 13 observations for three selected Australian ranked organisations and 70 counts by WCM economic activity within global rankings.
+- The selected Australian organisations are Co-operative Bulk Handling (CBH Group), Hospital Contribution Fund (HCF), and Capricorn Society. The master records 2023 turnover of USD 4.00 billion, USD 2.48 billion, and USD 2.26 billion respectively, with organisation-level WCM record IDs and PDF page references.
+- Only CBH Group has an employee observation in this selected set: 1,200 headcount at 2023-09-30 (`WCM-IA-009`). An absent employee value for HCF or Capricorn Society is not zero employment.
+- The 70 economic-activity counts describe organisations included in WCM global rankings. They are not Australian CME sector totals.
+
+### Use in Persona 3
+
+- Q1: WCM can illustrate the scale of selected Australian organisations in agriculture, insurance and wholesale/retail activities. It cannot measure sector-by-state Australian CME workforce pressure.
+- Q2: WCM has no occupation-level shortage or shortage-driver observations. Do not use it to identify cross-sector shortage occupations or their causes.
+- Q3: The three named organisations provide possible examples for discussion, not a measured number of affected organisations, a region-level priority score or a validated BCCM partnership target.
+- Use the NME analysis master for Australian CME sector/state aggregates, and the validated JSA/ABS inputs for workforce evidence. Keep WCM examples clearly separate.
+
+### Comparability and open checks
+
+- WCM named economic values refer to 2023, are denominated in USD billions, and may follow activity-specific definitions. NME context refers to FY2024-25 and AUD. Do not add or directly compare amounts without a justified harmonisation.
+- WCM economic-activity labels are not a validated NME or ANZSIC crosswalk. WCM's selected organisations and global ranking population cannot represent all Australian CMEs.
+- The existing WCM brief notes three Australian organisation overlaps with NME that have not been checked, ten unmapped WCM activities and six comparability issues. If a final statement relies on a named organisation being present in both sources or on matching an activity label, verify that specific link first. Otherwise, present WCM solely as separately labelled context.
+- WCM rankings and turnover do not measure workforce shortage severity, vacancies, or programme effectiveness.
+
+Review diagnostics: `outputs/diagnostics/phase5_1_03_wcm_analysis_inventory.txt` and `outputs/diagnostics/phase5_1_04_wcm_persona3_use.txt`.
