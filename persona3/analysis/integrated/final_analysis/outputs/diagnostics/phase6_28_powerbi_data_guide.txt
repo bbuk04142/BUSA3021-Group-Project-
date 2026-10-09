@@ -1,0 +1,16 @@
+  Q1_Context: PASSED | rows=40 | columns=45
+  Occupation_State_IVI: PASSED | rows=312 | columns=50
+  Occupation_Summary: PASSED | rows=39 | columns=52
+  Recommendation_Actions: PASSED | rows=5 | columns=18
+  Sector_Occupation_Detail: PASSED | rows=480 | columns=46
+  WCM_Context: PASSED | rows=13 | columns=22
+
+OUTPUT: C:\macquarie univercity\2026 session2\BUSA3021\group project\BUSA3021-Group-Project-\persona3\analysis\integrated\final_analysis\handover\Persona3_PowerBI_Data_Guide.md
+DATA TABLES PROFILED: 6
+SECTOR-OCCUPATION DISTINCT PAIRS: 60
+ACTION-OCCUPATION DISTINCT PAIRS: 18
+INPUT FILES CHANGED: 0
+WRITE/READ CHECK: PASSED
+ISSUES: 0
+POWER BI DATA GUIDE PREPARATION: PASSED
+POWER BI IMPLEMENTATION: PENDING

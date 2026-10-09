@@ -1,0 +1,222 @@
+UPDATED: C:\macquarie univercity\2026 session2\BUSA3021\group project\BUSA3021-Group-Project-\persona3\analysis\integrated\final_analysis\handover\Persona3_Integrated_Analysis_Summary.md
+SECTOR COMPARISON ROWS: 5
+STATE ECONOMIC CONTEXT ROWS: 8
+TRUCK DRIVER STATE CALCULATIONS CHECKED: 8
+ACTION GROUPS INCLUDED: 5
+ACTION OCCUPATIONS INCLUDED: 18
+OTHER Q2 OCCUPATIONS INCLUDED: 21
+OTHER Q2 REVIEW CATEGORIES: {'OFFICIAL_COVERAGE_REVIEW': 4, 'SELECTED_OCCUPATION_MONITORING': 17}
+EXISTING CONTENT OUTSIDE UPDATED SECTIONS: PRESERVED
+POWER BI PREPARATION STATUS: REFRESHED
+PROTECTED SOURCE FILES CHANGED: 0
+HANDOVER SUMMARY UPDATED: 1
+NEW ANALYSIS CSV FILES: 0
+WRITE/READ CHECK: PASSED
+ISSUES: 0
+INTEGRATED SUMMARY EVIDENCE COMPLETION: PASSED
+STATUS: INTEGRATED_DRAFT_PENDING_CONTENT_REVIEW
+BOUNDARY: Checks selected source consistency, eight Truck Driver calculations, occupation coverage and document preservation. It does not re-audit all external evidence, approve the entire narrative or test Power BI.
+
+ADDED EVIDENCE CONTENT FOR REVIEW
+
+<!-- PHASE6_33_EVIDENCE_START -->
+## Detailed evidence for report writing
+
+### Q1 sector comparison
+
+The table describes selected occupations linked through broad industries.
+S means national shortage, R means regional shortage and NS means no national
+shortage in the retained official interpretation. Mixed mappings and incomplete
+coverage remain separate. Counts are not CME employee counts, shortage rates,
+or a sector-state pressure ranking. National counts repeat across eight state
+rows; each sector appears once below.
+
+| CME sector | Mapping confidence | Selected occupations | S | R | NS | Mixed hold | No official row | Partial coverage | Aggregate use |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Agribusiness and Fisheries | MEDIUM | 10 | 1 | 1 | 6 | 0 | 1 | 1 | SELECTED_BROAD_INDUSTRY_LINK_CONTEXT_ONLY |
+| Financial Services | HIGH | 10 | 0 | 0 | 10 | 0 | 0 | 0 | SELECTED_BROAD_INDUSTRY_LINK_CONTEXT_ONLY |
+| Health Insurance | HIGH | 10 | 0 | 0 | 10 | 0 | 0 | 0 | SELECTED_BROAD_INDUSTRY_LINK_CONTEXT_ONLY |
+| Motoring Services | LOW | 20 | 5 | 0 | 14 | 0 | 1 | 0 | HOLD_COMPOSITE_SECTOR_AGGREGATE |
+| Wholesaling and Purchasing Services | MEDIUM | 10 | 1 | 0 | 7 | 1 | 1 | 0 | SELECTED_BROAD_INDUSTRY_LINK_CONTEXT_ONLY |
+
+Agribusiness and wholesale share Truck Drivers as a national-S occupation.
+Financial Services and Health Insurance use the same selected broad-industry
+occupation list; NS does not establish absence of local CME recruitment problems.
+Motoring is a composite proxy, and its aggregate interpretation remains on hold.
+Different list sizes and mappings prevent treating these counts as comparable
+CME shortage rates.
+
+Source: [Q1 sector-state comparison](../outputs/analysis/phase6_06_q1_sector_state_comparison.csv).
+
+### Q1 state economic context
+
+These are retained NME all-sector CME figures for each jurisdiction, shown once
+rather than summed across repeated sector rows. They provide economic context;
+they do not identify the number of employers using a particular occupation.
+Sector-state CME organisation counts remain unavailable. Reported Top 100
+sector-state turnover is a separate coverage-limited measure; missing entries
+must not be described as zero.
+
+| State | Jurisdiction | All-sector CME organisations | All-sector CME direct employment |
+| --- | --- | --- | --- |
+| ACT | Australian Capital Territory | 20 | 221 |
+| NSW | New South Wales | 741 | 28700 |
+| NT | Northern Territory | 31 | 3800 |
+| QLD | Queensland | 206 | 15600 |
+| SA | South Australia | 105 | 6000 |
+| TAS | Tasmania | 30 | 1100 |
+| VIC | Victoria | 572 | 27300 |
+| WA | Western Australia | 105 | 12200 |
+
+Source: [Q1 sector-state comparison](../outputs/analysis/phase6_06_q1_sector_state_comparison.csv).
+The retained Q1 findings identify the NME economic reference period as FY2024-25.
+
+### Q1 Truck Driver state advertisement comparison
+
+Levels are whole-economy online-advertisement three-month moving averages,
+not CME vacancies. Decimal levels arise from averaging.
+The comparison is August 2025 to August 2026, and is not seasonally adjusted.
+States are presented alphabetically rather than as a shortage-severity ranking.
+Read absolute levels and changes alongside percentages, especially for small baselines.
+
+| State | Aug 2025 level | Aug 2026 level | Absolute change | YoY change |
+| --- | --- | --- | --- | --- |
+| ACT | 30.33 | 41.00 | 10.67 | +35.16% |
+| NSW | 622.33 | 712.67 | 90.33 | +14.52% |
+| NT | 50.67 | 44.33 | -6.33 | -12.50% |
+| QLD | 886.00 | 931.33 | 45.33 | +5.12% |
+| SA | 214.00 | 223.33 | 9.33 | +4.36% |
+| TAS | 47.67 | 44.33 | -3.33 | -6.99% |
+| VIC | 380.33 | 382.33 | 2.00 | +0.53% |
+| WA | 455.67 | 554.33 | 98.67 | +21.65% |
+
+National shortage interpretation is separate from these state advertisement
+changes. Rising advertisements do not measure CME employer exposure or prove
+a training or retention cause.
+
+Source: [Occupation-state IVI evidence](../outputs/analysis/phase6_03_occupation_state_ivi_yoy.csv).
+
+### Q2 and Q3 occupation detail and time horizons
+
+The following tables identify all 18 occupations in the five proposed action
+groups. Codes in the first column use ANZSCO v1.3; the mapped national-rating
+column retains the ANZSCO 2022 codes and ratings from the source.
+Do not interpret a mixed mapping as one confirmed national shortage.
+
+IVI YoY compares August 2025 and August 2026 national three-month advertisement
+moving averages. Employment projections compare May 2025 and May 2035.
+They have different measures and horizons and must not be combined into a
+shortage score. Both describe the national occupation rather than CME demand.
+
+Drivers are retained evidence labels. An Uncertain label does not establish a
+training or retention cause. Training and retention assessments remain
+conditional on employer role confirmation, cause investigation and feasibility.
+The action sequence is analyst judgement rather than an official severity or
+return-on-investment ranking.
+
+### Q3-A01 occupation evidence
+
+Action sequence: `FIRST_SHARED_DIAGNOSTIC`.
+
+| Code (v1.3) | Occupation | Mapped official national ratings | Interpretation | Retained driver | National IVI YoY | National employment projection |
+| --- | --- | --- | --- | --- | --- | --- |
+| 7331 | Truck Drivers | 7331:S | OFFICIAL_SHORTAGE_S | Uncertain | +9.18% | +4.04% |
+### Q3-A02 occupation evidence
+
+Action sequence: `PARALLEL_DEMAND_MONITORING`.
+
+| Code (v1.3) | Occupation | Mapped official national ratings | Interpretation | Retained driver | National IVI YoY | National employment projection |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1322 | Finance Managers | 1322:NS | OFFICIAL_NO_SHORTAGE_NS | Not available | -1.34% | +21.85% |
+| 1499 | Other Hospitality, Retail and Service Managers | 1499:NS | OFFICIAL_NO_SHORTAGE_NS | Not available | +14.65% | +13.44% |
+| 2211 | Accountants | 2211:NS | OFFICIAL_NO_SHORTAGE_NS | Not available | -6.80% | +16.63% |
+| 2221 | Financial Brokers | 2221:NS | OFFICIAL_NO_SHORTAGE_NS | Not available | -16.65% | +12.65% |
+| 2223 | Financial Investment Advisers and Managers | 2223:NS | OFFICIAL_NO_SHORTAGE_NS | Not available | +8.41% | +12.73% |
+| 2247 | Management and Organisation Analysts | 2247:NS | OFFICIAL_NO_SHORTAGE_NS | Not available | -4.28% | +27.31% |
+| 2613 | Software and Applications Programmers | 2613:NS | OFFICIAL_NO_SHORTAGE_NS | Not available | -19.31% | +26.67% |
+| 5521 | Bank Workers | 5521:NS | OFFICIAL_NO_SHORTAGE_NS | Not available | +7.27% | +8.39% |
+| 5522 | Credit and Loans Officers | 5522:NS | OFFICIAL_NO_SHORTAGE_NS | Not available | -3.26% | +8.41% |
+| 5523 | Insurance, Money Market and Statistical Clerks | 5523:NS | OFFICIAL_NO_SHORTAGE_NS | Not available | -27.61% | +7.65% |
+### Q3-A03 occupation evidence
+
+Action sequence: `CONDITIONAL_TRAINING_ASSESSMENT`.
+
+| Code (v1.3) | Occupation | Mapped official national ratings | Interpretation | Retained driver | National IVI YoY | National employment projection |
+| --- | --- | --- | --- | --- | --- | --- |
+| 3212 | Motor Mechanics | 3212:S | OFFICIAL_SHORTAGE_S | Long training gap | -5.86% | +7.51% |
+| 3232 | Metal Fitters and Machinists | 3232:S | OFFICIAL_SHORTAGE_S | Long training gap | +3.06% | +7.22% |
+| 3421 | Airconditioning and Refrigeration Mechanics | 3421:S | OFFICIAL_SHORTAGE_S | Long training gap | -1.88% | +6.68% |
+### Q3-A04 occupation evidence
+
+Action sequence: `CONDITIONAL_RETENTION_ASSESSMENT`.
+
+| Code (v1.3) | Occupation | Mapped official national ratings | Interpretation | Retained driver | National IVI YoY | National employment projection |
+| --- | --- | --- | --- | --- | --- | --- |
+| 3911 | Hairdressers | 3911:S | OFFICIAL_SHORTAGE_S | Retention gap | +0.13% | +5.61% |
+| 4511 | Beauty Therapists | 4511:S | OFFICIAL_SHORTAGE_S | Retention gap | -4.86% | +10.56% |
+| 7211 | Agricultural, Forestry and Horticultural Plant Operators | 7211:R | REGIONAL_SHORTAGE_R | Retention gap | +54.70% | +3.96% |
+### Q3-A05 occupation evidence
+
+Action sequence: `CLASSIFICATION_PREREQUISITE`.
+
+| Code (v1.3) | Occupation | Mapped official national ratings | Interpretation | Retained driver | National IVI YoY | National employment projection |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2254 | Technical Sales Representatives | 2254:NS; 2341:S | MIXED_MAPPED_RATINGS_HOLD | Uncertain | +0.23% | +24.63% |
+
+Sources: [Q2 national occupation evidence](../outputs/analysis/phase6_15_q2_national_evidence_comparison.csv)
+and [Q3 proposed actions](../outputs/analysis/phase6_20_q3_recommendation_actions.csv).
+Partner types, decision gates and proposed measures are recorded in the
+existing action sections of this document. Costs, commitments and numeric
+outcome targets remain unestablished.
+
+### Other Q2 occupations retained in the analysis
+
+These 21 occupations remain in the full Q2 evidence table. Their absence from
+the five selected action groups does not mean that they were deleted or that
+CME recruitment risk has been ruled out.
+
+| Code (v1.3) | Occupation | National interpretation | Q2 review category |
+| --- | --- | --- | --- |
+| 1212 | Crop Farmers | OFFICIAL_NO_SHORTAGE_NS | SELECTED_OCCUPATION_MONITORING |
+| 1213 | Livestock Farmers | OFFICIAL_NO_SHORTAGE_NS | SELECTED_OCCUPATION_MONITORING |
+| 1214 | Mixed Crop and Livestock Farmers | OFFICIAL_NO_SHORTAGE_NS | SELECTED_OCCUPATION_MONITORING |
+| 1311 | Advertising, Public Relations and Sales Managers | OFFICIAL_NO_SHORTAGE_NS | SELECTED_OCCUPATION_MONITORING |
+| 1333 | Importers, Exporters and Wholesalers | OFFICIAL_NO_SHORTAGE_NS | SELECTED_OCCUPATION_MONITORING |
+| 1421 | Retail Managers | OFFICIAL_NO_SHORTAGE_NS | SELECTED_OCCUPATION_MONITORING |
+| 2722 | Ministers of Religion | OFFICIAL_NO_SHORTAGE_NS | SELECTED_OCCUPATION_MONITORING |
+| 3611 | Animal Attendants and Trainers | OFFICIAL_NO_SHORTAGE_NS | SELECTED_OCCUPATION_MONITORING |
+| 4518 | Other Personal Service Workers | OFFICIAL_NO_SHORTAGE_NS | SELECTED_OCCUPATION_MONITORING |
+| 4521 | Fitness Instructors | OFFICIAL_NO_SHORTAGE_NS | SELECTED_OCCUPATION_MONITORING |
+| 5512 | Bookkeepers | OFFICIAL_NO_SHORTAGE_NS | SELECTED_OCCUPATION_MONITORING |
+| 5911 | Purchasing and Supply Logistics Clerks | OFFICIAL_NO_SHORTAGE_NS | SELECTED_OCCUPATION_MONITORING |
+| 6113 | Sales Representatives | OFFICIAL_NO_SHORTAGE_NS | SELECTED_OCCUPATION_MONITORING |
+| 6211 | Sales Assistants (General) | NO_OFFICIAL_ROW | OFFICIAL_COVERAGE_REVIEW |
+| 7213 | Forklift Drivers | OFFICIAL_NO_SHORTAGE_NS | SELECTED_OCCUPATION_MONITORING |
+| 7411 | Storepersons | OFFICIAL_NO_SHORTAGE_NS | SELECTED_OCCUPATION_MONITORING |
+| 8115 | Laundry Workers | NO_OFFICIAL_ROW | OFFICIAL_COVERAGE_REVIEW |
+| 8412 | Crop Farm Workers | OFFICIAL_NO_SHORTAGE_NS | SELECTED_OCCUPATION_MONITORING |
+| 8414 | Garden and Nursery Labourers | NO_OFFICIAL_ROW | OFFICIAL_COVERAGE_REVIEW |
+| 8415 | Livestock Farm Workers | OFFICIAL_NO_SHORTAGE_NS | SELECTED_OCCUPATION_MONITORING |
+| 8419 | Other Farm, Forestry and Garden Workers | PARTIAL_OFFICIAL_COVERAGE | OFFICIAL_COVERAGE_REVIEW |
+
+Source: [Full Q2 occupation evidence](../outputs/analysis/phase6_15_q2_national_evidence_comparison.csv).
+
+### Source trace and citation use
+
+For report references, use the original source titles, periods and URLs retained
+in the evidence files and delivery documentation. The analytical CSV filenames
+identify the calculation trail; they do not replace original source attribution.
+
+- Q1 context retains NME master record IDs and its source-master path.
+- Occupation-state IVI retains source file, sheet, Excel row and URL.
+- National IVI retains its own source file, sheet, Excel row and URL.
+- Official national ratings retain mapped codes, source rows and source URL.
+- Driver and projection fields retain their stated provenance and interpretation limits.
+  Earlier selected source spot checks do not constitute a complete re-audit of
+  every original driver or projection.
+- WCM remains separate organisational context and is excluded from a workforce
+  pressure calculation.
+
+This addition checks selected calculations, table coverage and output integrity.
+The complete integrated narrative remains pending content review.
+<!-- PHASE6_33_EVIDENCE_END -->

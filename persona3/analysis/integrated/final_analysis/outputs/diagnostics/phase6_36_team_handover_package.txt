@@ -1,0 +1,28 @@
+PACKAGED TABLE: phase6_06_q1_sector_state_comparison.csv | rows=40 | unique keys=PASSED
+PACKAGED TABLE: phase6_03_occupation_state_ivi_yoy.csv | rows=312 | unique keys=PASSED
+PACKAGED TABLE: phase6_15_q2_national_evidence_comparison.csv | rows=39 | unique keys=PASSED
+PACKAGED TABLE: phase6_20_q3_recommendation_actions.csv | rows=5 | unique keys=PASSED
+PACKAGED TABLE: phase6_05_q1_detail_with_ivi_yoy.csv | rows=480 | unique keys=PASSED
+PACKAGED TABLE: Persona3_WCM_Organisation_Context.csv | rows=13 | unique keys=PASSED
+PACKAGED TABLE: Dim_Sector.csv | rows=5 | unique keys=PASSED
+PACKAGED TABLE: Dim_State.csv | rows=8 | unique keys=PASSED
+PACKAGED TABLE: Bridge_Sector_Occupation.csv | rows=60 | unique keys=PASSED
+PACKAGED TABLE: Bridge_Action_Occupation.csv | rows=18 | unique keys=PASSED
+
+OUTPUT: C:\macquarie univercity\2026 session2\BUSA3021\group project\BUSA3021-Group-Project-\persona3\analysis\integrated\final_analysis\handover\Persona3_Team_Handover.zip
+PACKAGED SOURCE FILES: 19
+DATA TABLES CHECKED: 10
+PRIMARY DOCUMENT LOCAL LINKS CHECKED: 26
+TOTAL ZIP ENTRIES: 21
+ENTRY DOCUMENT: START_HERE.md
+MANIFEST: PACKAGE_MANIFEST.json
+SOURCE FILES CHANGED: 0
+ZIP INVENTORY CHECK: PASSED
+ZIP CRC CHECK: PASSED
+ZIP BYTE COMPARISON: PASSED
+PRIMARY DOCUMENT LINK COVERAGE: PASSED
+ISSUES: 0
+TEAM HANDOVER PACKAGE PREPARATION: PASSED
+POWER BI EXECUTION: PENDING
+GIT COMMIT AND PUSH: NOT_RUN
+BOUNDARY: This is a focused team handover package. It checks packaged bytes, required table keys/counts and direct primary-document links. It is not the full raw-data/code audit archive and does not test Power BI execution.

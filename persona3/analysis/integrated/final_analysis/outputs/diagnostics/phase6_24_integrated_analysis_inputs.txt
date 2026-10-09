@@ -1,0 +1,450 @@
+ORIGINAL DELIVERY INPUTS
+  Persona3_Q1_Sector_State_Context.csv | rows=40 | columns=32 | key=CME_Sector + State
+  Persona3_Q1_Sector_Occupation_State_Detail.csv | rows=480 | columns=42 | key=CME_Sector + ANZSCO_v13_Unit_Group + State
+  Persona3_Q2_Occupation_Summary.csv | rows=39 | columns=42 | key=ANZSCO_v13_Unit_Group
+  Persona3_Q2_Occupation_State_Evidence.csv | rows=312 | columns=46 | key=ANZSCO_v13_Unit_Group + State
+  Persona3_Q3_Candidate_State_Evidence.csv | rows=88 | columns=57 | key=ANZSCO_v13_Unit_Group + State
+  Persona3_WCM_Organisation_Context.csv | rows=13 | columns=22 | key=Analysis_Record_ID
+
+ANALYSIS RESULT TABLES
+  phase6_03_occupation_state_ivi_yoy.csv | rows=312 | columns=50 | key=ANZSCO_v13_Unit_Group + State
+  phase6_05_q1_detail_with_ivi_yoy.csv | rows=480 | columns=46 | key=CME_Sector + ANZSCO_v13_Unit_Group + State
+  phase6_06_q1_sector_state_comparison.csv | rows=40 | columns=45 | key=CME_Sector + State
+  phase6_13_q2_occupation_review_actions.csv | rows=39 | columns=48 | key=ANZSCO_v13_Unit_Group
+  phase6_15_q2_national_evidence_comparison.csv | rows=39 | columns=52 | key=ANZSCO_v13_Unit_Group
+  phase6_20_q3_recommendation_actions.csv | rows=5 | columns=18 | key=Recommendation_ID
+
+INPUT/OUTPUT KEY COVERAGE
+  Q1 sector-state key coverage: PASSED | keys=40
+  Q1 occupation-state detail key coverage: PASSED | keys=480
+  Q2 occupation key coverage: PASSED | keys=39
+  Occupation-state IVI key coverage: PASSED | keys=312
+
+Q1 COMPARISON COLUMN DEFINITIONS
+CME_Sector | State | State_Name | Mapped_ANZSIC_Divisions | Mapping_Confidence | Sector_National_CME_Organisations | Sector_National_Turnover_AUD | Sector_National_Assets_AUD | Sector_National_Direct_Employment | State_All_CME_Organisations | State_All_CME_Turnover_AUD | State_All_CME_Direct_Employment | Top100_Sector_State_Turnover_AUD | Top100_Reporting_Status | Sector_State_CME_Organisation_Count | Sector_State_CME_Organisation_Count_Status | NME_Sector_Organisations_Record_ID | NME_Sector_Turnover_Record_ID | NME_Sector_Assets_Record_ID | NME_Sector_Employment_Record_ID | NME_State_Organisations_Record_ID | NME_State_Turnover_Record_ID | NME_State_Employment_Record_ID | NME_Top100_Sector_State_Turnover_Record_ID | National_Sector_Total_Use | State_CME_Total_Use | Top100_Turnover_Use | Sector_State_CME_Count_Use | NME_Interpretation | Q1_Workforce_Evidence_Use | Delivery_Source_File | NME_Source_Master | Selected_Linked_Occupation_Count | Linked_Occupations_National_S_Count | Linked_Occupations_National_R_Count | Linked_Occupations_National_NS_Count | Linked_Occupations_Mixed_Ratings_Hold_Count | Linked_Occupations_No_Official_Row_Count | Linked_Occupations_Partial_Coverage_Count | Linked_Occupations_IVI_YoY_Calculated_Count | Linked_Occupations_IVI_Zero_Baseline_Count | Linked_Occupations_No_IVI_Code_Count | Q1_Comparison_Use_Status | National_Rating_Count_Use | IVI_Availability_Count_Use
+
+WCM CONTEXT COLUMN DEFINITIONS
+Analysis_Record_ID | Record_Level | Organisation_Match_Key | Organisation_Name | Country | WCM_Economic_Activity | Metric | Value | Unit | Measure_Period | Ranking_Coverage | Population_Scope | Employee_Measure_Type | Employee_Reference_Date | Economic_Data_Source | Source_PDF_Page | Source_Master | Analysis_Source_Output | Relevant_Questions | Interpretation_Note | Delivery_Source_Master | Persona3_Context_Use
+WCM USE: Read as a separate context input in this profile. No workforce-pressure calculation or recommendation effect is inferred.
+
+ANSWER DRAFT CONTENTS
+
+FILE: phase6_10_q1_answer_draft.md
+# Q1 ù Evidence-based answer draft
+
+Status: DRAFT_PENDING_FINAL_REVIEW.
+Question: Which Australian CME sectors and states show workforce pressure?
+
+## Proposed answer
+
+Within the selected broad-industry occupation lists, agribusiness and wholesale
+share a confirmed national-shortage occupation: Truck Drivers.
+This makes their shared transport workforce a reasonable starting point for
+BCCM employer investigation. It does not establish actual CME vacancies
+or prove that these sectors have the greatest overall workforce pressure.
+
+The current evidence cannot establish a defensible combined sector-state
+CME workforce-pressure ranking. National sector scale, all-sector state scale,
+Top 100 turnover, occupation shortage ratings and online advertisements
+describe different populations and measures.
+
+## Truck Drivers: state advertisement context
+
+The 2025 official national rating is S.
+State advertisement comparisons are a separate measure for August 2025
+and August 2026, using three-month moving averages.
+These figures cover the wider labour market, not just CME employers.
+
+| State | August 2025 baseline | August 2026 latest | Absolute change | YoY change |
+|---|---:|---:|---:|---:|
+| NSW | 622.33 | 712.67 | +90.33 | +14.52% |
+| VIC | 380.33 | 382.33 | +2.00 | +0.53% |
+| QLD | 886.00 | 931.33 | +45.33 | +5.12% |
+| SA | 214.00 | 223.33 | +9.33 | +4.36% |
+| WA | 455.67 | 554.33 | +98.67 | +21.65% |
+| TAS | 47.67 | 44.33 | -3.33 | -6.99% |
+| NT | 50.67 | 44.33 | -6.33 | -12.50% |
+| ACT | 30.33 | 41.00 | +10.67 | +35.16% |
+
+Advertisements increased in 6 jurisdictions and decreased in
+2. The variation supports state-specific investigation.
+It does not identify the jurisdiction with the greatest shortage severity.
+Changes in advertisements do not establish changes in shortage status.
+
+## Other sector evidence and limitations
+
+- Agribusiness includes Plant Operators with national rating R: regional shortage.
+  Keep this distinct from national S.
+- Technical Sales Representatives has mixed mapped ratings and remains on hold.
+- Motoring's five national-S linked occupations come from a composite of two broad
+  industry lists. The combined count is not a measured Motoring CME shortage rate.
+- Financial Services and Health Insurance use the same selected financial-industry
+  occupation list. Its ten NS ratings do not rule out local CME recruitment problems.
+- The analysis covers five selected CME sectors and selected occupation lists,
+  not all CME sectors or every occupation employed in them.
+
+## Why advertisement levels must accompany percentages
+
+- Agricultural, Forestry and Horticultural Plant Operators in NT: 0.33 to 1.67; absolute change +1.33; year-on-year change +400.01%.
+- Hairdressers in NT: 3.33 to 6.67; absolute change +3.33; year-on-year change +100.00%.
+
+These large percentage changes arise from small baseline advertisement levels.
+They should not be used as headline evidence of the greatest workforce pressure.
+Fractional levels are expected because these are three-month moving averages.
+
+## Proposed BCCM follow-up, subject to Q2 and Q3 analysis
+
+Investigate Truck Driver demand with agribusiness and wholesale CME employers.
+Collect employer occupation demand, operating locations, vacancy duration,
+recruitment difficulties and turnover before selecting an intervention.
+Do not assume training, recruitment or retention is the cause from IVI change.
+Regional investigation for Plant Operators should preserve its R classification.
+
+## What the evidence does not establish
+
+- Actual affected CME organisation counts by sector, occupation and state.
+- CME-specific vacancy or shortage rates.
+- A continuous state shortage-severity ranking.
+- Intervention costs, feasibility or expected impact.
+- That a fall in advertisements means a shortage has been resolved.
+
+## Power BI presentation requirements
+
+Use the 40-row sector-state comparison for separately labelled CME scale context.
+Use occupation-state detail for advertisement levels and changes.
+Offer sector, occupation and state filters; keep national and state scopes visible.
+Show classification holds and missing evidence explicitly.
+Do not add repeated national totals across states or state totals across sectors.
+Do not sum repeated occupation-state advertisements across linked sectors.
+Show baseline and latest levels alongside percentage change.
+
+## Evidence trail
+
+- `phase6_06_q1_sector_state_comparison.csv`
+- `phase6_05_q1_detail_with_ivi_yoy.csv`
+- `phase6_09_ivi_change_level_review.csv`
+- Delivery Source Index and Data Dictionary in `../final_delivery/`
+- IVI calculations independently checked in Phase 6-04.
+- Sector-state descriptive counts independently checked in Phase 6-07.
+- Phase 6-09 checked source fidelity after correcting its pandas index lookup
+  to retain key columns with `set_index(keys, drop=False)`.
+
+Tables display rounded figures; calculation CSVs retain their stored precision.
+This draft does not complete Q2, Q3 or dashboard implementation.
+
+FILE: phase6_17_q2_answer_and_visual_plan.md
+# Q2 ù Occupation risk, drivers and response directions
+
+Status: DRAFT_FOR_Q3_SYNTHESIS_AND_FINAL_REVIEW.
+Question: Which occupations create cross-sector workforce risk, and what drives it?
+
+## Proposed answer
+
+Truck Drivers is the clearest current shared-shortage investigation candidate
+within the selected broad-industry links: it has official national S and links
+to agribusiness and wholesale. Its national advertisement moving average rose
++9.18% year on year, while projected national employment
+growth from May 2025 to May 2035 is
++4.04%.
+
+Its driver evidence is Uncertain. Recommend a joint employer diagnostic before
+committing to a training, recruitment or retention intervention.
+
+Ten other occupations share multiple selected-sector links but currently have
+official NS interpretation. Treat these as long-term demand-monitoring candidates,
+rather than claiming an existing shared shortage.
+
+The available driver labels suggest training and retention issues for some
+other occupations, but actual CME employment links and local causes must be
+confirmed before applying those responses to CME employers.
+
+## Current shared-shortage investigation candidate
+
+| Code | Occupation | Official interpretation | Linked sectors | Driver evidence | National IVI YoY | Employment projection 2025û2035 |
+|---|---|---|---:|---|---:|---:|
+| 7331 | Truck Drivers | OFFICIAL_SHORTAGE_S | 2 | Uncertain | +9.18% | +4.04% |
+
+The sector link is broad-industry evidence, not verified CME employment.
+Advertisement activity supports investigation but does not explain the cause.
+A modest employment-growth projection does not negate the current S rating.
+
+## Shared occupations for long-term demand monitoring
+
+| Code | Occupation | Official interpretation | Linked sectors | Driver evidence | National IVI YoY | Employment projection 2025û2035 |
+|---|---|---|---:|---|---:|---:|
+| 1322 | Finance Managers | OFFICIAL_NO_SHORTAGE_NS | 3 | Not applicable | -1.34% | +21.85% |
+| 1499 | Other Hospitality, Retail and Service Managers | OFFICIAL_NO_SHORTAGE_NS | 3 | Not applicable | +14.65% | +13.44% |
+| 2211 | Accountants | OFFICIAL_NO_SHORTAGE_NS | 3 | Not applicable | -6.80% | +16.63% |
+| 2221 | Financial Brokers | OFFICIAL_NO_SHORTAGE_NS | 3 | Not applicable | -16.65% | +12.65% |
+| 2223 | Financial Investment Advisers and Managers | OFFICIAL_NO_SHORTAGE_NS | 3 | Not applicable | +8.41% | +12.73% |
+| 2247 | Management and Organisation Analysts | OFFICIAL_NO_SHORTAGE_NS | 3 | Not applicable | -4.28% | +27.31% |
+| 2613 | Software and Applications Programmers | OFFICIAL_NO_SHORTAGE_NS | 3 | Not applicable | -19.31% | +26.67% |
+| 5521 | Bank Workers | OFFICIAL_NO_SHORTAGE_NS | 3 | Not applicable | +7.27% | +8.39% |
+| 5522 | Credit and Loans Officers | OFFICIAL_NO_SHORTAGE_NS | 3 | Not applicable | -3.26% | +8.41% |
+| 5523 | Insurance, Money Market and Statistical Clerks | OFFICIAL_NO_SHORTAGE_NS | 3 | Not applicable | -27.61% | +7.65% |
+
+Of these ten occupations, national advertisements increased for 3
+and decreased for 7. Their retained employment projections are positive.
+
+Short-term advertisement movement and long-term employment projections describe
+different measures and horizons. They are not contradictory shortage ratings.
+Use them to plan monitoring and employer discussions, not to create a combined
+severity score or automatically fund a training programme.
+
+The shared links include Motoring, whose composite broad-industry mapping is weak.
+Linked-sector counts must not be presented as confirmed CME employer coverage.
+
+## Driver-informed hypotheses to investigate
+
+| Code | Occupation | Official interpretation | Linked sectors | Driver evidence | National IVI YoY | Employment projection 2025û2035 |
+|---|---|---|---:|---|---:|---:|
+| 3212 | Motor Mechanics | OFFICIAL_SHORTAGE_S | 1 | Long training gap | -5.86% | +7.51% |
+| 3232 | Metal Fitters and Machinists | OFFICIAL_SHORTAGE_S | 1 | Long training gap | +3.06% | +7.22% |
+| 3421 | Airconditioning and Refrigeration Mechanics | OFFICIAL_SHORTAGE_S | 1 | Long training gap | -1.88% | +6.68% |
+| 3911 | Hairdressers | OFFICIAL_SHORTAGE_S | 1 | Retention gap | +0.13% | +5.61% |
+| 4511 | Beauty Therapists | OFFICIAL_SHORTAGE_S | 1 | Retention gap | -4.86% | +10.56% |
+| 7211 | Agricultural, Forestry and Horticultural Plant Operators | REGIONAL_SHORTAGE_R | 1 | Retention gap | +54.70% | +3.96% |
+
+- Long training gap: assess qualification lead times, training capacity,
+  apprenticeship pathways and confirmed employer demand.
+- Retention gap: investigate turnover, working conditions and reasons for leaving
+  before designing retention measures.
+- Plant Operators retains regional R: investigate relevant regional employers,
+  rather than treating the occupation as national S.
+- The five national-S occupations in this section are linked to Motoring through
+  broad industry lists. Confirm relevance to CME operations before recommending
+  a Motoring-wide programme.
+
+Driver labels come from retained national evidence. They are not independently
+measured causes inside the selected CME organisations.
+
+## Classification and missing-evidence safeguards
+
+- Technical Sales Representatives has mixed mapped ratings and stays on hold.
+- Three occupations have NO_OFFICIAL_ROW and one has PARTIAL_OFFICIAL_COVERAGE.
+  Missing official coverage must not be treated as NS.
+- Other Personal Service Workers has no official IVI row in the retained workbook.
+- Split mappings and the 1311 title difference remain visible in the evidence tables.
+- AVAILABLE driver status includes Uncertain labels; availability is not a causal diagnosis.
+- Blank/NOT APPLICABLE driver evidence does not establish that no recruitment problem exists.
+
+## Coverage of all 39 occupations
+
+| Analyst review category | Occupations |
+|---|---:|
+| CLASSIFICATION_HOLD | 1 |
+| OFFICIAL_COVERAGE_REVIEW | 4 |
+| REGIONAL_EMPLOYER_INVESTIGATION | 1 |
+| SELECTED_OCCUPATION_MONITORING | 17 |
+| SHARED_OCCUPATION_DEMAND_MONITORING | 10 |
+| SHARED_SHORTAGE_INVESTIGATION | 1 |
+| SHORTAGE_WITH_CME_LINK_CONFIRMATION | 5 |
+
+These are analyst review categories, not official severity rankings.
+The full 39-row comparison remains available; the displayed subsets do not remove
+other occupations from the analysis.
+
+## Recommendation directions for Q3
+
+1. Prioritise a shared Truck Driver employer diagnostic across agribusiness
+   and wholesale before selecting an intervention.
+2. Monitor shared NS occupations using recruitment experience, employment
+   projections and advertisement levels, with occupation-specific interpretation.
+3. Assess training and retention hypotheses where relevant CME employment
+   is confirmed. Do not infer programme effectiveness from a driver label.
+4. Keep classification holds and incomplete official coverage separate from
+   actionable shortage evidence.
+
+These directions are provisional inputs to Q3, not an approved programme or budget.
+
+## Proposed Power BI Q2 page
+
+- Occupation comparison table with official interpretation, linked-sector context,
+  driver evidence, national advertisement levels/change and employment projection.
+- Filters for occupation, official interpretation and analyst review category.
+- Separate current-advertisement and long-term-projection visuals with dates and units.
+- Driver panel distinguishing training hypothesis, retention hypothesis,
+  unresolved cause and no applicable evidence.
+- State drill-through using the existing occupation-state evidence.
+- Visible classification, sector-link and missing-data notes.
+
+Do not imply that linked-sector count measures actual employer exposure.
+Do not rank severity using a combination of advertisement growth and projections.
+
+## Evidence and validation trail
+
+- `phase6_13_q2_occupation_review_actions.csv`
+- `phase6_15_q2_national_evidence_comparison.csv`
+- Phase 6-14: source fidelity and decision-rule consistency checks passed.
+- Phase 6-16: national calculation and state-level reconciliation checks passed.
+- Delivery Source Index and Data Dictionary retain original provenance and definitions.
+
+Displayed values are rounded; stored calculation values retain precision.
+This draft's full interpretation and final recommendations remain subject to review.
+
+FILE: phase6_22_q3_answer_and_visual_plan.md
+# Persona 3 ù Q3 answer draft and visual plan
+
+Status: ANSWER_DRAFT_PENDING_FINAL_SYNTHESIS.
+Power BI implementation: PENDING.
+No new external search was undertaken in this step.
+
+## Question
+
+Which priority partnerships should BCCM pursue?
+
+## Draft answer
+
+BCCM should first convene agribusiness and wholesale CME employers to investigate shared Truck Driver recruitment needs. Truck Drivers is the sole selected shared national-shortage investigation candidate. Its retained driver is Uncertain, so employers should confirm actual role use, recruitment difficulties and causes before choosing a training, recruitment or retention intervention.
+
+In parallel, BCCM should monitor the ten shared NS occupations with relevant employer workforce and recruitment teams. Their shared sector links and positive employment projections support workforce planning, but do not establish a current shortage.
+
+Training-provider partnerships should be assessed for the three long-training-gap occupations only where actual CME demand is confirmed. Employer-led retention partnerships should be assessed for the three retention-gap occupations after local employment and turnover causes are confirmed. Plant Operators requires a separate regional investigation. Technical Sales Representatives remains on classification hold before any occupation-wide shortage recommendation.
+
+These are proposed action directions within the selected evidence scope. They are not an official severity ranking or a demonstrated ranking of programme costs, benefits or effectiveness.
+
+## Recommendation details
+
+### Q3-A01 ù First shared diagnostic: Truck Drivers
+
+- **Analyst action category:** FIRST_SHARED_DIAGNOSTIC
+- **Occupation codes:** 7331
+- **Occupation count:** 1
+- **Linked sector context:** Agribusiness and Fisheries; Wholesaling and Purchasing Services
+- **Recommended action:** BCCM should convene agribusiness and wholesale CME employers for a joint Truck Driver demand and recruitment diagnostic.
+- **Rationale:** This is the sole confirmed national-S occupation shared across the selected sector lists; cause evidence remains Uncertain.
+- **Supporting evidence:** 7331: OFFICIAL_SHORTAGE_S; driver=Uncertain; IVI_YoY=9.18%; employment_growth_2025_2035=4.04%
+- **Proposed partner types:** BCCM; relevant CME employers; employer recruitment and operations representatives.
+- **Geographic approach:** Invite employers across jurisdictions; locate actual operations and recruitment needs before choosing pilot locations.
+- **Decision gate:** Confirm participating employers use the occupation and share a material recruitment problem; diagnose causes and agree feasibility before selecting an intervention.
+- **Proposed success measures:** Participating employers; confirmed vacancies; vacancy duration; hiring difficulty; turnover evidence; proportion of reported needs verified. Set targets after the baseline.
+- **Evidence boundary:** No actual affected-employer count, state severity ranking or intervention effect is established.
+- **Underlying evidence file:** phase6_15_q2_national_evidence_comparison.csv
+
+### Q3-A02 ù Parallel monitoring: ten shared NS occupations
+
+- **Analyst action category:** PARALLEL_DEMAND_MONITORING
+- **Occupation codes:** 1322; 1499; 2211; 2221; 2223; 2247; 2613; 5521; 5522; 5523
+- **Occupation count:** 10
+- **Linked sector context:** Financial Services; Health Insurance; Motoring Services
+- **Recommended action:** Maintain a shared occupation monitoring programme and periodic employer discussions for the ten shared NS occupations.
+- **Rationale:** Shared broad-sector links and positive employment projections support planning; they do not establish a current shortage.
+- **Supporting evidence:** 1322: OFFICIAL_NO_SHORTAGE_NS; driver=NOT_APPLICABLE; IVI_YoY=-1.34%; employment_growth_2025_2035=21.85% | 1499: OFFICIAL_NO_SHORTAGE_NS; driver=NOT_APPLICABLE; IVI_YoY=14.65%; employment_growth_2025_2035=13.44% | 2211: OFFICIAL_NO_SHORTAGE_NS; driver=NOT_APPLICABLE; IVI_YoY=-6.80%; employment_growth_2025_2035=16.63% | 2221: OFFICIAL_NO_SHORTAGE_NS; driver=NOT_APPLICABLE; IVI_YoY=-16.65%; employment_growth_2025_2035=12.65% | 2223: OFFICIAL_NO_SHORTAGE_NS; driver=NOT_APPLICABLE; IVI_YoY=8.41%; employment_growth_2025_2035=12.73% | 2247: OFFICIAL_NO_SHORTAGE_NS; driver=NOT_APPLICABLE; IVI_YoY=-4.28%; employment_growth_2025_2035=27.31% | 2613: OFFICIAL_NO_SHORTAGE_NS; driver=NOT_APPLICABLE; IVI_YoY=-19.31%; employment_growth_2025_2035=26.67% | 5521: OFFICIAL_NO_SHORTAGE_NS; driver=NOT_APPLICABLE; IVI_YoY=7.27%; employment_growth_2025_2035=8.39% | 5522: OFFICIAL_NO_SHORTAGE_NS; driver=NOT_APPLICABLE; IVI_YoY=-3.26%; employment_growth_2025_2035=8.41% | 5523: OFFICIAL_NO_SHORTAGE_NS; driver=NOT_APPLICABLE; IVI_YoY=-27.61%; employment_growth_2025_2035=7.65%
+- **Proposed partner types:** BCCM; relevant CME workforce planners and recruitment teams.
+- **Geographic approach:** Use employer operating locations and occupation-state evidence; do not allocate national sector totals to states.
+- **Decision gate:** Escalate to a targeted diagnostic when employers report persistent recruitment difficulties or other corroborating shortage evidence.
+- **Proposed success measures:** Employer-reported hiring difficulty; vacancy duration; advertisement levels and change; projection updates. Assess occupations separately.
+- **Evidence boundary:** Motoring links are composite proxies. No specific training intervention follows from an NS rating or positive projection.
+- **Underlying evidence file:** phase6_15_q2_national_evidence_comparison.csv
+
+### Q3-A03 ù Conditional training partnership assessment
+
+- **Analyst action category:** CONDITIONAL_TRAINING_ASSESSMENT
+- **Occupation codes:** 3212; 3232; 3421
+- **Occupation count:** 3
+- **Linked sector context:** Motoring Services
+- **Recommended action:** Assess training partnerships for the three long-training-gap occupations where relevant CME demand is confirmed.
+- **Rationale:** National S and Long training gap labels justify checking training pathways; broad Motoring links require employer confirmation.
+- **Supporting evidence:** 3212: OFFICIAL_SHORTAGE_S; driver=Long training gap; IVI_YoY=-5.86%; employment_growth_2025_2035=7.51% | 3232: OFFICIAL_SHORTAGE_S; driver=Long training gap; IVI_YoY=3.06%; employment_growth_2025_2035=7.22% | 3421: OFFICIAL_SHORTAGE_S; driver=Long training gap; IVI_YoY=-1.88%; employment_growth_2025_2035=6.68%
+- **Proposed partner types:** Relevant CME employers; vocational training providers; apprenticeship coordination bodies.
+- **Geographic approach:** Select locations using confirmed employer demand and training access, not advertisement growth alone.
+- **Decision gate:** Verify CME relevance, demand volume, qualification requirements, lead times, provider capacity and funding before approving a pilot.
+- **Proposed success measures:** If approved: enrolment, completion, placement into relevant roles and employer vacancy duration, compared with an agreed baseline.
+- **Evidence boundary:** Provider capacity, funding, partner participation and programme impact have not been established.
+- **Underlying evidence file:** phase6_15_q2_national_evidence_comparison.csv
+
+### Q3-A04 ù Conditional retention partnership assessment
+
+- **Analyst action category:** CONDITIONAL_RETENTION_ASSESSMENT
+- **Occupation codes:** 3911; 4511; 7211
+- **Occupation count:** 3
+- **Linked sector context:** Agribusiness and Fisheries; Motoring Services
+- **Recommended action:** Investigate retention barriers and assess employer-led retention pilots for the three retention-gap occupations.
+- **Rationale:** Retention labels provide a hypothesis; Plant Operators is regional R and the other two occupations have uncertain Motoring CME relevance.
+- **Supporting evidence:** 3911: OFFICIAL_SHORTAGE_S; driver=Retention gap; IVI_YoY=0.13%; employment_growth_2025_2035=5.61% | 4511: OFFICIAL_SHORTAGE_S; driver=Retention gap; IVI_YoY=-4.86%; employment_growth_2025_2035=10.56% | 7211: REGIONAL_SHORTAGE_R; driver=Retention gap; IVI_YoY=54.70%; employment_growth_2025_2035=3.96%
+- **Proposed partner types:** Relevant CME employers; workforce representatives; regional employer groups where appropriate.
+- **Geographic approach:** Identify relevant regional Plant Operator employers separately from the two Motoring-linked occupations.
+- **Decision gate:** Confirm actual CME employment and local turnover causes; agree an appropriate response and evaluation plan before launching a pilot.
+- **Proposed success measures:** If approved: voluntary turnover, tenure, reasons for leaving and retained staff, using comparable definitions and an agreed baseline.
+- **Evidence boundary:** Do not infer local CME turnover causes or expected improvement from national driver labels.
+- **Underlying evidence file:** phase6_15_q2_national_evidence_comparison.csv
+
+### Q3-A05 ù Classification prerequisite: Technical Sales Representatives
+
+- **Analyst action category:** CLASSIFICATION_PREREQUISITE
+- **Occupation codes:** 2254
+- **Occupation count:** 1
+- **Linked sector context:** Wholesaling and Purchasing Services
+- **Recommended action:** Resolve Technical Sales split classification before making an occupation-wide shortage recommendation.
+- **Rationale:** Mapped ratings are mixed: 2254 NS and 2341 S.
+- **Supporting evidence:** 2254: MIXED_MAPPED_RATINGS_HOLD; driver=Uncertain; IVI_YoY=0.23%; employment_growth_2025_2035=24.63%
+- **Proposed partner types:** Project analysts; relevant employer role specialists; official classification documentation.
+- **Geographic approach:** Clarify role and code scope before any geographical prioritisation.
+- **Decision gate:** Document which roles correspond to each mapped code; retain the hold if the shortage evidence cannot be attributed to the relevant roles.
+- **Proposed success measures:** Documented role-code correspondence and traceable rating attribution; record unresolved roles explicitly.
+- **Evidence boundary:** Classification review is a prerequisite, not a workforce intervention or demonstrated shortage.
+- **Underlying evidence file:** phase6_15_q2_national_evidence_comparison.csv
+
+## Geographic and organisational limits
+
+Choose investigation and pilot locations using confirmed employer operations, role use and recruitment needs. The available evidence does not establish a state severity ranking or actual affected CME organisation counts.
+
+National candidate-sector organisation totals are contextual. They must not be displayed as affected employers, participating partners or state-level employer reach. Top100 reporting gaps must remain distinguishable from observed zero values.
+
+## Proposed delivery sequence
+
+1. Identify relevant CME employers and confirm actual occupation use.
+2. Establish recruitment or turnover baselines and investigate causes.
+3. Where relevant, assess provider capacity, qualification pathways, lead times, funding and employer participation.
+4. Agree a feasible response, evaluation approach and baseline-based targets.
+5. Launch a pilot only after the decision gate is met; review observed outcomes.
+
+Shared NS monitoring can run in parallel. Classification resolution is a prerequisite for the affected Technical Sales roles.
+
+## Power BI visual plan
+
+### Visual 1 ù Recommendation action table
+
+- Grain: one row per Recommendation_ID; five rows.
+- Display: action category, recommended action, occupation count, proposed partner types and decision gate.
+- Use explicit display order A01ûA05 for reading convenience.
+- Label: 'Proposed BCCM actions ù analyst judgement'. Display order is not a severity score.
+
+### Visual 2 ù Selected action detail panel
+
+- Selecting an action shows rationale, supporting evidence, geographic approach, proposed measures and evidence boundary.
+- Keep 'cost/feasibility not established' and 'partner participation not confirmed' visible.
+
+### Visual 3 ù Occupation evidence detail
+
+- If occupation-level filtering is required, create and validate a Recommendation_ID ╫ occupation-code bridge in a later modelling step.
+- Expected bridge scope: 18 distinct actionûoccupation pairs.
+- Join through unique occupation codes; do not join a semicolon-separated code field directly to occupation evidence.
+- Show shortage interpretation, driver interpretation, national IVI change and employment projection with their separate reference periods.
+- Keep Regional R, classification HOLD and unavailable coverage distinct from NS.
+
+### Visual safeguards
+
+- Do not use action counts as numbers of employers or people affected.
+- Do not present proposed measures as achieved outcomes.
+- Do not manufacture numeric targets or priority scores.
+- Do not infer state severity from national sector totals.
+- If sector filtering is introduced, define and validate sector relationships separately; linked-sector context is a multi-value field.
+- Test filter behaviour and totals before claiming that the Power BI model or visuals are complete.
+
+## Source and review boundary
+
+- Recommendation source: `phase6_20_q3_recommendation_actions.csv`.
+- Prior structured validation: Phase 6-21.
+- This step assembles a narrative draft and visual specification. Write/read checks establish file integrity, not independent approval of narrative reasoning or partnership feasibility.
+- Final Q1ûQ2ûQ3 reconciliation, narrative claim review, Power BI implementation and checkpoint commit remain pending.
+
+INTEGRATED INPUT PROFILE SUMMARY
+ORIGINAL DELIVERY CSV FILES READ: 6
+ANALYSIS RESULT CSV FILES READ: 6
+ANSWER DRAFTS READ: 3
+INPUT/OUTPUT KEY COVERAGE CHECKS: 4
+INPUT FILES CHANGED: 0
+ISSUES: 0
+INTEGRATED ANALYSIS INPUT PROFILE: PASSED
+BOUNDARY: This checks file structure and selected key coverage, and displays current answer drafts. It does not yet validate every retained value, calculation, narrative claim or recommendation.

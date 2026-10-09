@@ -1,0 +1,19 @@
+  Dim_Sector.csv: PASSED | rows=5
+  Dim_State.csv: PASSED | rows=8
+  Bridge_Sector_Occupation.csv: PASSED | rows=60
+  Bridge_Action_Occupation.csv: PASSED | rows=18
+
+OUTPUT FOLDER: C:\macquarie univercity\2026 session2\BUSA3021\group project\BUSA3021-Group-Project-\persona3\analysis\integrated\final_analysis\handover\powerbi_data
+FILES CREATED OR REFRESHED: 4
+SECTOR DIMENSION ROWS: 5
+STATE DIMENSION ROWS: 8
+SECTOR-OCCUPATION BRIDGE ROWS: 60
+ACTION-OCCUPATION BRIDGE ROWS: 18
+UNKNOWN OCCUPATION REFERENCES: 0
+DUPLICATE OUTPUT KEYS: 0
+BRIDGE SOURCE COVERAGE: PASSED
+INPUT FILES CHANGED: 0
+WRITE/READ CHECKS: PASSED
+ISSUES: 0
+POWER BI DIMENSION AND BRIDGE PREPARATION: PASSED
+BOUNDARY: Bridge rows preserve selected analytical links, not confirmed CME employment or employer exposure. Power BI relationships and filter propagation have not yet been implemented or tested.

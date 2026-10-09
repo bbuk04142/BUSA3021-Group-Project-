@@ -1,0 +1,33 @@
+SOURCE FIELD PRESERVATION
+  Q1 detail source preservation: PASSED | rows=480 | fields=42 | cells=20160 | differences=0
+  Q1 context source preservation: PASSED | rows=40 | fields=32 | cells=1280 | differences=0
+  State IVI source preservation: PASSED | rows=312 | fields=46 | cells=14352 | differences=0
+  Q2 review source preservation: PASSED | rows=39 | fields=42 | cells=1638 | differences=0
+  Q2 national source preservation: PASSED | rows=39 | fields=42 | cells=1638 | differences=0
+  Q2 review-to-national preservation: PASSED | rows=39 | fields=48 | cells=1872 | differences=0
+
+Q3/Q2 SHARED OCCUPATION EVIDENCE
+  Q3/Q2 common evidence: PASSED | cells=352 | differences=0
+
+RECOMMENDATION OCCUPATION COVERAGE
+  Q3-A01: PASSED | occupations=1
+  Q3-A02: PASSED | occupations=10
+  Q3-A03: PASSED | occupations=3
+  Q3-A04: PASSED | occupations=3
+  Q3-A05: PASSED | occupations=1
+
+OCCUPATIONS OUTSIDE THE FIVE ACTION GROUPS: 21
+RETAINED Q2 REVIEW CATEGORIES: {'SELECTED_OCCUPATION_MONITORING': 17, 'OFFICIAL_COVERAGE_REVIEW': 4}
+These occupations remain in the 39-row Q2 evidence table. They are not removed merely because the Q3 action table is selective.
+
+SUMMARY
+SOURCE PRESERVATION LINKS CHECKED: 6
+Q3/Q2 SHARED EVIDENCE CELLS CHECKED: 352
+TOTAL FIELD COMPARISONS: 41292
+FIELD DIFFERENCES: 0
+RECOMMENDATION GROUPS CHECKED: 5
+RECOMMENDATION OCCUPATIONS: 18
+INPUT FILES CHANGED: 0
+ISSUES: 0
+INTEGRATED SOURCE PRESERVATION: PASSED
+BOUNDARY: Checks retained source values, selected shared evidence and action-group coverage. It does not recalculate added measures, validate external source accuracy or approve every narrative claim. WCM remains separate context and is not assessed by these preservation links.
