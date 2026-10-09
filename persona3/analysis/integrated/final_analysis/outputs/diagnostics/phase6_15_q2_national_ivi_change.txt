@@ -1,0 +1,27 @@
+﻿OUTPUT: C:\macquarie univercity\2026 session2\BUSA3021\group project\BUSA3021-Group-Project-\persona3\analysis\integrated\final_analysis\outputs\analysis\phase6_15_q2_national_evidence_comparison.csv
+ROWS: 39
+UNIQUE OCCUPATIONS: 39
+ORIGINAL COLUMNS RETAINED: 48
+ADDED COLUMNS: 4
+TOTAL COLUMNS: 52
+NATIONAL IVI CALCULATION STATUS: {'CALCULATED': 38, 'NO_IVI_CODE': 1}
+CALCULATION IDENTITIES CHECKED: 38
+
+SHARED SHORTAGE AND SHARED MONITORING OCCUPATIONS
+  7331 | Truck Drivers | national_IVI_YoY=+9.18% | employment_projection_2025_2035=+4.04% | review=SHARED_SHORTAGE_INVESTIGATION
+  2247 | Management and Organisation Analysts | national_IVI_YoY=-4.28% | employment_projection_2025_2035=+27.31% | review=SHARED_OCCUPATION_DEMAND_MONITORING
+  2613 | Software and Applications Programmers | national_IVI_YoY=-19.31% | employment_projection_2025_2035=+26.67% | review=SHARED_OCCUPATION_DEMAND_MONITORING
+  1322 | Finance Managers | national_IVI_YoY=-1.34% | employment_projection_2025_2035=+21.85% | review=SHARED_OCCUPATION_DEMAND_MONITORING
+  2211 | Accountants | national_IVI_YoY=-6.80% | employment_projection_2025_2035=+16.63% | review=SHARED_OCCUPATION_DEMAND_MONITORING
+  1499 | Other Hospitality, Retail and Service Managers | national_IVI_YoY=+14.65% | employment_projection_2025_2035=+13.44% | review=SHARED_OCCUPATION_DEMAND_MONITORING
+  2223 | Financial Investment Advisers and Managers | national_IVI_YoY=+8.41% | employment_projection_2025_2035=+12.73% | review=SHARED_OCCUPATION_DEMAND_MONITORING
+  2221 | Financial Brokers | national_IVI_YoY=-16.65% | employment_projection_2025_2035=+12.65% | review=SHARED_OCCUPATION_DEMAND_MONITORING
+  5522 | Credit and Loans Officers | national_IVI_YoY=-3.26% | employment_projection_2025_2035=+8.41% | review=SHARED_OCCUPATION_DEMAND_MONITORING
+  5521 | Bank Workers | national_IVI_YoY=+7.27% | employment_projection_2025_2035=+8.39% | review=SHARED_OCCUPATION_DEMAND_MONITORING
+  5523 | Insurance, Money Market and Statistical Clerks | national_IVI_YoY=-27.61% | employment_projection_2025_2035=+7.65% | review=SHARED_OCCUPATION_DEMAND_MONITORING
+
+SOURCE FILES CHANGED: 0
+ORIGINAL FIELD AND WRITE/READ CHECKS: PASSED
+ISSUES: 0
+BOUNDARY: Advertisement change and employment projections are separate evidence.
+RECOMMENDATION STATUS: PROVISIONAL_FOR_Q3_SYNTHESIS
