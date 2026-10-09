@@ -1,0 +1,17 @@
+﻿OUTPUT: C:\macquarie univercity\2026 session2\BUSA3021\group project\BUSA3021-Group-Project-\persona3\analysis\integrated\phase6\outputs\analysis\phase6_03_occupation_state_ivi_yoy.csv
+SPECIFICATION: C:\macquarie univercity\2026 session2\BUSA3021\group project\BUSA3021-Group-Project-\persona3\analysis\integrated\phase6\logs\phase6_03_ivi_calculation_specification.md
+ROWS: 312
+UNIQUE OCCUPATION-STATE KEYS: 312
+ORIGINAL COLUMNS RETAINED: 46
+ADDED COLUMNS: 4
+CALCULATION STATUS: {'CALCULATED': 297, 'NO_IVI_CODE': 8, 'ZERO_BASELINE_NO_PERCENT_CHANGE': 7}
+SOURCE SHA256: 5c288a8a3357c4d2dfd855dda3ad672d71786833b0a212a27fd419209b2bd2c6
+
+TRUCK DRIVER EXAMPLES
+  NSW | baseline=622.33333 | latest=712.66667 | YoY=14.52%
+  QLD | baseline=886.00000 | latest=931.33333 | YoY=5.12%
+  WA | baseline=455.66667 | latest=554.33333 | YoY=21.65%
+
+SOURCE FILES CHANGED: 0
+CALCULATION AND WRITE/READ CHECKS: PASSED
+BOUNDARY: Descriptive IVI change, not a CME workforce-pressure ranking.

@@ -1,0 +1,87 @@
+﻿Q1 COMPARISON INPUTS
+CONTEXT ROWS: 40
+DETAIL ROWS: 480
+
+SECTOR: Agribusiness and Fisheries
+STATES: 8
+LINKED OCCUPATIONS: 10
+MAPPING CONFIDENCE: ['MEDIUM']
+NATIONAL INTERPRETATION COUNTS, UNIQUE LINKED OCCUPATIONS: {'OFFICIAL_NO_SHORTAGE_NS': 6, 'REGIONAL_SHORTAGE_R': 1, 'OFFICIAL_SHORTAGE_S': 1, 'NO_OFFICIAL_ROW': 1, 'PARTIAL_OFFICIAL_COVERAGE': 1}
+TOP100 REPORTING, SECTOR-STATE ROWS: {'OBSERVED_TOP100_ONLY': 5, 'NOT_REPORTED': 3}
+IVI AVAILABILITY, OCCUPATION-STATE ROWS: {'MATCHED': 80}
+JSA_Source_Division:
+  Agriculture, Forestry and Fishing
+Sector_Share_Use:
+  BROAD_DIVISION_PROXY_ONLY: not a CME shortage share
+
+SECTOR: Financial Services
+STATES: 8
+LINKED OCCUPATIONS: 10
+MAPPING CONFIDENCE: ['HIGH']
+NATIONAL INTERPRETATION COUNTS, UNIQUE LINKED OCCUPATIONS: {'OFFICIAL_NO_SHORTAGE_NS': 10}
+TOP100 REPORTING, SECTOR-STATE ROWS: {'OBSERVED_TOP100_ONLY': 6, 'NOT_REPORTED': 2}
+IVI AVAILABILITY, OCCUPATION-STATE ROWS: {'MATCHED': 80}
+JSA_Source_Division:
+  Financial and Insurance Services
+Sector_Share_Use:
+  BROAD_DIVISION_PROXY_ONLY: not a CME shortage share
+
+SECTOR: Health Insurance
+STATES: 8
+LINKED OCCUPATIONS: 10
+MAPPING CONFIDENCE: ['HIGH']
+NATIONAL INTERPRETATION COUNTS, UNIQUE LINKED OCCUPATIONS: {'OFFICIAL_NO_SHORTAGE_NS': 10}
+TOP100 REPORTING, SECTOR-STATE ROWS: {'OBSERVED_TOP100_ONLY': 6, 'NOT_REPORTED': 2}
+IVI AVAILABILITY, OCCUPATION-STATE ROWS: {'MATCHED': 80}
+JSA_Source_Division:
+  Financial and Insurance Services
+Sector_Share_Use:
+  BROAD_DIVISION_PROXY_ONLY: not a CME shortage share
+
+SECTOR: Motoring Services
+STATES: 8
+LINKED OCCUPATIONS: 20
+MAPPING CONFIDENCE: ['LOW']
+NATIONAL INTERPRETATION COUNTS, UNIQUE LINKED OCCUPATIONS: {'OFFICIAL_NO_SHORTAGE_NS': 14, 'OFFICIAL_SHORTAGE_S': 5, 'NO_OFFICIAL_ROW': 1}
+TOP100 REPORTING, SECTOR-STATE ROWS: {'OBSERVED_TOP100_ONLY': 6, 'NOT_REPORTED': 2}
+IVI AVAILABILITY, OCCUPATION-STATE ROWS: {'MATCHED': 152, 'NO_IVI_CODE': 8}
+JSA_Source_Division:
+  Financial and Insurance Services
+  Other Services
+Sector_Share_Use:
+  HOLD: Motoring 5/20 combines two broad divisions
+
+SECTOR: Wholesaling and Purchasing Services
+STATES: 8
+LINKED OCCUPATIONS: 10
+MAPPING CONFIDENCE: ['MEDIUM']
+NATIONAL INTERPRETATION COUNTS, UNIQUE LINKED OCCUPATIONS: {'OFFICIAL_NO_SHORTAGE_NS': 7, 'MIXED_MAPPED_RATINGS_HOLD': 1, 'NO_OFFICIAL_ROW': 1, 'OFFICIAL_SHORTAGE_S': 1}
+TOP100 REPORTING, SECTOR-STATE ROWS: {'OBSERVED_TOP100_ONLY': 5, 'NOT_REPORTED': 3}
+IVI AVAILABILITY, OCCUPATION-STATE ROWS: {'MATCHED': 80}
+JSA_Source_Division:
+  Wholesale Trade
+Sector_Share_Use:
+  BROAD_DIVISION_PROXY_ONLY: not a CME shortage share
+
+RECORDED Q1 USE RULES
+  Use the separate occupation-state detail for shortage and IVI evidence. Broad-industry mapping does not measure CME workforce demand.
+  Use the separate occupation-state detail for shortage and IVI evidence. Broad-industry mapping does not measure CME workforce demand. Motoring 5/20 aggregate remains on hold.
+
+RECORDED STATE SHORTAGE INTERPRETATIONS
+  Team state Boolean retained. Official national rating status does not replace a state-specific S/R/M/NS rating. Apply classification and sector-link limitations before interpreting the state Boolean.
+
+SECTOR-STATE CME ORGANISATION COUNTS
+POPULATED: 0 / 40
+
+AGGREGATION CHECK
+DETAIL ROWS WITH SECTOR LINKS: 480
+UNIQUE OCCUPATION-STATE PAIRS: 312
+IVI must not be summed across repeated sector links.
+National OSL interpretation must not be counted as independent state ratings.
+Linked-occupation counts describe the selected broad-industry lists, not CME employment.
+No combined pressure score or sector ranking has been calculated.
+
+INPUT FILES CHANGED: 0
+ISSUES: 0
+Q1 COMPARISON PROFILE: PASSED
+NEXT: Define permitted Q1 calculations using the recorded evidence boundaries.

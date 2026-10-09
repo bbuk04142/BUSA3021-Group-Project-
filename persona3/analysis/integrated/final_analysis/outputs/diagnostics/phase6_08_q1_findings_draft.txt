@@ -1,0 +1,17 @@
+﻿2254 | Technical Sales Representatives | MIXED_MAPPED_RATINGS_HOLD | calculable_states=8 | increasing=3 | decreasing=5 | unchanged=0 | YoY_range=-50.00% to 33.33%
+3212 | Motor Mechanics | OFFICIAL_SHORTAGE_S | calculable_states=8 | increasing=2 | decreasing=6 | unchanged=0 | YoY_range=-12.59% to 13.27%
+3232 | Metal Fitters and Machinists | OFFICIAL_SHORTAGE_S | calculable_states=8 | increasing=3 | decreasing=5 | unchanged=0 | YoY_range=-47.73% to 13.15%
+3421 | Airconditioning and Refrigeration Mechanics | OFFICIAL_SHORTAGE_S | calculable_states=8 | increasing=3 | decreasing=5 | unchanged=0 | YoY_range=-23.68% to 54.55%
+3911 | Hairdressers | OFFICIAL_SHORTAGE_S | calculable_states=8 | increasing=4 | decreasing=3 | unchanged=1 | YoY_range=-9.54% to 100.00%
+4511 | Beauty Therapists | OFFICIAL_SHORTAGE_S | calculable_states=8 | increasing=3 | decreasing=5 | unchanged=0 | YoY_range=-42.05% to 29.63%
+7211 | Agricultural, Forestry and Horticultural Plant Operators | REGIONAL_SHORTAGE_R | calculable_states=8 | increasing=6 | decreasing=1 | unchanged=1 | YoY_range=-33.33% to 400.01%
+7331 | Truck Drivers | OFFICIAL_SHORTAGE_S | calculable_states=8 | increasing=6 | decreasing=2 | unchanged=0 | YoY_range=-12.50% to 35.16%
+
+OUTPUT: C:\macquarie univercity\2026 session2\BUSA3021\group project\BUSA3021-Group-Project-\persona3\analysis\integrated\final_analysis\outputs\analysis\phase6_08_q1_findings_and_visual_plan.md
+SECTORS SUMMARISED: 5
+S/R/MIXED OCCUPATIONS REVIEWED: 8
+OCCUPATION-STATE ROWS REVIEWED: 64
+INPUT FILES CHANGED: 0
+DOCUMENT WRITE/READ CHECK: PASSED
+STATUS: DRAFT_FOR_INTERPRETATION_REVIEW
+BOUNDARY: Final Q1 answer and dashboard implementation remain pending.
