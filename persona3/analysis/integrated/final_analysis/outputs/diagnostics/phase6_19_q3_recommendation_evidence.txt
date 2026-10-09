@@ -1,0 +1,36 @@
+﻿Q3 OCCUPATION-STATE ROWS: 88
+Q3 DISTINCT OCCUPATIONS: 11
+Q3/Q2 SHARED FIELDS COMPARED: 352
+TEAM CANDIDATE TIERS, STATE ROWS: {'C - monitor': 80, 'A - investigate shared initiative': 8}
+Q2 REVIEW TYPES FOR Q3, STATE ROWS: {'SHARED_OCCUPATION_DEMAND_MONITORING': 80, 'SHARED_SHORTAGE_INVESTIGATION': 8}
+TOP100 REPORTING COVERAGE, STATE ROWS: {'ALL_CANDIDATE_SECTORS_REPORTED_TOP100_ONLY': 64, 'NO_REPORTED_TOP100_CONTEXT': 22, 'PARTIAL_CANDIDATE_SECTOR_REPORTING_TOP100_ONLY': 2}
+
+Q3 CANDIDATES: ONE RECORD PER OCCUPATION
+  1322 | Finance Managers | team_tier=C - monitor | analyst_review=SHARED_OCCUPATION_DEMAND_MONITORING | driver_use=NO_APPLICABLE_DRIVER_EVIDENCE | national_sector_org_context=147
+  1499 | Other Hospitality, Retail and Service Managers | team_tier=C - monitor | analyst_review=SHARED_OCCUPATION_DEMAND_MONITORING | driver_use=NO_APPLICABLE_DRIVER_EVIDENCE | national_sector_org_context=147
+  2211 | Accountants | team_tier=C - monitor | analyst_review=SHARED_OCCUPATION_DEMAND_MONITORING | driver_use=NO_APPLICABLE_DRIVER_EVIDENCE | national_sector_org_context=147
+  2221 | Financial Brokers | team_tier=C - monitor | analyst_review=SHARED_OCCUPATION_DEMAND_MONITORING | driver_use=NO_APPLICABLE_DRIVER_EVIDENCE | national_sector_org_context=147
+  2223 | Financial Investment Advisers and Managers | team_tier=C - monitor | analyst_review=SHARED_OCCUPATION_DEMAND_MONITORING | driver_use=NO_APPLICABLE_DRIVER_EVIDENCE | national_sector_org_context=147
+  2247 | Management and Organisation Analysts | team_tier=C - monitor | analyst_review=SHARED_OCCUPATION_DEMAND_MONITORING | driver_use=NO_APPLICABLE_DRIVER_EVIDENCE | national_sector_org_context=147
+  2613 | Software and Applications Programmers | team_tier=C - monitor | analyst_review=SHARED_OCCUPATION_DEMAND_MONITORING | driver_use=NO_APPLICABLE_DRIVER_EVIDENCE | national_sector_org_context=147
+  5521 | Bank Workers | team_tier=C - monitor | analyst_review=SHARED_OCCUPATION_DEMAND_MONITORING | driver_use=NO_APPLICABLE_DRIVER_EVIDENCE | national_sector_org_context=147
+  5522 | Credit and Loans Officers | team_tier=C - monitor | analyst_review=SHARED_OCCUPATION_DEMAND_MONITORING | driver_use=NO_APPLICABLE_DRIVER_EVIDENCE | national_sector_org_context=147
+  5523 | Insurance, Money Market and Statistical Clerks | team_tier=C - monitor | analyst_review=SHARED_OCCUPATION_DEMAND_MONITORING | driver_use=NO_APPLICABLE_DRIVER_EVIDENCE | national_sector_org_context=147
+  7331 | Truck Drivers | team_tier=A - investigate shared initiative | analyst_review=SHARED_SHORTAGE_INVESTIGATION | driver_use=CAUSE_UNRESOLVED | national_sector_org_context=239
+
+ADDITIONAL Q2 REVIEW OCCUPATIONS OUTSIDE THE TEAM Q3 SHORTLIST
+  2254 | Technical Sales Representatives | review=CLASSIFICATION_HOLD | driver_use=CAUSE_UNRESOLVED
+  4511 | Beauty Therapists | review=SHORTAGE_WITH_CME_LINK_CONFIRMATION | driver_use=RETENTION_HYPOTHESIS_REQUIRES_CME_CONFIRMATION
+  3212 | Motor Mechanics | review=SHORTAGE_WITH_CME_LINK_CONFIRMATION | driver_use=TRAINING_HYPOTHESIS_REQUIRES_CME_CONFIRMATION
+  3232 | Metal Fitters and Machinists | review=SHORTAGE_WITH_CME_LINK_CONFIRMATION | driver_use=TRAINING_HYPOTHESIS_REQUIRES_CME_CONFIRMATION
+  3421 | Airconditioning and Refrigeration Mechanics | review=SHORTAGE_WITH_CME_LINK_CONFIRMATION | driver_use=TRAINING_HYPOTHESIS_REQUIRES_CME_CONFIRMATION
+  3911 | Hairdressers | review=SHORTAGE_WITH_CME_LINK_CONFIRMATION | driver_use=RETENTION_HYPOTHESIS_REQUIRES_CME_CONFIRMATION
+  7211 | Agricultural, Forestry and Horticultural Plant Operators | review=REGIONAL_EMPLOYER_INVESTIGATION | driver_use=RETENTION_HYPOTHESIS_REQUIRES_CME_CONFIRMATION
+
+ADDITIONAL REVIEW OCCUPATIONS: 7
+ACTUAL AFFECTED ORGANISATION COUNTS PRESENT: 0
+INPUT FILES CHANGED: 0
+ISSUES: 0
+Q3 EVIDENCE PROFILE: PASSED
+BOUNDARY: Team tiers are retained proposals. National sector totals are context, not affected organisations or state-specific employer reach.
+NEXT: Build explicit recommendation actions, supporting evidence, implementation conditions and proposed success measures.

@@ -1,0 +1,14 @@
+﻿OUTPUT: C:\macquarie univercity\2026 session2\BUSA3021\group project\BUSA3021-Group-Project-\persona3\analysis\integrated\final_analysis\outputs\analysis\phase6_20_q3_recommendation_actions.csv
+RECOMMENDATION ACTIONS: 5
+UNIQUE RECOMMENDATION IDs: 5
+  Q3-A01 | FIRST_SHARED_DIAGNOSTIC | occupation_count=1 | codes=7331
+  Q3-A02 | PARALLEL_DEMAND_MONITORING | occupation_count=10 | codes=1322; 1499; 2211; 2221; 2223; 2247; 2613; 5521; 5522; 5523
+  Q3-A03 | CONDITIONAL_TRAINING_ASSESSMENT | occupation_count=3 | codes=3212; 3232; 3421
+  Q3-A04 | CONDITIONAL_RETENTION_ASSESSMENT | occupation_count=3 | codes=3911; 4511; 7211
+  Q3-A05 | CLASSIFICATION_PREREQUISITE | occupation_count=1 | codes=2254
+INPUT FILES CHANGED: 0
+WRITE/READ CHECK: PASSED
+STATUS: ANALYST_PROPOSAL_PENDING_FINAL_SYNTHESIS
+COST/FEASIBILITY: NOT_ESTABLISHED
+PARTNER COMMITMENTS: NOT_CONFIRMED
+BOUNDARY: Action sequencing is analyst judgement, not an official severity or return-on-investment ranking.

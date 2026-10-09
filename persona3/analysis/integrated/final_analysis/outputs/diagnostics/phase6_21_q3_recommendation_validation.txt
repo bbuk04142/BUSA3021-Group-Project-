@@ -1,0 +1,17 @@
+﻿  Q3-A01: PASSED | occupations=1
+  Q3-A02: PASSED | occupations=10
+  Q3-A03: PASSED | occupations=3
+  Q3-A04: PASSED | occupations=3
+  Q3-A05: PASSED | occupations=1
+
+RECOMMENDATION ACTIONS CHECKED: 5
+UNIQUE OCCUPATIONS COVERED: 18
+OCCUPATION EVIDENCE ITEMS CHECKED: 18
+STATUS/SOURCE FIELDS CHECKED: 25
+REQUIRED TEXT FIELDS PRESENT: 35
+ACTION GROUP OVERLAPS: 0
+PLANT OPERATORS REGIONAL REVIEW STATUS: RETAINED
+INPUT FILES CHANGED: 0
+ISSUES: 0
+Q3 RECOMMENDATION VALIDATION: PASSED
+BOUNDARY: Checks verify action membership, source-derived evidence, display rounding, sector context, proposal statuses and required text presence. They do not independently validate narrative reasoning, priority judgement, partner suitability, feasibility or effectiveness.
